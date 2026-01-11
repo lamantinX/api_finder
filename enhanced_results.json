@@ -1,0 +1,560 @@
+[
+  {
+    "url": "https://autopilot.docs.apiary.io",
+    "type": "html",
+    "name": "Ortto API - Add/Update Contact",
+    "description": "Мониторинг документации метода Add/Update Contact в Ortto"
+  },
+  {
+    "url": "https://developer.whoop.com/api/",
+    "type": "html",
+    "name": "Hollihop API - New lead",
+    "description": "Мониторинг документации метода New lead в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru/books/api/page/api-20",
+    "type": "html",
+    "name": "Hollihop API - New invoice/payment (arrival to personal account)",
+    "description": "Мониторинг документации метода New invoice/payment (arrival to personal account) в Hollihop"
+  },
+  {
+    "url": "https://www.hirehop.com/api_documentation/",
+    "type": "html",
+    "name": "Hollihop API - New applicant for studying",
+    "description": "Мониторинг документации метода New applicant for studying в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru",
+    "type": "html",
+    "name": "Hollihop API - Change of lead status",
+    "description": "Мониторинг документации метода Change of lead status в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru/books/api/page/api-20",
+    "type": "html",
+    "name": "Hollihop API - Add Lead",
+    "description": "Мониторинг документации метода Add Lead в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru",
+    "type": "html",
+    "name": "Hollihop API - Add payment (arrival to personal account)",
+    "description": "Мониторинг документации метода Add payment (arrival to personal account) в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru",
+    "type": "html",
+    "name": "Hollihop API - Edit payment",
+    "description": "Мониторинг документации метода Edit payment в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru/books/api/page/api-20",
+    "type": "html",
+    "name": "Hollihop API - Add EdUnit Payment",
+    "description": "Мониторинг документации метода Add EdUnit Payment в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru/books/api/page/api-20",
+    "type": "html",
+    "name": "Hollihop API - Add Student From Lead",
+    "description": "Мониторинг документации метода Add Student From Lead в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru/books/api/page/api-20",
+    "type": "html",
+    "name": "Hollihop API - Set Lead Status",
+    "description": "Мониторинг документации метода Set Lead Status в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru/books/api/page/api-20",
+    "type": "html",
+    "name": "Hollihop API - Set client status",
+    "description": "Мониторинг документации метода Set client status в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru",
+    "type": "html",
+    "name": "Hollihop API - Add EdUnit lead",
+    "description": "Мониторинг документации метода Add EdUnit lead в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru/books/api/page/api-20",
+    "type": "html",
+    "name": "Hollihop API - Add EdUnit Student",
+    "description": "Мониторинг документации метода Add EdUnit Student в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru",
+    "type": "html",
+    "name": "Hollihop API - Add Student",
+    "description": "Мониторинг документации метода Add Student в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru/books/api/page/api-20",
+    "type": "html",
+    "name": "Hollihop API - Ed. unit request",
+    "description": "Мониторинг документации метода Ed. unit request в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru/books/api/page/api-dlya-poluceniya-zayavok-s-saita",
+    "type": "html",
+    "name": "Hollihop API - Add an applicant for studying",
+    "description": "Мониторинг документации метода Add an applicant for studying в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru",
+    "type": "html",
+    "name": "Hollihop API - Lead request",
+    "description": "Мониторинг документации метода Lead request в Hollihop"
+  },
+  {
+    "url": "https://hollipedia.t8s.ru/books/api/page/api-20",
+    "type": "html",
+    "name": "Hollihop API - Request for an applicant for studying",
+    "description": "Мониторинг документации метода Request for an applicant for studying в Hollihop"
+  },
+  {
+    "url": "https://albato.com/apps/hollihop",
+    "type": "html",
+    "name": "Hollihop API - Request for an invoice/payment (arrival to personal account)",
+    "description": "Мониторинг документации метода Request for an invoice/payment (arrival to personal account) в Hollihop"
+  },
+  {
+    "url": "https://www.hirehop.com.au/blog/custom-fields-hirehop-api/",
+    "type": "html",
+    "name": "Hollihop API - Editing custom Lead/Student fields",
+    "description": "Мониторинг документации метода Editing custom Lead/Student fields в Hollihop"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19661",
+    "type": "html",
+    "name": "MTS Link API - Upload statistics on webinars",
+    "description": "Мониторинг документации метода Upload statistics on webinars в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19680",
+    "type": "html",
+    "name": "MTS Link API - The webinar is completed",
+    "description": "Мониторинг документации метода The webinar is completed в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19666",
+    "type": "html",
+    "name": "MTS Link API - The webinar is over. Get participants",
+    "description": "Мониторинг документации метода The webinar is over. Get participants в MTS Link"
+  },
+  {
+    "url": "https://www.huduser.gov/portal/dataset/fmr-api.html",
+    "type": "html",
+    "name": "MTS Link API - New participant of the planned event",
+    "description": "Мониторинг документации метода New participant of the planned event в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19671",
+    "type": "html",
+    "name": "MTS Link API - Register a participant",
+    "description": "Мониторинг документации метода Register a participant в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19660",
+    "type": "html",
+    "name": "MTS Link API - Get statistics on participants",
+    "description": "Мониторинг документации метода Get statistics on participants в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19643",
+    "type": "html",
+    "name": "MTS Link API - Get a file by its ID",
+    "description": "Мониторинг документации метода Get a file by its ID в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19627",
+    "type": "html",
+    "name": "MTS Link API - Receive chat messages",
+    "description": "Мониторинг документации метода Receive chat messages в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19666",
+    "type": "html",
+    "name": "MTS Link API - Get a list of participants of the event",
+    "description": "Мониторинг документации метода Get a list of participants of the event в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19626",
+    "type": "html",
+    "name": "MTS Link API - Send a message to the chat",
+    "description": "Мониторинг документации метода Send a message to the chat в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19599",
+    "type": "html",
+    "name": "MTS Link API - Get the results of passing the tests of a particular participant",
+    "description": "Мониторинг документации метода Get the results of passing the tests of a particular participant в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19648",
+    "type": "html",
+    "name": "MTS Link API - Create a contact",
+    "description": "Мониторинг документации метода Create a contact в MTS Link"
+  },
+  {
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/references/mc_rest_contacts/updateContacts.html",
+    "type": "html",
+    "name": "MTS Link API - Update a contact",
+    "description": "Мониторинг документации метода Update a contact в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru",
+    "type": "html",
+    "name": "MTS Link API - Contact Search",
+    "description": "Мониторинг документации метода Contact Search в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru",
+    "type": "html",
+    "name": "MTS Link API - Add tags to contacts",
+    "description": "Мониторинг документации метода Add tags to contacts в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19646",
+    "type": "html",
+    "name": "MTS Link API - Delete a contact",
+    "description": "Мониторинг документации метода Delete a contact в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19600",
+    "type": "html",
+    "name": "MTS Link API - Get the test results",
+    "description": "Мониторинг документации метода Get the test results в MTS Link"
+  },
+  {
+    "url": "https://documenter.getpostman.com",
+    "type": "html",
+    "name": "MTS Link API - Create an event template",
+    "description": "Мониторинг документации метода Create an event template в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19682",
+    "type": "html",
+    "name": "MTS Link API - Create an event",
+    "description": "Мониторинг документации метода Create an event в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19679",
+    "type": "html",
+    "name": "MTS Link API - Get information about the webinar",
+    "description": "Мониторинг документации метода Get information about the webinar в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19588",
+    "type": "html",
+    "name": "MTS Link API - Invite a member to a group",
+    "description": "Мониторинг документации метода Invite a member to a group в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19230",
+    "type": "html",
+    "name": "MTS Link API - Get summarization and text transcription",
+    "description": "Мониторинг документации метода Get summarization and text transcription в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/20038",
+    "type": "html",
+    "name": "MTS Link API - Get a list of text transcripts",
+    "description": "Мониторинг документации метода Get a list of text transcripts в MTS Link"
+  },
+  {
+    "url": "https://help.mts-link.ru/article/19669",
+    "type": "html",
+    "name": "MTS Link API - Register a participant for a series of events",
+    "description": "Мониторинг документации метода Register a participant for a series of events в MTS Link"
+  },
+  {
+    "url": "https://chatarchitectcom-for-whatsapp.readme.io/reference/post_whatsappmessage",
+    "type": "html",
+    "name": "ChatArchitect.com for WhatsApp API - Send a Text",
+    "description": "Мониторинг документации метода Send a Text в ChatArchitect.com for WhatsApp"
+  },
+  {
+    "url": "https://www.chatarchitect.com/developer-page",
+    "type": "html",
+    "name": "ChatArchitect.com for WhatsApp API - Send an Audio",
+    "description": "Мониторинг документации метода Send an Audio в ChatArchitect.com for WhatsApp"
+  },
+  {
+    "url": "https://chatarchitectcom-for-whatsapp.readme.io/reference/post_whatsappmessage",
+    "type": "html",
+    "name": "ChatArchitect.com for WhatsApp API - Send an Image",
+    "description": "Мониторинг документации метода Send an Image в ChatArchitect.com for WhatsApp"
+  },
+  {
+    "url": "https://chatarchitectcom-for-whatsapp.readme.io/reference/post_whatsappmessage",
+    "type": "html",
+    "name": "ChatArchitect.com for WhatsApp API - Send a Video",
+    "description": "Мониторинг документации метода Send a Video в ChatArchitect.com for WhatsApp"
+  },
+  {
+    "url": "https://chatarchitectcom-for-whatsapp.readme.io/reference/post_whatsappmessage",
+    "type": "html",
+    "name": "ChatArchitect.com for WhatsApp API - Send a Document",
+    "description": "Мониторинг документации метода Send a Document в ChatArchitect.com for WhatsApp"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/sync-a-contacts-data",
+    "type": "html",
+    "name": "Activecampaign API - New contact (data migration)",
+    "description": "Мониторинг документации метода New contact (data migration) в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/list-all-contacts",
+    "type": "html",
+    "name": "Activecampaign API - Find contact",
+    "description": "Мониторинг документации метода Find contact в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/create-a-deal-new",
+    "type": "html",
+    "name": "Activecampaign API - Create a deal",
+    "description": "Мониторинг документации метода Create a deal в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/create-task",
+    "type": "html",
+    "name": "Activecampaign API - Create deal task",
+    "description": "Мониторинг документации метода Create deal task в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/list-all-deals",
+    "type": "html",
+    "name": "Activecampaign API - Find deal by name",
+    "description": "Мониторинг документации метода Find deal by name в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/list-all-deals",
+    "type": "html",
+    "name": "Activecampaign API - Find a deal by contact id",
+    "description": "Мониторинг документации метода Find a deal by contact id в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/update-list-status-for-contact",
+    "type": "html",
+    "name": "Activecampaign API - Subscribe/unsubscribe a contact to the list",
+    "description": "Мониторинг документации метода Subscribe/unsubscribe a contact to the list в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/update-a-deal-new",
+    "type": "html",
+    "name": "Activecampaign API - Update deal by id",
+    "description": "Мониторинг документации метода Update deal by id в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/create-a-new-contact",
+    "type": "html",
+    "name": "Activecampaign API - Create contact",
+    "description": "Мониторинг документации метода Create contact в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/sync-a-contacts-data",
+    "type": "html",
+    "name": "Activecampaign API - Create/update contact",
+    "description": "Мониторинг документации метода Create/update contact в Activecampaign"
+  },
+  {
+    "url": "https://www.activecampaign.com/api/overview.php",
+    "type": "html",
+    "name": "Activecampaign API - New contact (data migration)",
+    "description": "Мониторинг документации метода New contact (data migration) в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/create-a-new-contact",
+    "type": "html",
+    "name": "Activecampaign API - Create contact",
+    "description": "Мониторинг документации метода Create contact в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/sync-a-contacts-data",
+    "type": "html",
+    "name": "Activecampaign API - Create/update contact",
+    "description": "Мониторинг документации метода Create/update contact в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/list-all-contacts",
+    "type": "html",
+    "name": "Activecampaign API - Find contact",
+    "description": "Мониторинг документации метода Find contact в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/create-a-deal-new",
+    "type": "html",
+    "name": "Activecampaign API - Create a deal",
+    "description": "Мониторинг документации метода Create a deal в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/create-task",
+    "type": "html",
+    "name": "Activecampaign API - Create deal task",
+    "description": "Мониторинг документации метода Create deal task в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/list-all-deals",
+    "type": "html",
+    "name": "Activecampaign API - Find deal by name",
+    "description": "Мониторинг документации метода Find deal by name в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/list-all-deals",
+    "type": "html",
+    "name": "Activecampaign API - Find a deal by contact id",
+    "description": "Мониторинг документации метода Find a deal by contact id в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/update-a-deal-new",
+    "type": "html",
+    "name": "Activecampaign API - Update deal by id",
+    "description": "Мониторинг документации метода Update deal by id в Activecampaign"
+  },
+  {
+    "url": "https://developers.activecampaign.com/reference/update-list-status-for-contact",
+    "type": "html",
+    "name": "Activecampaign API - Subscribe/unsubscribe a contact to the list",
+    "description": "Мониторинг документации метода Subscribe/unsubscribe a contact to the list в Activecampaign"
+  },
+  {
+    "url": "https://eyenewton.ru/help/article/api",
+    "type": "html",
+    "name": "Eyenewton API - Call",
+    "description": "Мониторинг документации метода Call в Eyenewton"
+  },
+  {
+    "url": "https://eyenewton.ru/docs/rest_api.pdf",
+    "type": "html",
+    "name": "Eyenewton API - Create Call",
+    "description": "Мониторинг документации метода Create Call в Eyenewton"
+  },
+  {
+    "url": "https://developer.newtonsoftware.com/",
+    "type": "html",
+    "name": "Eyenewton API - Create Application Request",
+    "description": "Мониторинг документации метода Create Application Request в Eyenewton"
+  },
+  {
+    "url": "https://eyenewton.ru/docs/rest_api.pdf",
+    "type": "html",
+    "name": "Eyenewton API - Load deal",
+    "description": "Мониторинг документации метода Load deal в Eyenewton"
+  },
+  {
+    "url": "https://docs.alphasms.net/api/json/send_sms/",
+    "type": "html",
+    "name": "AlphaSMS API - SMS",
+    "description": "Мониторинг документации метода SMS в AlphaSMS"
+  },
+  {
+    "url": "https://docs.alphasms.net/api/json/viber/text",
+    "type": "html",
+    "name": "AlphaSMS API - Text message to Viber",
+    "description": "Мониторинг документации метода Text message to Viber в AlphaSMS"
+  },
+  {
+    "url": "https://docs.alphasms.ua/api/json/viber/text_link/",
+    "type": "html",
+    "name": "AlphaSMS API - Text+link to Viber",
+    "description": "Мониторинг документации метода Text+link to Viber в AlphaSMS"
+  },
+  {
+    "url": "https://docs.alphasms.net",
+    "type": "html",
+    "name": "AlphaSMS API - Text+image to Viber",
+    "description": "Мониторинг документации метода Text+image to Viber в AlphaSMS"
+  },
+  {
+    "url": "https://api.manychat.com/swagger#/Subscriber/get_fb_subscriber_findByName",
+    "type": "html",
+    "name": "ManyChat API - Find subscriber by name",
+    "description": "Мониторинг документации метода Find subscriber by name в ManyChat"
+  },
+  {
+    "url": "https://api.manychat.com/",
+    "type": "html",
+    "name": "ManyChat API - Create subscriber",
+    "description": "Мониторинг документации метода Create subscriber в ManyChat"
+  },
+  {
+    "url": "https://api.manychat.com",
+    "type": "html",
+    "name": "ManyChat API - Get page info",
+    "description": "Мониторинг документации метода Get page info в ManyChat"
+  },
+  {
+    "url": "https://api.manychat.com/",
+    "type": "html",
+    "name": "ManyChat API - Add tag to subscriber by tag id",
+    "description": "Мониторинг документации метода Add tag to subscriber by tag id в ManyChat"
+  },
+  {
+    "url": "https://api.manychat.com",
+    "type": "html",
+    "name": "ManyChat API - Add tag to subscriber by tag name",
+    "description": "Мониторинг документации метода Add tag to subscriber by tag name в ManyChat"
+  },
+  {
+    "url": "https://api.manychat.com",
+    "type": "html",
+    "name": "ManyChat API - Remove tag from subscriber by tag id",
+    "description": "Мониторинг документации метода Remove tag from subscriber by tag id в ManyChat"
+  },
+  {
+    "url": "https://api.manychat.com/swagger#/Subscriber/post_fb_subscriber_removeTagByName",
+    "type": "html",
+    "name": "ManyChat API - Remove tag from subscriber by tag name",
+    "description": "Мониторинг документации метода Remove tag from subscriber by tag name в ManyChat"
+  },
+  {
+    "url": "https://api.manychat.com",
+    "type": "html",
+    "name": "ManyChat API - Send text message to subscriber",
+    "description": "Мониторинг документации метода Send text message to subscriber в ManyChat"
+  },
+  {
+    "url": "https://api.manychat.com",
+    "type": "html",
+    "name": "ManyChat API - Send flow to subscriber",
+    "description": "Мониторинг документации метода Send flow to subscriber в ManyChat"
+  },
+  {
+    "url": "https://api.manychat.com/swagger#/Subscriber/post_fb_subscriber_setCustomFieldByName",
+    "type": "html",
+    "name": "ManyChat API - Set custom field by name",
+    "description": "Мониторинг документации метода Set custom field by name в ManyChat"
+  },
+  {
+    "url": "https://api.manychat.com",
+    "type": "html",
+    "name": "ManyChat API - Find subscriber by id",
+    "description": "Мониторинг документации метода Find subscriber by id в ManyChat"
+  },
+  {
+    "url": "https://api.manychat.com",
+    "type": "html",
+    "name": "ManyChat API - Get page tags",
+    "description": "Мониторинг документации метода Get page tags в ManyChat"
+  },
+  {
+    "url": "https://api.manychat.com/",
+    "type": "html",
+    "name": "ManyChat API - Remove tag from page by tag id",
+    "description": "Мониторинг документации метода Remove tag from page by tag id в ManyChat"
+  },
+  {
+    "url": "https://api.manychat.com",
+    "type": "html",
+    "name": "ManyChat API - Remove tag from page by tag name",
+    "description": "Мониторинг документации метода Remove tag from page by tag name в ManyChat"
+  },
+  {
+    "url": "https://api.manychat.com",
+    "type": "html",
+    "name": "ManyChat API - Search Subscriber by Phone or Email",
+    "description": "Мониторинг документации метода Search Subscriber by Phone or Email в ManyChat"
+  }
+]

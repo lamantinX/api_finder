@@ -1,0 +1,548 @@
+[
+  {
+    "url": "https://sms.ru/api/send",
+    "type": "html",
+    "name": "SMS.RU API - Send SMS",
+    "description": "Мониторинг документации метода Send SMS в SMS.RU"
+  },
+  {
+    "url": "https://api.insales.ru",
+    "type": "html",
+    "name": "InSales API - Contact updated",
+    "description": "Мониторинг документации метода Contact updated в InSales"
+  },
+  {
+    "url": "https://api.insales.ru",
+    "type": "html",
+    "name": "InSales API - New client",
+    "description": "Мониторинг документации метода New client в InSales"
+  },
+  {
+    "url": "https://api.insales.ru",
+    "type": "html",
+    "name": "InSales API - New order",
+    "description": "Мониторинг документации метода New order в InSales"
+  },
+  {
+    "url": "https://open.insales.ru",
+    "type": "html",
+    "name": "InSales API - Update order by ID",
+    "description": "Мониторинг документации метода Update order by ID в InSales"
+  },
+  {
+    "url": "https://www.uiscom.ru/academiya/spravochnyj-centr/dokumentatsiya-api/call_api/",
+    "type": "html",
+    "name": "CoMagic API - Call",
+    "description": "Мониторинг документации метода Call в CoMagic"
+  },
+  {
+    "url": "https://www.uiscom.ru",
+    "type": "html",
+    "name": "CoMagic API - Set Sale tag",
+    "description": "Мониторинг документации метода Set Sale tag в CoMagic"
+  },
+  {
+    "url": "https://www.uiscom.ru",
+    "type": "html",
+    "name": "CoMagic API - Set tag",
+    "description": "Мониторинг документации метода Set tag в CoMagic"
+  },
+  {
+    "url": "https://The",
+    "type": "html",
+    "name": "CoMagic API - Unset tag",
+    "description": "Мониторинг документации метода Unset tag в CoMagic"
+  },
+  {
+    "url": "https://I",
+    "type": "html",
+    "name": "CoMagic API - New offline message",
+    "description": "Мониторинг документации метода New offline message в CoMagic"
+  },
+  {
+    "url": "https://The",
+    "type": "html",
+    "name": "CoMagic API - New call",
+    "description": "Мониторинг документации метода New call в CoMagic"
+  },
+  {
+    "url": "https://mailchimp.com/developer/marketing/api/list-members/add-member-to-list/",
+    "type": "html",
+    "name": "MailChimp API - New subscriber in the list",
+    "description": "Мониторинг документации метода New subscriber in the list в MailChimp"
+  },
+  {
+    "url": "https://mailchimp.com/developer/marketing/api/campaigns/add-campaign/",
+    "type": "html",
+    "name": "MailChimp API - New Campaign",
+    "description": "Мониторинг документации метода New Campaign в MailChimp"
+  },
+  {
+    "url": "https://mailchimp.com/developer/marketing/api/lists/",
+    "type": "html",
+    "name": "MailChimp API - New List/Audience",
+    "description": "Мониторинг документации метода New List/Audience в MailChimp"
+  },
+  {
+    "url": "https://mailchimp.com/developer/marketing/api/list-members/add-member-to-list/",
+    "type": "html",
+    "name": "MailChimp API - Add subscriber to the list",
+    "description": "Мониторинг документации метода Add subscriber to the list в MailChimp"
+  },
+  {
+    "url": "https://mailchimp.com/developer/marketing/api/list-member-tags/add-or-remove-member-tags/",
+    "type": "html",
+    "name": "MailChimp API - Add a tag to a subscriber",
+    "description": "Мониторинг документации метода Add a tag to a subscriber в MailChimp"
+  },
+  {
+    "url": "https://mailchimp.com/developer/marketing/api/list-member-tags/add-or-remove-member-tags/",
+    "type": "html",
+    "name": "MailChimp API - Remove tag from subscriber",
+    "description": "Мониторинг документации метода Remove tag from subscriber в MailChimp"
+  },
+  {
+    "url": "https://mailchimp.com/developer/marketing/api/campaigns/add-campaign/",
+    "type": "html",
+    "name": "MailChimp API - Create campaign",
+    "description": "Мониторинг документации метода Create campaign в MailChimp"
+  },
+  {
+    "url": "https://mailchimp.com/developer/marketing/api/list-member-notes/add-member-note/",
+    "type": "html",
+    "name": "MailChimp API - Add Note to Subscriber",
+    "description": "Мониторинг документации метода Add Note to Subscriber в MailChimp"
+  },
+  {
+    "url": "https://mailchimp.com/developer/marketing/api/campaigns/send-campaign/",
+    "type": "html",
+    "name": "MailChimp API - Send Campaign",
+    "description": "Мониторинг документации метода Send Campaign в MailChimp"
+  },
+  {
+    "url": "https://mailchimp.com/developer/marketing/api/list-members/delete-list-member/",
+    "type": "html",
+    "name": "MailChimp API - Archive Subscriber",
+    "description": "Мониторинг документации метода Archive Subscriber в MailChimp"
+  },
+  {
+    "url": "https://mailchimp.com/developer/marketing/api/list-member-events/add-event/",
+    "type": "html",
+    "name": "MailChimp API - Add an event for a list member.",
+    "description": "Мониторинг документации метода Add an event for a list member. в MailChimp"
+  },
+  {
+    "url": "https://calltracking.ru/integrations/api/",
+    "type": "html",
+    "name": "CallTracking.ru API - New call",
+    "description": "Мониторинг документации метода New call в CallTracking.ru"
+  },
+  {
+    "url": "https://The",
+    "type": "html",
+    "name": "CallTracking.ru API - New request",
+    "description": "Мониторинг документации метода New request в CallTracking.ru"
+  },
+  {
+    "url": "https://Documentation",
+    "type": "html",
+    "name": "CallTracking.ru API - New chat",
+    "description": "Мониторинг документации метода New chat в CallTracking.ru"
+  },
+  {
+    "url": "https://base.calltracking.ru/integrations/instrukcziya-api/",
+    "type": "html",
+    "name": "CallTracking.ru API - New Callback",
+    "description": "Мониторинг документации метода New Callback в CallTracking.ru"
+  },
+  {
+    "url": "https://Documentation",
+    "type": "html",
+    "name": "CallTracking.ru API - New lead",
+    "description": "Мониторинг документации метода New lead в CallTracking.ru"
+  },
+  {
+    "url": "https://sendpulse.com",
+    "type": "html",
+    "name": "SendPulse API - New contact",
+    "description": "Мониторинг документации метода New contact в SendPulse"
+  },
+  {
+    "url": "https://www.unisender.com/ru/support/api/contacts/exportcontacts/",
+    "type": "html",
+    "name": "UniSender API - Download contact list",
+    "description": "Мониторинг документации метода Download contact list в UniSender"
+  },
+  {
+    "url": "https://Documentation",
+    "type": "html",
+    "name": "UniSender API - Add a new contact",
+    "description": "Мониторинг документации метода Add a new contact в UniSender"
+  },
+  {
+    "url": "https://The",
+    "type": "html",
+    "name": "UniSender API - Sending a single email (transactional)",
+    "description": "Мониторинг документации метода Sending a single email (transactional) в UniSender"
+  },
+  {
+    "url": "https://www.unisender.com/ru/support/api/messages/sendsms/",
+    "type": "html",
+    "name": "UniSender API - Sending a single SMS (transactional)",
+    "description": "Мониторинг документации метода Sending a single SMS (transactional) в UniSender"
+  },
+  {
+    "url": "https://www.unisender.com/ru/support/api/messages/createemailmessage/",
+    "type": "html",
+    "name": "UniSender API - Create an Email newsletter",
+    "description": "Мониторинг документации метода Create an Email newsletter в UniSender"
+  },
+  {
+    "url": "https://anymail.dev/en/v12.0/esps/unisender_go.html",
+    "type": "html",
+    "name": "UniSender API - Send a previously created Email newsletter",
+    "description": "Мониторинг документации метода Send a previously created Email newsletter в UniSender"
+  },
+  {
+    "url": "https://www.unisender.com/ru/support/api/messages/createsmsmessage/",
+    "type": "html",
+    "name": "UniSender API - Create an SMS newsletter",
+    "description": "Мониторинг документации метода Create an SMS newsletter в UniSender"
+  },
+  {
+    "url": "https://www.unisender.com/ru/support/api/messages/createcampaign/",
+    "type": "html",
+    "name": "UniSender API - Send a previously created SMS newsletter",
+    "description": "Мониторинг документации метода Send a previously created SMS newsletter в UniSender"
+  },
+  {
+    "url": "https://www.unisender.com/ru/support/api/contacts/exclude/",
+    "type": "html",
+    "name": "UniSender API - Exclude a contact from one or more lists",
+    "description": "Мониторинг документации метода Exclude a contact from one or more lists в UniSender"
+  },
+  {
+    "url": "https://www.unisender.com/ru/support/api/contacts/unsubscribe/",
+    "type": "html",
+    "name": "UniSender API - Unsubscribe the recipient from the mailing list",
+    "description": "Мониторинг документации метода Unsubscribe the recipient from the mailing list в UniSender"
+  },
+  {
+    "url": "https://www.unisender.com/ru/support/api/contacts/getcontact/",
+    "type": "html",
+    "name": "UniSender API - Get contact information by Email",
+    "description": "Мониторинг документации метода Get contact information by Email в UniSender"
+  },
+  {
+    "url": "https://www.unisender.com/ru/support/api/contacts/createlist/",
+    "type": "html",
+    "name": "UniSender API - Create a new contact list",
+    "description": "Мониторинг документации метода Create a new contact list в UniSender"
+  },
+  {
+    "url": "https://www.unisender.com/ru/support/api/contacts/updatelist/",
+    "type": "html",
+    "name": "UniSender API - Change list properties",
+    "description": "Мониторинг документации метода Change list properties в UniSender"
+  },
+  {
+    "url": "https://www.unisender.com/ru/support/api/contacts/deletelist/",
+    "type": "html",
+    "name": "UniSender API - Delete Contact List",
+    "description": "Мониторинг документации метода Delete Contact List в UniSender"
+  },
+  {
+    "url": "https://www.unisender.com/ru/support/api/messages/check-email/",
+    "type": "html",
+    "name": "UniSender API - Get email status",
+    "description": "Мониторинг документации метода Get email status в UniSender"
+  },
+  {
+    "url": "https://No.",
+    "type": "html",
+    "name": "Callibri API - Transfer advertising expenses from VK",
+    "description": "Мониторинг документации метода Transfer advertising expenses from VK в Callibri"
+  },
+  {
+    "url": "https://developer.collibra.com/api",
+    "type": "html",
+    "name": "Callibri API - Create a contact ",
+    "description": "Мониторинг документации метода Create a contact  в Callibri"
+  },
+  {
+    "url": "https://callibri.ru/help/sinhronizatsii_i_api/kak_vospolzovatsya_api",
+    "type": "html",
+    "name": "Callibri API - Create a message (Lead + Contact)",
+    "description": "Мониторинг документации метода Create a message (Lead + Contact) в Callibri"
+  },
+  {
+    "url": "https://callibri.ru/help/sinhronizatsii_i_api/kak_vospolzovatsya_api",
+    "type": "html",
+    "name": "Callibri API - Search for contact ID by phone and email",
+    "description": "Мониторинг документации метода Search for contact ID by phone and email в Callibri"
+  },
+  {
+    "url": "https://www.postman.com/calabriose/calabrio-api-demo/request/sg9sq4o/contact-search",
+    "type": "html",
+    "name": "Callibri API - Search for a contact by ID",
+    "description": "Мониторинг документации метода Search for a contact by ID в Callibri"
+  },
+  {
+    "url": "https://The",
+    "type": "html",
+    "name": "Callibri API - Get the chat history",
+    "description": "Мониторинг документации метода Get the chat history в Callibri"
+  },
+  {
+    "url": "https://No.",
+    "type": "html",
+    "name": "Callibri API - Transfer advertising expenses from VK",
+    "description": "Мониторинг документации метода Transfer advertising expenses from VK в Callibri"
+  },
+  {
+    "url": "https://developer.collibra.com/api",
+    "type": "html",
+    "name": "Callibri API - Create a contact ",
+    "description": "Мониторинг документации метода Create a contact  в Callibri"
+  },
+  {
+    "url": "https://callibri.ru/help/sinhronizatsii_i_api/kak_vospolzovatsya_api",
+    "type": "html",
+    "name": "Callibri API - Create a message (Lead + Contact)",
+    "description": "Мониторинг документации метода Create a message (Lead + Contact) в Callibri"
+  },
+  {
+    "url": "https://callibri.ru/help/sinhronizatsii_i_api/kak_vospolzovatsya_api",
+    "type": "html",
+    "name": "Callibri API - Search for contact ID by phone and email",
+    "description": "Мониторинг документации метода Search for contact ID by phone and email в Callibri"
+  },
+  {
+    "url": "https://www.postman.com/calabriose/calabrio-api-demo/request/sg9sq4o/contact-search",
+    "type": "html",
+    "name": "Callibri API - Search for a contact by ID",
+    "description": "Мониторинг документации метода Search for a contact by ID в Callibri"
+  },
+  {
+    "url": "https://The",
+    "type": "html",
+    "name": "Callibri API - Get the chat history",
+    "description": "Мониторинг документации метода Get the chat history в Callibri"
+  },
+  {
+    "url": "https://callkeeper.ru",
+    "type": "html",
+    "name": "CallKeeper API - Calls",
+    "description": "Мониторинг документации метода Calls в CallKeeper"
+  },
+  {
+    "url": "https://callkeeper.ru",
+    "type": "html",
+    "name": "CallKeeper API - Call request",
+    "description": "Мониторинг документации метода Call request в CallKeeper"
+  },
+  {
+    "url": "https://www.mango-office.ru/support/calltracking_vs_analytics/integratsiya/integratsiya_s_albato/api_importa_sdelok/",
+    "type": "html",
+    "name": "Mango Office API - New deal",
+    "description": "Мониторинг документации метода New deal в Mango Office"
+  },
+  {
+    "url": "https://www.mango-office.ru/support/calltracking_vs_analytics/api_dinamicheskogo_kolltrekinga/api_dlya_storonnikh_ats/",
+    "type": "html",
+    "name": "Mango Office API - Call notification",
+    "description": "Мониторинг документации метода Call notification в Mango Office"
+  },
+  {
+    "url": "https://www.mango-office.ru",
+    "type": "html",
+    "name": "Mango Office API - Route a call",
+    "description": "Мониторинг документации метода Route a call в Mango Office"
+  },
+  {
+    "url": "https://www.mango-office.ru",
+    "type": "html",
+    "name": "Mango Office API - Create a client",
+    "description": "Мониторинг документации метода Create a client в Mango Office"
+  },
+  {
+    "url": "https://www.mango-office.ru",
+    "type": "html",
+    "name": "Mango Office API - Update client",
+    "description": "Мониторинг документации метода Update client в Mango Office"
+  },
+  {
+    "url": "https://www.mango-office.ru/support/integratsiya-api/restapivatshelp/obshchie_voprosy_po_api_vats_mango_office/",
+    "type": "html",
+    "name": "Mango Office API - Make a call",
+    "description": "Мониторинг документации метода Make a call в Mango Office"
+  },
+  {
+    "url": "https://The",
+    "type": "html",
+    "name": "Mango Office API - Make a call on behalf of a group",
+    "description": "Мониторинг документации метода Make a call on behalf of a group в Mango Office"
+  },
+  {
+    "url": "https://docs-v3.mango-os.com/explore-the-api",
+    "type": "html",
+    "name": "Mango Office API - Get a recording of the conversation",
+    "description": "Мониторинг документации метода Get a recording of the conversation в Mango Office"
+  },
+  {
+    "url": "https://www.mango-office.ru",
+    "type": "html",
+    "name": "Mango Office API - Employee list request",
+    "description": "Мониторинг документации метода Employee list request в Mango Office"
+  },
+  {
+    "url": "https://www.uiscom.ru/academiya/spravochnyj-centr/dokumentatsiya-api/call_api/create_call/start_simple_call/",
+    "type": "html",
+    "name": "UIS API - Call",
+    "description": "Мониторинг документации метода Call в UIS"
+  },
+  {
+    "url": "https://www.uiscom.ru/academiya/spravochnyj-centr/dokumentatsiya-api/data_api/tag/set_tag_sales/",
+    "type": "html",
+    "name": "UIS API - Set Sale tag",
+    "description": "Мониторинг документации метода Set Sale tag в UIS"
+  },
+  {
+    "url": "https://www.uiscom.ru/academiya/spravochnyj-centr/dokumentatsiya-api/data_api/tag/set_tag_communications",
+    "type": "html",
+    "name": "UIS API - Set tag",
+    "description": "Мониторинг документации метода Set tag в UIS"
+  },
+  {
+    "url": "https://www.uiscom.ru/academiya/spravochnyj-centr/dokumentatsiya-api/data_api/tag/delete_tags/",
+    "type": "html",
+    "name": "UIS API - Unset tag",
+    "description": "Мониторинг документации метода Unset tag в UIS"
+  },
+  {
+    "url": "https://www.uiscom.ru/academiya/spravochnyj-centr/dokumentatsiya-api/data_api/communication/upload_offline_messages/",
+    "type": "html",
+    "name": "UIS API - New offline message",
+    "description": "Мониторинг документации метода New offline message в UIS"
+  },
+  {
+    "url": "https://www.uiscom.ru/academiya/spravochnyj-centr/dokumentatsiya-api/call_api/create_call/start_simple_call/",
+    "type": "html",
+    "name": "UIS API - New call",
+    "description": "Мониторинг документации метода New call в UIS"
+  },
+  {
+    "url": "https://docs.sendbox.co/",
+    "type": "html",
+    "name": "SendBox API - New contact",
+    "description": "Мониторинг документации метода New contact в SendBox"
+  },
+  {
+    "url": "https://For",
+    "type": "html",
+    "name": "CallGear API - Call",
+    "description": "Мониторинг документации метода Call в CallGear"
+  },
+  {
+    "url": "https://callgear.github.io",
+    "type": "html",
+    "name": "CallGear API - Set Sale tag",
+    "description": "Мониторинг документации метода Set Sale tag в CallGear"
+  },
+  {
+    "url": "https://The",
+    "type": "html",
+    "name": "CallGear API - Set tag",
+    "description": "Мониторинг документации метода Set tag в CallGear"
+  },
+  {
+    "url": "https://callgear.ae/api-documentation/",
+    "type": "html",
+    "name": "CallGear API - Unset tag",
+    "description": "Мониторинг документации метода Unset tag в CallGear"
+  },
+  {
+    "url": "https://callgear.github.io/javascript_api/manual/lead/offline_message_generator/",
+    "type": "html",
+    "name": "CallGear API - New offline message",
+    "description": "Мониторинг документации метода New offline message в CallGear"
+  },
+  {
+    "url": "https://callgear.github.io/call_api/manage_call/make_call/",
+    "type": "html",
+    "name": "CallGear API - New call",
+    "description": "Мониторинг документации метода New call в CallGear"
+  },
+  {
+    "url": "https://api.usedocs.com/article/51378",
+    "type": "html",
+    "name": "UseDesk API - Create a ticket",
+    "description": "Мониторинг документации метода Create a ticket в UseDesk"
+  },
+  {
+    "url": "https://api.usedocs.com/article/51379",
+    "type": "html",
+    "name": "UseDesk API - Update ticket by ID",
+    "description": "Мониторинг документации метода Update ticket by ID в UseDesk"
+  },
+  {
+    "url": "https://api.usedocs.com",
+    "type": "html",
+    "name": "UseDesk API - Find ticket by ID",
+    "description": "Мониторинг документации метода Find ticket by ID в UseDesk"
+  },
+  {
+    "url": "https://api.usedocs.com/article/51381",
+    "type": "html",
+    "name": "UseDesk API - Add comment",
+    "description": "Мониторинг документации метода Add comment в UseDesk"
+  },
+  {
+    "url": "https://api.usedocs.com",
+    "type": "html",
+    "name": "UseDesk API - Find a tag",
+    "description": "Мониторинг документации метода Find a tag в UseDesk"
+  },
+  {
+    "url": "https://api.usedocs.com",
+    "type": "html",
+    "name": "UseDesk API - Find client",
+    "description": "Мониторинг документации метода Find client в UseDesk"
+  },
+  {
+    "url": "https://help.senler.ru/senler/help/razrabotchikam/api/methods/podpischiki/dobavlenie-podpischika",
+    "type": "html",
+    "name": "Senler API - Add subscriber",
+    "description": "Мониторинг документации метода Add subscriber в Senler"
+  },
+  {
+    "url": "https://help.senler.ru",
+    "type": "html",
+    "name": "Senler API - Find a subscriber",
+    "description": "Мониторинг документации метода Find a subscriber в Senler"
+  },
+  {
+    "url": "https://The",
+    "type": "html",
+    "name": "Senler API - Getting a custom variable",
+    "description": "Мониторинг документации метода Getting a custom variable в Senler"
+  },
+  {
+    "url": "https://www.mango-office.ru",
+    "type": "html",
+    "name": "Mango Office Contact Center API - Create a task in the call center",
+    "description": "Мониторинг документации метода Create a task in the call center в Mango Office Contact Center"
+  },
+  {
+    "url": "https://The",
+    "type": "html",
+    "name": "Mango Office Contact Center API - Find contact",
+    "description": "Мониторинг документации метода Find contact в Mango Office Contact Center"
+  },
+  {
+    "url": "https://Documentation",
+    "type": "html",
+    "name": "Mango Office Contact Center API - Add a task to an outgoing call campaign",
+    "description": "Мониторинг документации метода Add a task to an outgoing call campaign в Mango Office Contact Center"
+  }
+]

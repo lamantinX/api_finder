@@ -1,0 +1,142 @@
+[
+  {
+    "service": "U-ON",
+    "method": "New lead",
+    "method_link": "https://api.u-on.ru/lead/create.json",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "U-ON",
+    "method": "New request",
+    "method_link": "https://api.u-on.ru/request/create.json",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "TargetSMS",
+    "method": "Send SMS",
+    "method_link": "https://sms.targetsms.ru/sendsmsjson.php",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "Bizon 365",
+    "method": "Add subscriber",
+    "method_link": "https://online.bizon365.ru/api/v1/webinars/subpages/addSubscriber",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "ForClasses",
+    "method": "Student Search",
+    "method_link": "https://api.moyklass.com/v1/company/users",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "ForClasses",
+    "method": "New student",
+    "method_link": "https://api.moyklass.com/v1/company/users",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "HubSpot",
+    "method": "Create new contact",
+    "method_link": "https://api.hubapi.com/crm/v3/objects/contacts",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "HubSpot",
+    "method": "Find contact",
+    "method_link": "https://api.hubapi.com/crm/v3/objects/contacts/search",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "Bitly",
+    "method": "Shorten a Link",
+    "method_link": "https://api-ssl.bitly.com/v4/shorten",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "Slack",
+    "method": "Send a message to a public channel",
+    "method_link": "https://slack.com/api/chat.postMessage",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "Slack",
+    "method": "Find a user by Email",
+    "method_link": "https://slack.com/api/users.lookupByEmail",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "Zoom",
+    "method": "Create meeting",
+    "method_link": "https://api.zoom.us/v2/users/me/meetings",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "Zoom",
+    "method": "Create webinar",
+    "method_link": "https://api.zoom.us/v2/users/me/webinars",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "Twilio",
+    "method": "Send SMS",
+    "method_link": "https://api.twilio.com/2010-04-01/Accounts/Messages.json",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "MailChimp",
+    "method": "Add subscriber to the list",
+    "method_link": "https://api.mailchimp.com/3.0/lists/members/",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "Activecampaign",
+    "method": "Create contact",
+    "method_link": "https://api-us1.com/api/3/contacts",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "Microsoft Office 365",
+    "method": "Create new contact",
+    "method_link": "https://graph.microsoft.com/v1.0/me/contacts",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "Microsoft Office 365",
+    "method": "Send email",
+    "method_link": "https://graph.microsoft.com/v1.0/me/messages/send",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "ClickUp",
+    "method": "Create task",
+    "method_link": "https://api.clickup.com/api/v2/list/task",
+    "documentation_url": null,
+    "found": false
+  },
+  {
+    "service": "Convertkit",
+    "method": "Add Subscriber to Form",
+    "method_link": "https://api.convertkit.com/v3/forms/subscribe",
+    "documentation_url": null,
+    "found": false
+  }
+]

@@ -1,0 +1,512 @@
+[
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-calls-v3/search/post-crm-v3-objects-calls-search",
+    "type": "html",
+    "name": "HubSpot API - New Call Logged",
+    "description": "Мониторинг документации метода New Call Logged в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/legacy/forms-v1/submissions/get-form-integrations-v1-submissions-forms-form_guid",
+    "type": "html",
+    "name": "HubSpot API - Form Submitted",
+    "description": "Мониторинг документации метода Form Submitted в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-meetings-v3/search/post-crm-v3-objects-meetings-search",
+    "type": "html",
+    "name": "HubSpot API - New Meeting Created",
+    "description": "Мониторинг документации метода New Meeting Created в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-meetings-v3/search/post-crm-v3-objects-meetings-search",
+    "type": "html",
+    "name": "HubSpot API - Meeting Outcome Updated",
+    "description": "Мониторинг документации метода Meeting Outcome Updated в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-tasks-v3/search/post-crm-v3-objects-tasks-search",
+    "type": "html",
+    "name": "HubSpot API - New Task",
+    "description": "Мониторинг документации метода New Task в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-contacts-v3/basic/post-crm-v3-objects-contacts",
+    "type": "html",
+    "name": "HubSpot API - Create new Contact",
+    "description": "Мониторинг документации метода Create new Contact в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-contacts-v3/basic/patch-crm-v3-objects-contacts-contactId",
+    "type": "html",
+    "name": "HubSpot API - Update Contact",
+    "description": "Мониторинг документации метода Update Contact в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/legacy/crm-contacts-v1/post-contacts-v1-contact-create-OrUpdate-email-contact-email",
+    "type": "html",
+    "name": "HubSpot API - Create or Update a Contact",
+    "description": "Мониторинг документации метода Create or Update a Contact в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Get a Contact by ID",
+    "description": "Мониторинг документации метода Get a Contact by ID в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-contacts-v3/search/post-crm-v3-objects-contacts-search",
+    "type": "html",
+    "name": "HubSpot API - Find Contact",
+    "description": "Мониторинг документации метода Find Contact в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-meetings-v3/search/post-crm-v3-objects-meetings-search",
+    "type": "html",
+    "name": "HubSpot API - Find Meeting",
+    "description": "Мониторинг документации метода Find Meeting в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Get a List of Contact associations by Type",
+    "description": "Мониторинг документации метода Get a List of Contact associations by Type в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-associations-v4/guide",
+    "type": "html",
+    "name": "HubSpot API - Get a List of Meeting associations by Type",
+    "description": "Мониторинг документации метода Get a List of Meeting associations by Type в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Get a List of Note associations by Type",
+    "description": "Мониторинг документации метода Get a List of Note associations by Type в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - New Deal",
+    "description": "Мониторинг документации метода New Deal в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Update the Deal",
+    "description": "Мониторинг документации метода Update the Deal в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-deals-v3/search/post-crm-v3-objects-0-3-search",
+    "type": "html",
+    "name": "HubSpot API - Find Deals",
+    "description": "Мониторинг документации метода Find Deals в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Get Deal by ID",
+    "description": "Мониторинг документации метода Get Deal by ID в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api/crm/associations",
+    "type": "html",
+    "name": "HubSpot API - Get a List of Deal associations by Type",
+    "description": "Мониторинг документации метода Get a List of Deal associations by Type в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-communications-v3/guide",
+    "type": "html",
+    "name": "HubSpot API - Associate a Communication with another Object",
+    "description": "Мониторинг документации метода Associate a Communication with another Object в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-tasks-v3/basic/post-crm-v3-objects-tasks",
+    "type": "html",
+    "name": "HubSpot API - Create new Task",
+    "description": "Мониторинг документации метода Create new Task в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-tasks-v3/basic/get-crm-v3-objects-tasks-taskId",
+    "type": "html",
+    "name": "HubSpot API - Find Task by ID",
+    "description": "Мониторинг документации метода Find Task by ID в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-tasks-v3/search/post-crm-v3-objects-tasks-search",
+    "type": "html",
+    "name": "HubSpot API - Search Tasks (by query text)",
+    "description": "Мониторинг документации метода Search Tasks (by query text) в HubSpot"
+  },
+  {
+    "url": "https://github.com",
+    "type": "html",
+    "name": "HubSpot API - Find Tasks associated to Contact ID",
+    "description": "Мониторинг документации метода Find Tasks associated to Contact ID в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-tasks-v3/basic/patch-crm-v3-objects-tasks-taskId",
+    "type": "html",
+    "name": "HubSpot API - Update Task",
+    "description": "Мониторинг документации метода Update Task в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-tasks-v3/guide",
+    "type": "html",
+    "name": "HubSpot API - Associate a Task with another Object",
+    "description": "Мониторинг документации метода Associate a Task with another Object в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Create new Ticket (BETA)",
+    "description": "Мониторинг документации метода Create new Ticket (BETA) в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-tickets-v3/basic/patch-crm-v3-objects-tickets-ticketId",
+    "type": "html",
+    "name": "HubSpot API - Update Ticket (BETA)",
+    "description": "Мониторинг документации метода Update Ticket (BETA) в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-notes-v3/guide",
+    "type": "html",
+    "name": "HubSpot API - Create new Note",
+    "description": "Мониторинг документации метода Create new Note в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-notes-v3/guide",
+    "type": "html",
+    "name": "HubSpot API - Update Note",
+    "description": "Мониторинг документации метода Update Note в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Associate a Note with another Object",
+    "description": "Мониторинг документации метода Associate a Note with another Object в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Associate a Meeting with another Object",
+    "description": "Мониторинг документации метода Associate a Meeting with another Object в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-properties-v3/core/get-crm-v3-properties-objectType-propertyName",
+    "type": "html",
+    "name": "HubSpot API - Get Object properties",
+    "description": "Мониторинг документации метода Get Object properties в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-properties-v3/core/patch-crm-v3-properties-objectType-propertyName",
+    "type": "html",
+    "name": "HubSpot API - Update an object property",
+    "description": "Мониторинг документации метода Update an object property в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/marketing-transactional-single-send-v3/single-send/post-marketing-v3-transactional-single-email-send",
+    "type": "html",
+    "name": "HubSpot API - Send a transactional email",
+    "description": "Мониторинг документации метода Send a transactional email в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/legacy/forms-v3-legacy/post-submissions-v3-integration-secure-submit-portalId-formGuid",
+    "type": "html",
+    "name": "HubSpot API - Submit data to a form",
+    "description": "Мониторинг документации метода Submit data to a form в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-pipelines-v3/pipelines/get-crm-v3-pipelines-objectType-pipelineId",
+    "type": "html",
+    "name": "HubSpot API - Get the pipeline of an object by ID",
+    "description": "Мониторинг документации метода Get the pipeline of an object by ID в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-pipelines-v3/pipeline-stages/get-crm-v3-pipelines-objectType-pipelineId-stages-stageId",
+    "type": "html",
+    "name": "HubSpot API - Get the pipeline stage of an object by ID",
+    "description": "Мониторинг документации метода Get the pipeline stage of an object by ID в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-line-items-v3/batch/post-crm-v3-objects-line_items-batch-create",
+    "type": "html",
+    "name": "HubSpot API - Link items of goods/services to a deal",
+    "description": "Мониторинг документации метода Link items of goods/services to a deal в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-products-v3/search/post-crm-v3-objects-products-search",
+    "type": "html",
+    "name": "HubSpot API - Product Search",
+    "description": "Мониторинг документации метода Product Search в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-crm-owners-v3/owners/get-crm-v3-owners-ownerId",
+    "type": "html",
+    "name": "HubSpot API - Search for the owner by Email",
+    "description": "Мониторинг документации метода Search for the owner by Email в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-companies-v3/basic/post-crm-v3-objects-companies",
+    "type": "html",
+    "name": "HubSpot API - Create a Company",
+    "description": "Мониторинг документации метода Create a Company в HubSpot"
+  },
+  {
+    "url": "https://api.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Update a Company",
+    "description": "Мониторинг документации метода Update a Company в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/search/guide",
+    "type": "html",
+    "name": "HubSpot API - Company search",
+    "description": "Мониторинг документации метода Company search в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-emails-v3/basic/post-crm-v3-objects-emails",
+    "type": "html",
+    "name": "HubSpot API - Create an Email Engagement",
+    "description": "Мониторинг документации метода Create an Email Engagement в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-emails-v3/guide",
+    "type": "html",
+    "name": "HubSpot API - Associate an Email Engagement with another Object",
+    "description": "Мониторинг документации метода Associate an Email Engagement with another Object в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-communications-v3/guide",
+    "type": "html",
+    "name": "HubSpot API - Create a Communication",
+    "description": "Мониторинг документации метода Create a Communication в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Associate a Deal with another Object",
+    "description": "Мониторинг документации метода Associate a Deal with another Object в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-line-items-v3/basic/get-crm-v3-objects-line_items-lineItemId",
+    "type": "html",
+    "name": "HubSpot API - Get Line Item by ID",
+    "description": "Мониторинг документации метода Get Line Item by ID в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-lists-v3/memberships/put-crm-v3-lists-listId-memberships-remove",
+    "type": "html",
+    "name": "HubSpot API - Remove Contacts From List",
+    "description": "Мониторинг документации метода Remove Contacts From List в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-lists-v3/memberships/put-crm-v3-lists-listId-memberships-add",
+    "type": "html",
+    "name": "HubSpot API - Add Contact to List",
+    "description": "Мониторинг документации метода Add Contact to List в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api/crm/associations",
+    "type": "html",
+    "name": "HubSpot API - Associate a Contact with another Object",
+    "description": "Мониторинг документации метода Associate a Contact with another Object в HubSpot"
+  },
+  {
+    "url": "https://github.com",
+    "type": "html",
+    "name": "HubSpot API - Associate a Company with another Object",
+    "description": "Мониторинг документации метода Associate a Company with another Object в HubSpot"
+  },
+  {
+    "url": "https://api.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Create a product",
+    "description": "Мониторинг документации метода Create a product в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-meetings-v3/guide",
+    "type": "html",
+    "name": "HubSpot API - Create Meeting",
+    "description": "Мониторинг документации метода Create Meeting в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-meetings-v3/basic/patch-crm-v3-objects-meetings-meetingId",
+    "type": "html",
+    "name": "HubSpot API - Update Meeting",
+    "description": "Мониторинг документации метода Update Meeting в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-associations-v4/guide",
+    "type": "html",
+    "name": "HubSpot API - Get a list of email associations",
+    "description": "Мониторинг документации метода Get a list of email associations в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-communications-v3/guide",
+    "type": "html",
+    "name": "HubSpot API - Log a LinkedIn message",
+    "description": "Мониторинг документации метода Log a LinkedIn message в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-companies-v3/basic/get-crm-v3-objects-companies-companyId",
+    "type": "html",
+    "name": "HubSpot API - Get Company by ID",
+    "description": "Мониторинг документации метода Get Company by ID в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/automation-sequences-v4/public-enrollments/post-automation-v4-sequences-enrollments",
+    "type": "html",
+    "name": "HubSpot API - Enroll contact in sequence",
+    "description": "Мониторинг документации метода Enroll contact in sequence в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/automation-sequences-v4/public-sequences/get-automation-v4-sequences-sequenceId",
+    "type": "html",
+    "name": "HubSpot API - Get details of a specific sequence by ID",
+    "description": "Мониторинг документации метода Get details of a specific sequence by ID в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Check if contact is enrolled in an active sequence",
+    "description": "Мониторинг документации метода Check if contact is enrolled in an active sequence в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-contacts-v3/search/post-crm-v3-objects-contacts-search",
+    "type": "html",
+    "name": "HubSpot API - New Contact Added",
+    "description": "Мониторинг документации метода New Contact Added в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-contacts-v3/search/post-crm-v3-objects-contacts-search",
+    "type": "html",
+    "name": "HubSpot API - Contact Updated",
+    "description": "Мониторинг документации метода Contact Updated в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/search/guide",
+    "type": "html",
+    "name": "HubSpot API - New Deal Added",
+    "description": "Мониторинг документации метода New Deal Added в HubSpot"
+  },
+  {
+    "url": "https://github.com",
+    "type": "html",
+    "name": "HubSpot API - Deal Updated",
+    "description": "Мониторинг документации метода Deal Updated в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - New deal added (Custom fields in row section)",
+    "description": "Мониторинг документации метода New deal added (Custom fields in row section) в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-deals-v3/search/post-crm-v3-objects-0-3-search",
+    "type": "html",
+    "name": "HubSpot API - Deal updated (Custom fields in row section)",
+    "description": "Мониторинг документации метода Deal updated (Custom fields in row section) в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - New Ticket",
+    "description": "Мониторинг документации метода New Ticket в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Update Ticket",
+    "description": "Мониторинг документации метода Update Ticket в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - New Company",
+    "description": "Мониторинг документации метода New Company в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Company Changed",
+    "description": "Мониторинг документации метода Company Changed в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - New Note",
+    "description": "Мониторинг документации метода New Note в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-emails-v3/search/post-crm-v3-objects-emails-search",
+    "type": "html",
+    "name": "HubSpot API - New Email Logged",
+    "description": "Мониторинг документации метода New Email Logged в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-lists-v3/list-app-membership/get-crm-v3-lists-listId-memberships-join-order",
+    "type": "html",
+    "name": "HubSpot API - New Contact in List",
+    "description": "Мониторинг документации метода New Contact in List в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-calls-v3/search/post-crm-v3-objects-calls-search",
+    "type": "html",
+    "name": "HubSpot API - New Call Logged",
+    "description": "Мониторинг документации метода New Call Logged в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/legacy/forms-v1/submissions/get-form-integrations-v1-submissions-forms-form_guid",
+    "type": "html",
+    "name": "HubSpot API - Form Submitted",
+    "description": "Мониторинг документации метода Form Submitted в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-meetings-v3/search/post-crm-v3-objects-meetings-search",
+    "type": "html",
+    "name": "HubSpot API - New Meeting Created",
+    "description": "Мониторинг документации метода New Meeting Created в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-meetings-v3/search/post-crm-v3-objects-meetings-search",
+    "type": "html",
+    "name": "HubSpot API - Meeting Outcome Updated",
+    "description": "Мониторинг документации метода Meeting Outcome Updated в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-tasks-v3/search/post-crm-v3-objects-tasks-search",
+    "type": "html",
+    "name": "HubSpot API - New Task",
+    "description": "Мониторинг документации метода New Task в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-contacts-v3/basic/post-crm-v3-objects-contacts",
+    "type": "html",
+    "name": "HubSpot API - Create new Contact",
+    "description": "Мониторинг документации метода Create new Contact в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-contacts-v3/basic/patch-crm-v3-objects-contacts-contactId",
+    "type": "html",
+    "name": "HubSpot API - Update Contact",
+    "description": "Мониторинг документации метода Update Contact в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/legacy/crm-contacts-v1/post-contacts-v1-contact-create-OrUpdate-email-contact-email",
+    "type": "html",
+    "name": "HubSpot API - Create or Update a Contact",
+    "description": "Мониторинг документации метода Create or Update a Contact в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com",
+    "type": "html",
+    "name": "HubSpot API - Get a Contact by ID",
+    "description": "Мониторинг документации метода Get a Contact by ID в HubSpot"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-contacts-v3/search/post-crm-v3-objects-contacts-search",
+    "type": "html",
+    "name": "HubSpot API - Find Contact",
+    "description": "Мониторинг документации метода Find Contact в HubSpot"
+  }
+]

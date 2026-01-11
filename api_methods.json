@@ -1,0 +1,467 @@
+[
+{
+    "name": "Ortto",
+    "method": "Add/Update Contact",
+    "method_link": "https://api2.autopilothq.com/v1/contact"
+  },
+  {
+    "name": "Hollihop",
+    "method": "New lead",
+    "method_link": "https://{{credential.234242}}/Api/V2/GetLeads"
+  },
+  {
+    "name": "Hollihop",
+    "method": "New invoice/payment (arrival to personal account)",
+    "method_link": "https://{{credential.234242}}/Api/V2/GetPayments"
+  },
+  {
+    "name": "Hollihop",
+    "method": "New applicant for studying",
+    "method_link": "https://{{credential.234242}}/Api/V2/GetStudyRequests"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Change of lead status",
+    "method_link": "https://{{credential.234242}}/Api/V2/GetLeads"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Add Lead",
+    "method_link": "http://{{credential.234242}}/Api/V2/AddLead"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Add payment (arrival to personal account)",
+    "method_link": "https://{{credential.234242}}/Api/V2/AddPayment"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Edit payment",
+    "method_link": "https://{{credential.234242}}/Api/V2/EditPayment"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Add EdUnit Payment",
+    "method_link": "https://{{credential.234242}}/Api/V2/AddEdUnitPayment"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Add Student From Lead",
+    "method_link": "https://{{credential.234242}}/Api/V2/AddStudentFromLead"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Set Lead Status",
+    "method_link": "https://{{credential.234242}}/Api/V2/SetLeadStatus"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Set client status",
+    "method_link": "https://{{credential.234242}}/Api/V2/SetClientStatus"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Add EdUnit lead",
+    "method_link": "https://{{credential.234242}}/Api/V2/AddEdUnitLead"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Add EdUnit Student",
+    "method_link": "https://{{credential.234242}}/Api/V2/AddEdUnitStudent"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Add Student",
+    "method_link": "https://{{credential.234242}}/Api/V2/AddStudent"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Ed. unit request",
+    "method_link": "https://{{credential.234242}}/Api/V2/GetEdUnits"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Add an applicant for studying",
+    "method_link": "https://{{credential.234242}}/Api/V2/AddStudyRequest"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Lead request",
+    "method_link": "https://{{credential.234242}}/Api/V2/GetLeads"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Request for an applicant for studying",
+    "method_link": "https://{{credential.234242}}/Api/V2/GetStudyRequests"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Request for an invoice/payment (arrival to personal account)",
+    "method_link": "https://{{credential.234242}}/Api/V2/GetPayments"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Editing custom Lead/Student fields",
+    "method_link": "http://{{credential.234242}}/Api/V2/EditUserExtraFields"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Upload statistics on webinars",
+    "method_link": "{{systemVar.domain}}/v3/stats/events"
+  },
+  {
+    "name": "MTS Link",
+    "method": "The webinar is completed",
+    "method_link": "{{systemVar.domain}}/v3/organization/events/schedule"
+  },
+  {
+    "name": "MTS Link",
+    "method": "The webinar is over. Get participants",
+    "method_link": "{{systemVar.domain}}/v3/organization/events/schedule\nhttps://userapi.webinar.ru/v3/eventsessions/{{data.eventSessionsID}}/participations"
+  },
+  {
+    "name": "MTS Link",
+    "method": "New participant of the planned event",
+    "method_link": "{{systemVar.domain}}/v3/eventsessions/{{data.eventsessionsID}}/participations"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Register a participant",
+    "method_link": "{{systemVar.domain}}/v3/eventsessions/{{credentialWizard.veb}}/register?utms[utm_source]={{data.utm_source}}&utms[utm_medium]={{data.utm_medium}}&utms[utm_campaign]={{data.utm_campaign}}&utms[utm_content]={{data.utm_campaign}}&utms[utm_term]={{data.utm_term}}"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Get statistics on participants",
+    "method_link": "{{systemVar.domain}}/v3/stats/users"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Get a file by its ID",
+    "method_link": "{{systemVar.domain}}/v3/fileSystem/file/{{data.fileID}}"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Receive chat messages",
+    "method_link": "{{systemVar.domain}}/v3/eventsessions/{{data.eventsessionID}}/chat"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Get a list of participants of the event",
+    "method_link": "{{systemVar.domain}}/v3/eventsessions/{{credentialWizard.veb}}/participations"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Send a message to the chat",
+    "method_link": "{{systemVar.domain}}/v3/eventsessions/{{data.eventsessionID}}/chat"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Get the results of passing the tests of a particular participant",
+    "method_link": "{{systemVar.domain}}/v3/users/{{data.userId}}/tests/stats"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Create a contact",
+    "method_link": "{{systemVar.domain}}/v3/users/{{data.userID}}/contacts"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Update a contact",
+    "method_link": "{{systemVar.domain}}/v3/contacts/{{data.id}}"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Contact Search",
+    "method_link": "{{systemVar.domain}}/v3/contacts/search"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Add tags to contacts",
+    "method_link": "{{systemVar.domain}}/v3/contacts/tags/add"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Delete a contact",
+    "method_link": "{{systemVar.domain}}/v3/contacts/{{data.contactId}}"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Get the test results",
+    "method_link": "{{systemVar.domain}}/v3/tests/{{data.testId}}/results"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Create an event template",
+    "method_link": "{{systemVar.domain}}/v3/events"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Create an event",
+    "method_link": "{{systemVar.domain}}/v3/events/{{data.eventID}}/sessions"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Get information about the webinar",
+    "method_link": "{{systemVar.domain}}/v3/eventsessions/{{data.eventsessionID}}"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Invite a member to a group",
+    "method_link": "https://userapi.webinar.ru/v3/groups/{{data.group_id}}/invites?sendInvites={{data.sendInvites}}"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Get summarization and text transcription",
+    "method_link": "{{systemVar.domain}}/v3/transcript/{{data.transcriptId}}"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Get a list of text transcripts",
+    "method_link": "{{systemVar.domain}}/v3/eventsessions/{{data.eventSessions}}/transcript/list"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Register a participant for a series of events",
+    "method_link": "{{systemVar.domain}}/v3/events/{{credentialWizard.series}}/register?utms[utm_source]={{data.utm_source}}&utms[utm_medium]={{data.utm_medium}}&utms[utm_campaign]={{data.utm_campaign}}&utms[utm_content]={{data.utm_campaign}}&utms[utm_term]={{data.utm_term}}"
+  },
+  {
+    "name": "ChatArchitect.com for WhatsApp",
+    "method": "Send a Text",
+    "method_link": "https://api.chatarchitect.com/whatsappmessage"
+  },
+  {
+    "name": "ChatArchitect.com for WhatsApp",
+    "method": "Send an Audio",
+    "method_link": "https://api.chatarchitect.com/whatsappmessage"
+  },
+  {
+    "name": "ChatArchitect.com for WhatsApp",
+    "method": "Send an Image",
+    "method_link": "https://api.chatarchitect.com/whatsappmessage"
+  },
+  {
+    "name": "ChatArchitect.com for WhatsApp",
+    "method": "Send a Video",
+    "method_link": "https://api.chatarchitect.com/whatsappmessage"
+  },
+  {
+    "name": "ChatArchitect.com for WhatsApp",
+    "method": "Send a Document",
+    "method_link": "https://api.chatarchitect.com/whatsappmessage"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "New contact (data migration)",
+    "method_link": "nan"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Find contact",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contacts"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Create a deal",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/deals"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Create deal task",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/dealTasks?ownerType=deal"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Find deal by name",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3deals"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Find a deal by contact id",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/deals"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Subscribe/unsubscribe a contact to the list",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contactLists"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Update deal by id",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/deals/{{data.dealid}}"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Create contact",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contacts"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Create/update contact",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contact/sync"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "New contact (data migration)",
+    "method_link": "NaN"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Create contact",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contacts"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Create/update contact",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contact/sync"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Find contact",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contacts"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Create a deal",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/deals"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Create deal task",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/dealTasks?ownerType=deal"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Find deal by name",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3deals"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Find a deal by contact id",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/deals"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Update deal by id",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/deals/{{data.dealid}}"
+  },
+  {
+    "name": "Activecampaign",
+    "method": "Subscribe/unsubscribe a contact to the list",
+    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contactLists"
+  },
+  {
+    "name": "Eyenewton",
+    "method": "Call",
+    "method_link": "https://eyenewton.ru/api/v1/json"
+  },
+  {
+    "name": "Eyenewton",
+    "method": "Create Call",
+    "method_link": "https://eyenewton.ru/api/v1/json"
+  },
+  {
+    "name": "Eyenewton",
+    "method": "Create Application Request",
+    "method_link": "https://eyenewton.ru/api/v1/json"
+  },
+  {
+    "name": "Eyenewton",
+    "method": "Load deal",
+    "method_link": "https://eyenewton.ru/api/v1/json"
+  },
+  {
+    "name": "AlphaSMS",
+    "method": "SMS",
+    "method_link": "https://alphasms.ua/api/json.php"
+  },
+  {
+    "name": "AlphaSMS",
+    "method": "Text message to Viber",
+    "method_link": "https://alphasms.ua/api/json.php"
+  },
+  {
+    "name": "AlphaSMS",
+    "method": "Text+link to Viber",
+    "method_link": "https://alphasms.ua/api/json.php"
+  },
+  {
+    "name": "AlphaSMS",
+    "method": "Text+image to Viber",
+    "method_link": "https://alphasms.ua/api/json.php"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Find subscriber by name",
+    "method_link": "https://api.manychat.com/fb/subscriber/findByName"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Create subscriber",
+    "method_link": "https://api.manychat.com/fb/subscriber/createSubscriber"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Get page info",
+    "method_link": "https://api.manychat.com/fb/page/getInfo"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Add tag to subscriber by tag id",
+    "method_link": "https://api.manychat.com/fb/subscriber/addTag"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Add tag to subscriber by tag name",
+    "method_link": "https://api.manychat.com/fb/subscriber/addTagByName"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Remove tag from subscriber by tag id",
+    "method_link": "https://api.manychat.com/fb/subscriber/removeTag"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Remove tag from subscriber by tag name",
+    "method_link": "https://api.manychat.com/fb/subscriber/removeTagByName"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Send text message to subscriber",
+    "method_link": "https://api.manychat.com/fb/sending/sendContent"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Send flow to subscriber",
+    "method_link": "https://api.manychat.com/fb/sending/sendFlow"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Set custom field by name",
+    "method_link": "https://api.manychat.com/fb/subscriber/setCustomFieldByName"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Find subscriber by id",
+    "method_link": "https://api.manychat.com/fb/subscriber/getInfo"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Get page tags",
+    "method_link": "https://api.manychat.com/fb/page/getTags"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Remove tag from page by tag id",
+    "method_link": "https://api.manychat.com/fb/page/removeTag"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Remove tag from page by tag name",
+    "method_link": "https://api.manychat.com/fb/page/removeTagByName"
+  },
+  {
+    "name": "ManyChat",
+    "method": "Search Subscriber by Phone or Email",
+    "method_link": "https://api.manychat.com/fb/subscriber/findBySystemField"
+  }
+]

@@ -1,0 +1,457 @@
+[
+  {
+    "name": "SMS.RU",
+    "method": "Send SMS",
+    "method_link": "http://sms.ru/sms/send?json=1&partner_id=147064&api_id={{credential.token}}"
+  },
+  {
+    "name": "InSales",
+    "method": "Contact updated",
+    "method_link": "{{credential.domain}}/admin/clients.json"
+  },
+  {
+    "name": "InSales",
+    "method": "New client",
+    "method_link": "{{credential.domain}}/admin/clients.json"
+  },
+  {
+    "name": "InSales",
+    "method": "New order",
+    "method_link": "{{credential.domain}}/admin/orders.json\n{{credential.domain}}/admin/orders/{{data.orderId}}.json"
+  },
+  {
+    "name": "InSales",
+    "method": "Update order by ID",
+    "method_link": "{{credential.domain}}/admin/orders/{{data.orderId}}.json\n{{credential.domain}}/admin/orders/{{data.orderId}}.json"
+  },
+  {
+    "name": "CoMagic",
+    "method": "Call",
+    "method_link": "https://dataapi.comagic.ru/v2.0"
+  },
+  {
+    "name": "CoMagic",
+    "method": "Set Sale tag",
+    "method_link": "https://dataapi.comagic.ru/v2.0"
+  },
+  {
+    "name": "CoMagic",
+    "method": "Set tag",
+    "method_link": "https://dataapi.comagic.ru/v2.0"
+  },
+  {
+    "name": "CoMagic",
+    "method": "Unset tag",
+    "method_link": "https://dataapi.comagic.ru/v2.0"
+  },
+  {
+    "name": "CoMagic",
+    "method": "New offline message",
+    "method_link": "https://dataapi.comagic.ru/v2.0"
+  },
+  {
+    "name": "CoMagic",
+    "method": "New call",
+    "method_link": "https://dataapi.comagic.ru/v2.0"
+  },
+  {
+    "name": "MailChimp",
+    "method": "New subscriber in the list",
+    "method_link": "{{auth.domain}}/3.0/lists/{{credentialWizard.listId}}/members"
+  },
+  {
+    "name": "MailChimp",
+    "method": "New Campaign",
+    "method_link": "{{auth.domain}}/3.0/campaigns"
+  },
+  {
+    "name": "MailChimp",
+    "method": "New List/Audience",
+    "method_link": "{{auth.domain}}/3.0/lists"
+  },
+  {
+    "name": "MailChimp",
+    "method": "Add subscriber to the list",
+    "method_link": "{{auth.domain}}/3.0/lists/{{credentialWizard.listId}}/members/"
+  },
+  {
+    "name": "MailChimp",
+    "method": "Add a tag to a subscriber",
+    "method_link": "{{auth.domain}}/3.0/lists/{{credentialWizard.listIdWizWthCustom}}/members/"
+  },
+  {
+    "name": "MailChimp",
+    "method": "Remove tag from subscriber",
+    "method_link": "{{auth.domain}}/3.0/lists/{{credentialWizard.listIdWizWthCustom}}/members/"
+  },
+  {
+    "name": "MailChimp",
+    "method": "Create campaign",
+    "method_link": "{{auth.domain}}/3.0/campaigns"
+  },
+  {
+    "name": "MailChimp",
+    "method": "Add Note to Subscriber",
+    "method_link": "{{auth.domain}}/3.0/lists/{{data.list_id}}/members/"
+  },
+  {
+    "name": "MailChimp",
+    "method": "Send Campaign",
+    "method_link": "{{auth.damain}}/3.0/campaigns/{{data.id}}/actions/send"
+  },
+  {
+    "name": "MailChimp",
+    "method": "Archive Subscriber",
+    "method_link": "{{auth.damain}}/3.0/lists/{{data.list_id}}/members/{{data.email}}"
+  },
+  {
+    "name": "MailChimp",
+    "method": "Add an event for a list member.",
+    "method_link": "{{auth.domain}}/3.0/lists/{{data.list_id}}/members/{{data.email}}/events"
+  },
+  {
+    "name": "CallTracking.ru",
+    "method": "New call",
+    "method_link": "https://calltracking.ru/api/get_data.php"
+  },
+  {
+    "name": "CallTracking.ru",
+    "method": "New request",
+    "method_link": "https://calltracking.ru/api/get_form_data.php"
+  },
+  {
+    "name": "CallTracking.ru",
+    "method": "New chat",
+    "method_link": "https://calltracking.ru/api/v2/create_chat"
+  },
+  {
+    "name": "CallTracking.ru",
+    "method": "New Callback",
+    "method_link": "https://calltracking.ru/api/v2/create_callback"
+  },
+  {
+    "name": "CallTracking.ru",
+    "method": "New lead",
+    "method_link": "https://calltracking.ru/api/v2/create_deal"
+  },
+  {
+    "name": "SendPulse",
+    "method": "New contact",
+    "method_link": "https://api.sendpulse.com/addressbooks/{{credentialWizard.addressBookId}}/emails"
+  },
+  {
+    "name": "UniSender",
+    "method": "Download contact list",
+    "method_link": "https://api.unisender.com/ru/api/async/exportContacts?platform=albato\nhttps://api.unisender.com/ru/api/async/getTaskResult?platform=albato\n{{data.file}}?platform=albato"
+  },
+  {
+    "name": "UniSender",
+    "method": "Add a new contact",
+    "method_link": "https://api.unisender.com/ru/api/subscribe?platform=albato"
+  },
+  {
+    "name": "UniSender",
+    "method": "Sending a single email (transactional)",
+    "method_link": "https://api.unisender.com/ru/api/sendEmail"
+  },
+  {
+    "name": "UniSender",
+    "method": "Sending a single SMS (transactional)",
+    "method_link": "https://api.unisender.com/ru/api/sendSms"
+  },
+  {
+    "name": "UniSender",
+    "method": "Create an Email newsletter",
+    "method_link": "https://api.unisender.com/ru/api/createEmailMessage?platform=albato"
+  },
+  {
+    "name": "UniSender",
+    "method": "Send a previously created Email newsletter",
+    "method_link": "https://api.unisender.com/ru/api/createCampaign?platform=albato"
+  },
+  {
+    "name": "UniSender",
+    "method": "Create an SMS newsletter",
+    "method_link": "https://api.unisender.com/ru/api/createSmsMessage"
+  },
+  {
+    "name": "UniSender",
+    "method": "Send a previously created SMS newsletter",
+    "method_link": "https://api.unisender.com/ru/api/createCampaign?platform=albato"
+  },
+  {
+    "name": "UniSender",
+    "method": "Exclude a contact from one or more lists",
+    "method_link": "https://api.unisender.com/ru/api/exclude?platform=albato"
+  },
+  {
+    "name": "UniSender",
+    "method": "Unsubscribe the recipient from the mailing list",
+    "method_link": "https://api.unisender.com/ru/api/unsubscribe?platform=albato"
+  },
+  {
+    "name": "UniSender",
+    "method": "Get contact information by Email",
+    "method_link": "https://api.unisender.com/en/api/getContact?platform=albato"
+  },
+  {
+    "name": "UniSender",
+    "method": "Create a new contact list",
+    "method_link": "https://api.unisender.com/ru/api/createList?platform=albato"
+  },
+  {
+    "name": "UniSender",
+    "method": "Change list properties",
+    "method_link": "https://api.unisender.com/ru/api/updateList"
+  },
+  {
+    "name": "UniSender",
+    "method": "Delete Contact List",
+    "method_link": "https://api.unisender.com/ru/api/deleteList"
+  },
+  {
+    "name": "UniSender",
+    "method": "Get email status",
+    "method_link": "https://api.unisender.com/ru/api/checkEmail"
+  },
+  {
+    "name": "Callibri",
+    "method": "Transfer advertising expenses from VK",
+    "method_link": "https://skvan.callibri.ru/vk_ads"
+  },
+  {
+    "name": "Callibri",
+    "method": "Create a contact ",
+    "method_link": "https://api.callibri.ru/projects/{{credentialWizard.site}}/crm/contacts"
+  },
+  {
+    "name": "Callibri",
+    "method": "Create a message (Lead + Contact)",
+    "method_link": "https://api.callibri.ru/projects/{{credentialWizard.site}}/crm/lids"
+  },
+  {
+    "name": "Callibri",
+    "method": "Search for contact ID by phone and email",
+    "method_link": "https://api.callibri.ru/crm/contact?site_id={{data.project_id}}"
+  },
+  {
+    "name": "Callibri",
+    "method": "Search for a contact by ID",
+    "method_link": "https://api.callibri.ru/crm/contact?site_id={{data.project_id}}&crm_client_id={{data.id}}"
+  },
+  {
+    "name": "Callibri",
+    "method": "Get the chat history",
+    "method_link": "https://api.callibri.ru/chat/history"
+  },
+  {
+    "name": "Callibri",
+    "method": "Transfer advertising expenses from VK",
+    "method_link": "https://skvan.callibri.ru/vk_ads"
+  },
+  {
+    "name": "Callibri",
+    "method": "Create a contact ",
+    "method_link": "https://api.callibri.ru/projects/{{credentialWizard.site}}/crm/contacts"
+  },
+  {
+    "name": "Callibri",
+    "method": "Create a message (Lead + Contact)",
+    "method_link": "https://api.callibri.ru/projects/{{credentialWizard.site}}/crm/lids"
+  },
+  {
+    "name": "Callibri",
+    "method": "Search for contact ID by phone and email",
+    "method_link": "https://api.callibri.ru/crm/contact?site_id={{data.project_id}}"
+  },
+  {
+    "name": "Callibri",
+    "method": "Search for a contact by ID",
+    "method_link": "https://api.callibri.ru/crm/contact?site_id={{data.project_id}}&crm_client_id={{data.id}}"
+  },
+  {
+    "name": "Callibri",
+    "method": "Get the chat history",
+    "method_link": "https://api.callibri.ru/chat/history"
+  },
+  {
+    "name": "CallKeeper",
+    "method": "Calls",
+    "method_link": "https://api.callkeeper.ru/getCallsInfo"
+  },
+  {
+    "name": "CallKeeper",
+    "method": "Call request",
+    "method_link": "https://api.callkeeper.ru/orderCall"
+  },
+  {
+    "name": "Mango Office",
+    "method": "New deal",
+    "method_link": "https://widgets-api.mango-office.ru/v1/calltracking/{{data.widgetId}}/deals/albato"
+  },
+  {
+    "name": "Mango Office",
+    "method": "Call notification",
+    "method_link": "https://widgets-api.mango-office.ru/v1/calltracking/externalCall"
+  },
+  {
+    "name": "Mango Office",
+    "method": "Route a call",
+    "method_link": "https://app.mango-office.ru/vpbx/commands/route"
+  },
+  {
+    "name": "Mango Office",
+    "method": "Create a client",
+    "method_link": "https://app.mango-office.ru/vpbx/ab/contacts/create"
+  },
+  {
+    "name": "Mango Office",
+    "method": "Update client",
+    "method_link": "https://app.mango-office.ru/vpbx/ab/contacts/update"
+  },
+  {
+    "name": "Mango Office",
+    "method": "Make a call",
+    "method_link": "https://app.mango-office.ru/vpbx/commands/callback"
+  },
+  {
+    "name": "Mango Office",
+    "method": "Make a call on behalf of a group",
+    "method_link": "https://app.mango-office.ru/vpbx/commands/callback_group"
+  },
+  {
+    "name": "Mango Office",
+    "method": "Get a recording of the conversation",
+    "method_link": "https://app.mango-office.ru/vpbx/queries/recording/post"
+  },
+  {
+    "name": "Mango Office",
+    "method": "Employee list request",
+    "method_link": "https://app.mango-office.ru/vpbx/config/users/request"
+  },
+  {
+    "name": "UIS",
+    "method": "Call",
+    "method_link": "https://dataapi.uiscom.ru/v2.0"
+  },
+  {
+    "name": "UIS",
+    "method": "Set Sale tag",
+    "method_link": "https://dataapi.uiscom.ru/v2.0"
+  },
+  {
+    "name": "UIS",
+    "method": "Set tag",
+    "method_link": "https://dataapi.uiscom.ru/v2.0"
+  },
+  {
+    "name": "UIS",
+    "method": "Unset tag",
+    "method_link": "https://dataapi.uiscom.ru/v2.0"
+  },
+  {
+    "name": "UIS",
+    "method": "New offline message",
+    "method_link": "https://dataapi.uiscom.ru/v2.0"
+  },
+  {
+    "name": "UIS",
+    "method": "New call",
+    "method_link": "https://dataapi.uiscom.ru/v2.0"
+  },
+  {
+    "name": "SendBox",
+    "method": "New contact",
+    "method_link": "https://mailer-api.i.bizml.ru/addressbooks/{{credentialWizard.addressBookId}}/emails"
+  },
+  {
+    "name": "CallGear",
+    "method": "Call",
+    "method_link": "https://dataapi.callgear.com/v2.0"
+  },
+  {
+    "name": "CallGear",
+    "method": "Set Sale tag",
+    "method_link": "https://dataapi.callgear.com/v2.0"
+  },
+  {
+    "name": "CallGear",
+    "method": "Set tag",
+    "method_link": "https://dataapi.callgear.com/v2.0"
+  },
+  {
+    "name": "CallGear",
+    "method": "Unset tag",
+    "method_link": "https://dataapi.callgear.com/v2.0"
+  },
+  {
+    "name": "CallGear",
+    "method": "New offline message",
+    "method_link": "https://dataapi.callgear.com/v2.0"
+  },
+  {
+    "name": "CallGear",
+    "method": "New call",
+    "method_link": "https://dataapi.callgear.com/v2.0"
+  },
+  {
+    "name": "UseDesk",
+    "method": "Create a ticket",
+    "method_link": "https://api.usedesk.ru/create/ticket"
+  },
+  {
+    "name": "UseDesk",
+    "method": "Update ticket by ID",
+    "method_link": "https://api.usedesk.ru/update/ticket"
+  },
+  {
+    "name": "UseDesk",
+    "method": "Find ticket by ID",
+    "method_link": "https://api.usedesk.ru/ticket"
+  },
+  {
+    "name": "UseDesk",
+    "method": "Add comment",
+    "method_link": "https://api.usedesk.ru/create/comment"
+  },
+  {
+    "name": "UseDesk",
+    "method": "Find a tag",
+    "method_link": "https://api.usedesk.ru/tags"
+  },
+  {
+    "name": "UseDesk",
+    "method": "Find client",
+    "method_link": "https://api.usedesk.ru/clients"
+  },
+  {
+    "name": "Senler",
+    "method": "Add subscriber",
+    "method_link": "https://senler.ru/api/subscribers/add"
+  },
+  {
+    "name": "Senler",
+    "method": "Find a subscriber",
+    "method_link": "https://senler.ru/api/subscribers/get"
+  },
+  {
+    "name": "Senler",
+    "method": "Getting a custom variable",
+    "method_link": "https://senler.ru/api/vars/get"
+  },
+  {
+    "name": "Mango Office Contact Center",
+    "method": "Create a task in the call center",
+    "method_link": "https://app.mango-office.ru/cc/task/add"
+  },
+  {
+    "name": "Mango Office Contact Center",
+    "method": "Find contact",
+    "method_link": "https://app.mango-office.ru/vpbx/ab/contact/init"
+  },
+  {
+    "name": "Mango Office Contact Center",
+    "method": "Add a task to an outgoing call campaign",
+    "method_link": "https://app.mango-office.ru/vpbx/tasks/push"
+  }
+]

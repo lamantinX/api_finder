@@ -1,0 +1,502 @@
+[
+  {
+    "name": "MindBox",
+    "method": "Uploaded audience",
+    "method_link": "https://{{credential.domain}}/v3/operations/sync?operation={{data.operation}}\nhttps://{{credential.domain}}/v3/operations/sync?operation={{data.operation}}\n{{data.exportUrl}}"
+  },
+  {
+    "name": "MindBox",
+    "method": "Create or update an order (Async)",
+    "method_link": "https://{{credential.domain}}/v3/operations/async?operation={{data.operation}}"
+  },
+  {
+    "name": "MindBox",
+    "method": "Create or update an order (Sync)",
+    "method_link": "https://{{credential.domain}}/v3/operations/sync?operation={{data.operation}}"
+  },
+  {
+    "name": "MindBox",
+    "method": "Create a client (Async)",
+    "method_link": "https://{{credential.domain}}/v3/operations/async?operation={{data.operation}}"
+  },
+  {
+    "name": "MindBox",
+    "method": "Create a client (Sync)",
+    "method_link": "https://{{credential.domain}}/v3/operations/sync?operation={{data.operation}}"
+  },
+  {
+    "name": "MindBox",
+    "method": "Create and subscribe from lead forms",
+    "method_link": "https://{{credential.domain}}/v3/operations/async?operation=media.LeadAdsSubscrition"
+  },
+  {
+    "name": "MindBox",
+    "method": "Create or update a product",
+    "method_link": "https://{{credential.domain}}/v3/operations/async?operation={{data.operation}}"
+  },
+  {
+    "name": "MindBox",
+    "method": "Update a client",
+    "method_link": "https://{{credential.domain}}/v3/operations/async?operation={{data.operation}}"
+  },
+  {
+    "name": "MindBox",
+    "method": "Add action",
+    "method_link": "https://{{credential.domain}}/v3/operations/async?operation={{data.operation}}"
+  },
+  {
+    "name": "MindBox",
+    "method": "Send email",
+    "method_link": "https://{{credential.domain}}/v3/operations/async?operation={{data.operation}}"
+  },
+  {
+    "name": "MindBox",
+    "method": "Update order line status",
+    "method_link": "https://{{credential.domain}}/v3/operations/async?operation={{data.operation}}"
+  },
+  {
+    "name": "MindBox",
+    "method": "Get customer information",
+    "method_link": "https://{{credential.domain}}/v3/operations/sync?operation={{data.operation}}"
+  },
+  {
+    "name": "U-ON",
+    "method": "New lead",
+    "method_link": "https://api.u-on.ru/{{credential.api_key}}/lead/create.json"
+  },
+  {
+    "name": "U-ON",
+    "method": "New request",
+    "method_link": "https://api.u-on.ru/{{credential.api_key}}/request/create.json"
+  },
+  {
+    "name": "U-ON",
+    "method": "Update application",
+    "method_link": "https://api.u-on.ru/{{credential.api_key}}/request/update/{{data.id}}.json"
+  },
+  {
+    "name": "U-ON",
+    "method": "Add reminder in request",
+    "method_link": "https://api.u-on.ru/{{credential.api_key}}/reminder/create.json"
+  },
+  {
+    "name": "U-ON",
+    "method": "User create",
+    "method_link": "https://api.u-on.ru/{{credential.api_key}}/user/create.json"
+  },
+  {
+    "name": "U-ON",
+    "method": "Find a tourist",
+    "method_link": "https://api.u-on.ru/{{credential.api_key}}/user/search.json"
+  },
+  {
+    "name": "U-ON",
+    "method": "Find a tourist by email",
+    "method_link": "https://api.u-on.ru/{{credential.api_key}}/user/email.json"
+  },
+  {
+    "name": "U-ON",
+    "method": "Send message",
+    "method_link": "https://api.u-on.ru/{{credential.api_key}}/chat-message/create.json"
+  },
+  {
+    "name": "U-ON",
+    "method": "Find a tourist by phone",
+    "method_link": "https://api.u-on.ru/{{credential.api_key}}/user/phone/{{data.u_phone}}.json"
+  },
+  {
+    "name": "U-ON",
+    "method": "Application search",
+    "method_link": "https://api.u-on.ru/{{credential.api_key}}/request/search.json"
+  },
+  {
+    "name": "U-ON",
+    "method": "Search application by ID",
+    "method_link": "https://api.u-on.ru/{{credential.api_key}}/request/{{data.r_id_system}}.json"
+  },
+  {
+    "name": "TargetSMS",
+    "method": "Send SMS",
+    "method_link": "https://sms.targetsms.ru/sendsmsjson.php"
+  },
+  {
+    "name": "Klientiks CRM",
+    "method": "New visit/order",
+    "method_link": "https://klientiks.ru/clientix/Restapi/list/a/{{credential.account_id}}/u/{{credential.user_id}}/t/{{credential.access_token}}/m/AppointmentClientLinks/ik/orders/rvwk/status,statuses/?"
+  },
+  {
+    "name": "Klientiks CRM",
+    "method": "New client",
+    "method_link": "https://klientiks.ru/clientix/Restapi/add/a/{{credential.account_id}}/u/{{credential.user_id}}/t/{{credential.access_token}}/m/Clients/"
+  },
+  {
+    "name": "Klientiks CRM",
+    "method": "Update the client",
+    "method_link": "https://klientiks.ru/clientix/Restapi/edit/a/{{credential.account_id}}/u/{{credential.user_id}}/m/Clients/"
+  },
+  {
+    "name": "Klientiks CRM",
+    "method": "Add a session in single recording mode",
+    "method_link": "https://klientiks.ru/clientix/Restapi/add/a/{{credential.account_id}}/u/{{credential.user_id}}/m/Appointments/"
+  },
+  {
+    "name": "Klientiks CRM",
+    "method": "Edit a session in single recording mode",
+    "method_link": "https://klientiks.ru/clientix/Restapi/edit/a/{{credential.account_id}}/u/{{credential.user_id}}/m/Appointments/"
+  },
+  {
+    "name": "Klientiks CRM",
+    "method": "Get a customer by phone",
+    "method_link": "https://klientiks.ru/clientix/Restapi/list/a/{{credential.account_id}}/u/{{credential.user_id}}/m/getClientByPhone/phone/{{data.phone}}"
+  },
+  {
+    "name": "Klientiks CRM",
+    "method": "Add a call",
+    "method_link": "https://klientiks.ru/clientix/Restapi/add/a/{{credential.account_id}}/u/{{credential.user_id}}/m/Calls/"
+  },
+  {
+    "name": "Bizon 365",
+    "method": "Add subscriber",
+    "method_link": "https://online.bizon365.ru/api/v1/webinars/subpages/addSubscriber"
+  },
+  {
+    "name": "ForClasses",
+    "method": "Search for student",
+    "method_link": "https://api.moyklass.com/v1/company/users"
+  },
+  {
+    "name": "ForClasses",
+    "method": "New student",
+    "method_link": "https://api.moyklass.com/v1/company/users"
+  },
+  {
+    "name": "ForClasses",
+    "method": "Changing a Student",
+    "method_link": "https://api.moyklass.com/v1/company/users/{{data.id}}"
+  },
+  {
+    "name": "ForClasses",
+    "method": "Get a student by ID",
+    "method_link": "https://api.moyklass.com/v1/company/users/{{data.id}}"
+  },
+  {
+    "name": "ForClasses",
+    "method": "Add a student to the class",
+    "method_link": "https://app.moyklass.com/api/v1/class/join"
+  },
+  {
+    "name": "ForClasses",
+    "method": "New application (entry) to the group",
+    "method_link": "https://api.moyklass.com/v1/company/joins"
+  },
+  {
+    "name": "ForClasses",
+    "method": "Get an application (entry) by ID",
+    "method_link": "https://api.moyklass.com/v1/company/joins/{{data.idRequest}}"
+  },
+  {
+    "name": "ForClasses",
+    "method": "Search for a request (entry) to a group",
+    "method_link": "https://api.moyklass.com/v1/company/joins"
+  },
+  {
+    "name": "ForClasses",
+    "method": "Search for lesson",
+    "method_link": "https://api.moyklass.com/v1/company/lessons"
+  },
+  {
+    "name": "ForClasses",
+    "method": "Get subsciption by ID",
+    "method_link": "https://api.moyklass.com/v1/company/userSubscriptions/{{data.userSubscriptionId}}"
+  },
+  {
+    "name": "ForClasses",
+    "method": "Create a task",
+    "method_link": "https://api.moyklass.com/v1/company/tasks"
+  },
+  {
+    "name": "ForClasses",
+    "method": "Change a task",
+    "method_link": "https://api.moyklass.com/v1/company/tasks/{{data.id}}"
+  },
+  {
+    "name": "ForClasses",
+    "method": "Get tasks",
+    "method_link": "https://api.moyklass.com/v1/company/tasks"
+  },
+  {
+    "name": "ForClasses",
+    "method": "Get task by ID",
+    "method_link": "https://api.moyklass.com/v1/company/tasks/{{data.id}}"
+  },
+  {
+    "name": "ProfitCRM",
+    "method": "New lead",
+    "method_link": "https://form.profitcrm.ru/integration/common/"
+  },
+  {
+    "name": "SMS4B",
+    "method": "Send SMS",
+    "method_link": "https://sms4b.ru/ws/sms.asmx/SendSMS"
+  },
+  {
+    "name": "DashaMail",
+    "method": "Checking the email address for validity and presence in blacklists or unsubscribe status",
+    "method_link": "https://api.dashamail.com/?method=lists.check_email&username={{credential.username}}&password={{credential.password}}&format=json"
+  },
+  {
+    "name": "DashaMail",
+    "method": "Get the latest status of a specific email in address databases",
+    "method_link": "https://api.dashamail.com/?method=lists.last_status&username={{credential.username}}&password={{credential.password}}&format=json"
+  },
+  {
+    "name": "DashaMail",
+    "method": "Unsubscribe a subscriber from the database",
+    "method_link": "https://api.dashamail.com/?method=lists.unsubscribe_member&username={{credential.username}}&password={{credential.password}}&format=json"
+  },
+  {
+    "name": "DashaMail",
+    "method": "Forcibly triggering the auto-dispatch",
+    "method_link": "https://api.dashamail.com/?method=campaigns.force_auto&username={{credential.username}}&password={{credential.password}}&format=json"
+  },
+  {
+    "name": "DashaMail",
+    "method": "New subscriber",
+    "method_link": "https://api.dashamail.com/?method=lists.add_member&username={{credential.username}}&password={{credential.password}}&format=json"
+  },
+  {
+    "name": "DashaMail",
+    "method": "Find a subscriber",
+    "method_link": "https://api.dashamail.com/?method=lists.get_members&username={{credential.username}}&password={{credential.password}}&format=json"
+  },
+  {
+    "name": "DashaMail",
+    "method": "Editing a subscriber in the database",
+    "method_link": "https://api.dashamail.com/?method=lists.update_member&username={{credential.username}}&password={{credential.password}}&format=json"
+  },
+  {
+    "name": "DashaMail",
+    "method": "Updating the mailing list parameters",
+    "method_link": "https://api.dashamail.com/?method=campaigns.update&username={{credential.username}}&password={{credential.password}}&format=json"
+  },
+  {
+    "name": "DashaMail",
+    "method": "Creating an autoroute",
+    "method_link": "https://api.dashamail.com/?method=campaigns.create_auto&username={{credential.username}}&password={{credential.password}}&format=json"
+  },
+  {
+    "name": "DashaMail",
+    "method": "Creating a mailing list",
+    "method_link": "https://api.dashamail.com/?method=campaigns.create&username={{credential.username}}&password={{credential.password}}&format=json"
+  },
+  {
+    "name": "DashaMail",
+    "method": "Updating the auto-dispatch parameters",
+    "method_link": "https://api.dashamail.com/?method=campaigns.update_auto&username={{credential.username}}&password={{credential.password}}&format=json"
+  },
+  {
+    "name": "SMS Aero",
+    "method": "Sending an SMS message",
+    "method_link": "https://gate.smsaero.ru/v2/sms/send"
+  },
+  {
+    "name": "iqSMS",
+    "method": "Sending an SMS message",
+    "method_link": "https://api.iqsms.ru/messages/v2/send.json"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Create an order",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/orders"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Update the order",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/orders/{{data.id}}"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Retrieve a product",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products/{{data.id_product}}"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Delete product tag",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products/tags/{{data.id}}"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Retrieve a product attribute",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products/attributes/{{data.id}}"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Search product tag",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products/tags/{{data.id}}"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Add a product category",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products/categories"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Update a product attribute",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products/attributes/{{data.id}}"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Get product category",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products/categories/{{data.id}}"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Update a product category",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products/categories/{{data.id}}"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Delete product attribute",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products/categories/{{data.id}}"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Update product data",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products/{{data.id_product}}"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Delete a product category",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products/categories/{{data.id}}"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Create product tag",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products/tags"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Create a product attribute",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products/attributes"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Create a product",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Update product tag",
+    "method_link": "{{credential.domain}}/wp-json/wc/v3/products/tags/{{data.id}}"
+  },
+  {
+    "name": "WooCommerce",
+    "method": "Create an order note",
+    "method_link": "https://example.com/wp-json/wc/v3/orders/{{data.ordersId}}/notes"
+  },
+  {
+    "name": "BAZAR.Media",
+    "method": "Send Lead",
+    "method_link": "https://bazar.media/api/albato"
+  },
+  {
+    "name": "Karma",
+    "method": "Sending an SMS message",
+    "method_link": "http://p.pluskarma.ru/quick"
+  },
+  {
+    "name": "SMSC",
+    "method": "Sending an SMS message",
+    "method_link": "https://smsc.ru/sys/send.php"
+  },
+  {
+    "name": "i-digital direct",
+    "method": "Sending an SMS message",
+    "method_link": "https://direct.i-dgtl.ru/api/v1/message"
+  },
+  {
+    "name": "i-digital direct",
+    "method": "Sending a Viber message",
+    "method_link": "https://direct.i-dgtl.ru/api/v1/message"
+  },
+  {
+    "name": "i-digital direct",
+    "method": "Sending a VK message",
+    "method_link": "https://direct.i-dgtl.ru/api/v1/message"
+  },
+  {
+    "name": "SMS Pobeda",
+    "method": "Send SMS (neutral name)",
+    "method_link": "https://api.zmtech.ru:7778/v1/neutral"
+  },
+  {
+    "name": "Bitly",
+    "method": "Shorten a Link",
+    "method_link": "https://api-ssl.bitly.com/v4/shorten"
+  },
+  {
+    "name": "HubSpot",
+    "method": "New Contact Added",
+    "method_link": "https://api.hubapi.com/crm/v3/objects/contacts/search"
+  },
+  {
+    "name": "HubSpot",
+    "method": "Contact Updated",
+    "method_link": "https://api.hubapi.com/crm/v3/objects/contacts/search"
+  },
+  {
+    "name": "HubSpot",
+    "method": "New Deal Added",
+    "method_link": "https://api.hubapi.com/crm/v3/objects/deals/search"
+  },
+  {
+    "name": "HubSpot",
+    "method": "Deal Updated",
+    "method_link": "https://api.hubapi.com/crm/v3/objects/deals/search"
+  },
+  {
+    "name": "HubSpot",
+    "method": "New deal added (Custom fields in row section)",
+    "method_link": "https://api.hubapi.com/crm/v3/objects/deals/search"
+  },
+  {
+    "name": "HubSpot",
+    "method": "Deal updated (Custom fields in row section)",
+    "method_link": "https://api.hubapi.com/crm/v3/objects/deals/search"
+  },
+  {
+    "name": "HubSpot",
+    "method": "New Ticket",
+    "method_link": "https://api.hubapi.com/crm/v3/objects/tickets/search"
+  },
+  {
+    "name": "HubSpot",
+    "method": "Update Ticket",
+    "method_link": "https://api.hubapi.com/crm/v3/objects/tickets/search"
+  },
+  {
+    "name": "HubSpot",
+    "method": "New Company",
+    "method_link": "https://api.hubapi.com/crm/v3/objects/companies/search"
+  },
+  {
+    "name": "HubSpot",
+    "method": "Company Changed",
+    "method_link": "https://api.hubapi.com/crm/v3/objects/companies/search"
+  },
+  {
+    "name": "HubSpot",
+    "method": "New Note",
+    "method_link": "https://api.hubapi.com/crm/v3/objects/notes/search"
+  },
+  {
+    "name": "HubSpot",
+    "method": "New Email Logged",
+    "method_link": "https://api.hubapi.com/crm/v3/objects/emails/search"
+  },
+  {
+    "name": "HubSpot",
+    "method": "New Contact in List",
+    "method_link": "https://api.hubapi.com/crm/v3/lists/{{data.list}}/memberships/join-order\nhttps://api.hubapi.com/crm/v3/objects/contacts/{{data.recordId}}"
+  }
+]

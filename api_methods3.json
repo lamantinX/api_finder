@@ -1,0 +1,428 @@
+[
+
+{
+  "name": "HubSpot",
+  "method": "New Call Logged",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/calls/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Form Submitted",
+  "method_link": "https://api.hubapi.com/form-integrations/v1/submissions/forms/{{credentialWizard.formsWiz}}"
+},
+{
+  "name": "HubSpot",
+  "method": "New Meeting Created",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/meetings/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Meeting Outcome Updated",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/meetings/search"
+},
+{
+  "name": "HubSpot",
+  "method": "New Task",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/tasks/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Create new Contact",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/contacts"
+},
+{
+  "name": "HubSpot",
+  "method": "Update Contact",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/contacts/{{data.id}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Create or Update a Contact",
+  "method_link": "https://api.hubapi.com/contacts/v1/contact/createOrUpdate/email/{{data.email}}/"
+},
+{
+  "name": "HubSpot",
+  "method": "Get a Contact by ID",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/contacts/{{data.id}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Find Contact",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/contacts/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Find Meeting",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/meetings/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Get a List of Contact associations by Type",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/contacts/{{data.contactId}}/associations/{{data.toObjectType}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Get a List of Meeting associations by Type",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/meetings/{{data.contactId}}/associations/{{data.toObjectType}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Get a List of Note associations by Type",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/notes/{{data.contactId}}/associations/{{data.toObjectType}}"
+},
+{
+  "name": "HubSpot",
+  "method": "New Deal",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/deals"
+},
+{
+  "name": "HubSpot",
+  "method": "Update the Deal",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/deals/{{data.dealId}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Find Deals",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/deals/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Get Deal by ID",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/deals/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Get a List of Deal associations by Type",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/deals/{{data.contactId}}/associations/{{data.toObjectType}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Associate a Communication with another Object",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/communications/{{data.communicationId}}/associations/{{data.toObjectType}}/{{data.toObjectId}}/{{data.associationType}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Create new Task",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/tasks"
+},
+{
+  "name": "HubSpot",
+  "method": "Find Task by ID",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/tasks/{{data.id}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Search Tasks (by query text)",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/tasks/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Find Tasks associated to Contact ID",
+  "method_link": "https://api.hubapi.com/crm/v3/associations/contacts/tasks/batch/read"
+},
+{
+  "name": "HubSpot",
+  "method": "Update Task",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/tasks/{{data.id}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Associate a Task with another Object",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/tasks/{{data.dealId}}/associations/{{data.toObjectType}}/{{data.toObjectId}}/{{data.associationType}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Create new Ticket (BETA)",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/tickets"
+},
+{
+  "name": "HubSpot",
+  "method": "Update Ticket (BETA)",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/ticket/{{data.id}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Create new Note",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/notes"
+},
+{
+  "name": "HubSpot",
+  "method": "Update Note",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/notes/{{data.id}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Associate a Note with another Object",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/notes/{{data.dealId}}/associations/{{data.toObjectType}}/{{data.toObjectId}}/{{data.associationType}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Associate a Meeting with another Object",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/meeting/{{data.dealId}}/associations/{{data.toObjectType}}/{{data.toObjectId}}/{{data.associationType}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Get Object properties",
+  "method_link": "https://api.hubapi.com/crm/v3/properties/{{data.objectType}}/{{data.propertyName}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Update an object property",
+  "method_link": "https://api.hubapi.com/crm/v3/properties/{{data.objectType}}/{{data.propertyName}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Send a transactional email",
+  "method_link": "https://api.hubapi.com/marketing/v3/transactional/single-email/send"
+},
+{
+  "name": "HubSpot",
+  "method": "Submit data to a form",
+  "method_link": "https://api.hsforms.com/submissions/v3/integration/secure/submit/{{data.portalId}}/{{credentialWizard.formsWiz}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Get the pipeline of an object by ID",
+  "method_link": "https://api.hubapi.com/crm/v3/pipelines/{{data.objectType}}/{{data.pipelineId}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Get the pipeline stage of an object by ID",
+  "method_link": "https://api.hubapi.com/crm/v3/pipelines/{{data.objectType}}/{{data.pipelineId}}/stages/{{data.stageId}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Link items of goods/services to a deal",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/line_items/batch/create"
+},
+{
+  "name": "HubSpot",
+  "method": "Product Search",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/products/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Search for the owner by Email",
+  "method_link": "https://api.hubapi.com/crm/v3/owners/"
+},
+{
+  "name": "HubSpot",
+  "method": "Create a Company",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/companies"
+},
+{
+  "name": "HubSpot",
+  "method": "Update a Company",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/companies/{{data.id}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Company search",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/companies/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Create an Email Engagement",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/emails"
+},
+{
+  "name": "HubSpot",
+  "method": "Associate an Email Engagement with another Object",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/emails/{{data.engagementId}}/associations/{{data.toObjectType}}/{{data.toObjectId}}/{{data.associationType}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Create a Communication",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/communications"
+},
+{
+  "name": "HubSpot",
+  "method": "Associate a Deal with another Object",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/deals/{{data.dealId}}/associations/{{data.toObjectType}}/{{data.toObjectId}}/{{data.associationType}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Get Line Item by ID",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/line_items/{{data.lineItemId}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Remove Contacts From List",
+  "method_link": "https://api.hubapi.com/crm/v3/lists/{{data.list_id}}/memberships/remove"
+},
+{
+  "name": "HubSpot",
+  "method": "Add Contact to List",
+  "method_link": "https://api.hubapi.com/crm/v3/lists/{{data.list_id}}/memberships/add"
+},
+{
+  "name": "HubSpot",
+  "method": "Associate a Contact with another Object",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/contacts/{{data.contactId}}/associations/{{data.toObjectType}}/{{data.toObjectId}}/{{data.associationTypeId}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Associate a Company with another Object",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/companies/{{data.companyId}}/associations/{{data.toObjectType}}/{{{data.toObjectId}}/{{data.associationTypeId}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Create a product",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/products"
+},
+{
+  "name": "HubSpot",
+  "method": "Create Meeting",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/meetings"
+},
+{
+  "name": "HubSpot",
+  "method": "Update Meeting",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/meetings/{{data.id}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Get a list of email associations",
+  "method_link": "https://api.hubapi.com/crm/v4/objects/emails/{{data.id}}/"
+},
+{
+  "name": "HubSpot",
+  "method": "Log a LinkedIn message",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/communications"
+},
+{
+  "name": "HubSpot",
+  "method": "Get Company by ID",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/companies/{{data.id}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Enroll contact in sequence",
+  "method_link": "https://api.hubapi.com/automation/v4/sequences/enrollments?userId={{credentialWizard.user}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Get details of a specific sequence by ID",
+  "method_link": "https://api.hubapi.com/automation/v4/sequences/{{data.sequences_id}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Check if contact is enrolled in an active sequence",
+  "method_link": "https://api.hubapi.com/automation/v4/sequences/enrollments/contact/{{data.contactId}}"
+},
+{
+  "name": "HubSpot",
+  "method": "New Contact Added",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/contacts/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Contact Updated",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/contacts/search"
+},
+{
+  "name": "HubSpot",
+  "method": "New Deal Added",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/deals/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Deal Updated",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/deals/search"
+},
+{
+  "name": "HubSpot",
+  "method": "New deal added (Custom fields in row section)",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/deals/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Deal updated (Custom fields in row section)",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/deals/search"
+},
+{
+  "name": "HubSpot",
+  "method": "New Ticket",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/tickets/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Update Ticket",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/tickets/search"
+},
+{
+  "name": "HubSpot",
+  "method": "New Company",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/companies/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Company Changed",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/companies/search"
+},
+{
+  "name": "HubSpot",
+  "method": "New Note",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/notes/search"
+},
+{
+  "name": "HubSpot",
+  "method": "New Email Logged",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/emails/search"
+},
+{
+  "name": "HubSpot",
+  "method": "New Contact in List",
+  "method_link": "https://api.hubapi.com/crm/v3/lists/{{data.list}}/memberships/join-order\nhttps://api.hubapi.com/crm/v3/objects/contacts/{{data.recordId}}"
+},
+{
+  "name": "HubSpot",
+  "method": "New Call Logged",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/calls/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Form Submitted",
+  "method_link": "https://api.hubapi.com/form-integrations/v1/submissions/forms/{{credentialWizard.formsWiz}}"
+},
+{
+  "name": "HubSpot",
+  "method": "New Meeting Created",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/meetings/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Meeting Outcome Updated",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/meetings/search"
+},
+{
+  "name": "HubSpot",
+  "method": "New Task",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/tasks/search"
+},
+{
+  "name": "HubSpot",
+  "method": "Create new Contact",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/contacts"
+},
+{
+  "name": "HubSpot",
+  "method": "Update Contact",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/contacts/{{data.id}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Create or Update a Contact",
+  "method_link": "https://api.hubapi.com/contacts/v1/contact/createOrUpdate/email/{{data.email}}/"
+},
+{
+  "name": "HubSpot",
+  "method": "Get a Contact by ID",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/contacts/{{data.id}}"
+},
+{
+  "name": "HubSpot",
+  "method": "Find Contact",
+  "method_link": "https://api.hubapi.com/crm/v3/objects/contacts/search"
+}
+]
