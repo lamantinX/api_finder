@@ -1,0 +1,16 @@
+[
+  {
+    "service": "Todoist",
+    "doc_root_url": "https://developer.todoist.com",
+    "type": "documentation_root",
+    "source": "manual_known",
+    "description": "Корень документации для Todoist API"
+  },
+  {
+    "service": "Zoom",
+    "doc_root_url": "https://developers.zoom.us",
+    "type": "documentation_root",
+    "source": "manual_known",
+    "description": "Корень документации для Zoom API"
+  }
+]

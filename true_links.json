@@ -1,0 +1,74 @@
+[
+  {
+    "url": "https://developer.todoist.com/rest/v2/#reopen-a-task",
+    "type": "html",
+    "name": "Todoist API - Reopen a task",
+    "description": "Мониторинг документации метода Reopen a task в Todoist"
+  },
+  {
+    "url": "https://developer.todoist.com/rest/v2/#create-a-new-comment",
+    "type": "html",
+    "name": "Todoist API - Create a new comment to task",
+    "description": "Мониторинг документации метода Create a new comment to task в Todoist"
+  },
+  {
+    "url": "https://developer.todoist.com/rest/v2/#delete-a-project",
+    "type": "html",
+    "name": "Todoist API - Deleting a project",
+    "description": "Мониторинг документации метода Deleting a project в Todoist"
+  },
+  {
+    "url": "https://developer.todoist.com/rest/v2/#create-a-new-comment",
+    "type": "html",
+    "name": "Todoist API - Create a new comment to project",
+    "description": "Мониторинг документации метода Create a new comment to project в Todoist"
+  },
+  {
+    "url": "https://developer.livesklad.com/api/order#sozdanie-zakaza",
+    "type": "html",
+    "name": "Livesklad API - New order",
+    "description": "Мониторинг документации метода New order в Livesklad"
+  },
+  {
+    "url": "Похоже закрытая дока, у нас только 1 метод есть ",
+    "type": "html",
+    "name": "LocaSMS API - Send SMS(Beta)",
+    "description": "Мониторинг документации метода Send SMS(Beta) в LocaSMS"
+  },
+  {
+    "url": "https://apidoc.planfact.io/?utm_source=apiportal.ru&utm_medium=kartocka_reshenia&utm_campaign=portal_api#tag/Accrual-Operations-(Nachisleniya)/paths/~1api~1v1~1operations~1accrual~1%7BoperationId%7D/put",
+    "type": "html",
+    "name": "Planfact API - Edit accrual operation by ID",
+    "description": "Мониторинг документации метода Edit accrual operation by ID в Planfact"
+  },
+  {
+    "url": "https://apidoc.planfact.io/?utm_source=apiportal.ru&utm_medium=kartocka_reshenia&utm_campaign=portal_api#tag/InvoiceDocuments-(Scheta-na-oplatu)/paths/~1api~1v1~1invoice-documents/post",
+    "type": "html",
+    "name": "Planfact API - Create a new invoice",
+    "description": "Мониторинг документации метода Create a new invoice в Planfact"
+  },
+  {
+    "url": "https://connect.signl4.com/api/docs/v2/swagger.json",
+    "type": "json",
+    "name": "SIGNL4 API - Send alert",
+    "description": "Мониторинг документации метода Send alert в SIGNL4"
+  },
+  {
+    "url": "https://connect.signl4.com/api/docs/v2/swagger.json",
+    "type": "json",
+    "name": "SIGNL4 API - Resolve alert",
+    "description": "Мониторинг документации метода Resolve alert в SIGNL4"
+  },
+  {
+    "url": "https://www.postman.com/integrilla/wapi/request/7ica390/sendmessage-v1",
+    "type": "html",
+    "name": "Integrilla API - Send text message to SMS",
+    "description": "Мониторинг документации метода Send text message to SMS в Integrilla"
+  },
+  {
+    "url": "https://www.postman.com/integrilla/wapi/request/j7uyp19/sendmessage-v2",
+    "type": "html",
+    "name": "Integrilla API - Send text message with cascade system",
+    "description": "Мониторинг документации метода Send text message with cascade system в Integrilla"
+  }
+]

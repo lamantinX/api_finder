@@ -1,0 +1,64 @@
+{
+  "summary": {
+    "total_results": 3,
+    "successful_validations": 2,
+    "failed_validations": 1,
+    "validation_success_rate": 66.7,
+    "processing_date": "2026-01-23 15:30:45"
+  },
+  "validated_results": [
+    {
+      "service": "Todoist",
+      "method": "Create a new task",
+      "url": "https://developer.todoist.com/rest/v2/#create-a-new-task",
+      "validation_status": "success",
+      "validation_result": {
+        "method_found": true,
+        "confidence": 95,
+        "method_mentions": [
+          "Create a new task",
+          "POST /rest/v2/tasks"
+        ],
+        "documentation_quality": "excellent",
+        "relevant_sections": [
+          "API Reference",
+          "Tasks"
+        ],
+        "explanation": "Страница содержит полную документацию метода создания задач с примерами кода, параметрами и ответами."
+      },
+      "original_score": 45,
+      "error": null
+    },
+    {
+      "service": "Zoom",
+      "method": "Create meeting",
+      "url": "https://developers.zoom.us/docs/api/rest/reference/zoom-api/methods/#operation/meetingCreate",
+      "validation_status": "success",
+      "validation_result": {
+        "method_found": true,
+        "confidence": 88,
+        "method_mentions": [
+          "Create meeting",
+          "POST /v2/users/{userId}/meetings"
+        ],
+        "documentation_quality": "good",
+        "relevant_sections": [
+          "Meeting API",
+          "Create Meeting"
+        ],
+        "explanation": "Документация содержит описание метода создания встреч с основными параметрами."
+      },
+      "original_score": 38,
+      "error": null
+    },
+    {
+      "service": "UnknownAPI",
+      "method": "Some method",
+      "url": "https://unknown-api.com/docs",
+      "validation_status": "fetch_failed",
+      "validation_result": null,
+      "original_score": 15,
+      "error": "Не удалось загрузить страницу"
+    }
+  ]
+}

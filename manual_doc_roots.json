@@ -1,0 +1,37 @@
+[
+  {
+    "service": "Todoist",
+    "doc_root_url": "https://developer.todoist.com",
+    "type": "documentation_root",
+    "source": "manual",
+    "description": "Корень документации для Todoist API"
+  },
+  {
+    "service": "HubSpot",
+    "doc_root_url": "https://developers.hubspot.com",
+    "type": "documentation_root",
+    "source": "manual",
+    "description": "Корень документации для HubSpot API"
+  },
+  {
+    "service": "Slack",
+    "doc_root_url": "https://api.slack.com",
+    "type": "documentation_root",
+    "source": "manual",
+    "description": "Корень документации для Slack API"
+  },
+  {
+    "service": "Stripe",
+    "doc_root_url": "https://docs.stripe.com",
+    "type": "documentation_root",
+    "source": "manual",
+    "description": "Корень документации для Stripe API"
+  },
+  {
+    "service": "GitHub",
+    "doc_root_url": "https://docs.github.com",
+    "type": "documentation_root",
+    "source": "manual",
+    "description": "Корень документации для GitHub API"
+  }
+]

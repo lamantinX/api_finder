@@ -1,0 +1,320 @@
+[
+  {
+    "url": "https://www.twilio.com/docs/messaging/api/message-resource#create-a-message-resource",
+    "type": "html",
+    "name": "Twilio API - Send SMS",
+    "description": "Мониторинг документации метода Send SMS в Twilio"
+  },
+  {
+    "url": "https://www.twilio.com/docs/voice/api/call-resource",
+    "type": "html",
+    "name": "Twilio API - Make an outbound call to a phone number",
+    "description": "Мониторинг документации метода Make an outbound call to a phone number в Twilio"
+  },
+  {
+    "url": "https://github.com",
+    "type": "html",
+    "name": "Twilio API - Make an outbound call to a Twilio Client",
+    "description": "Мониторинг документации метода Make an outbound call to a Twilio Client в Twilio"
+  },
+  {
+    "url": "https://www.twilio.com/docs/voice/api/sip-making-calls",
+    "type": "html",
+    "name": "Twilio API - Make an outbound call to a SIP address",
+    "description": "Мониторинг документации метода Make an outbound call to a SIP address в Twilio"
+  },
+  {
+    "url": "https://www.twilio.com/docs/voice/api/call-resource?code-sample=code-create-a-call-resource-and-specify-a-statuscallbackevent&code-sdk-version=json",
+    "type": "html",
+    "name": "Twilio API - Make an outbound call to a phone number with TwiML",
+    "description": "Мониторинг документации метода Make an outbound call to a phone number with TwiML в Twilio"
+  },
+  {
+    "url": "https://smsimple.ru/api-http",
+    "type": "html",
+    "name": "SMSimple API - Send SMS",
+    "description": "Мониторинг документации метода Send SMS в SMSimple"
+  },
+  {
+    "url": "https://www.primegate.io/support/rabota-s-api-primegate",
+    "type": "html",
+    "name": "PrimeGate API - Create Contact",
+    "description": "Мониторинг документации метода Create Contact в PrimeGate"
+  },
+  {
+    "url": "https://www.primegate.io/support/rabota-s-api-primegate",
+    "type": "html",
+    "name": "PrimeGate API - Create Lead",
+    "description": "Мониторинг документации метода Create Lead в PrimeGate"
+  },
+  {
+    "url": "https://www.primegate.io/support/rabota-s-api-primegate",
+    "type": "html",
+    "name": "PrimeGate API - Create Deal",
+    "description": "Мониторинг документации метода Create Deal в PrimeGate"
+  },
+  {
+    "url": "https://support.mts.ru/mts_marketolog/rassilki-po-svoei-baze-pro-i-api-k-nim/dokumentatsiya-rest-api",
+    "type": "html",
+    "name": "MTS: Marketer API - Send an SMS",
+    "description": "Мониторинг документации метода Send an SMS в MTS: Marketer"
+  },
+  {
+    "url": "https://evok.readthedocs.io/",
+    "type": "html",
+    "name": "Electronic Vostok API - Send Message",
+    "description": "Мониторинг документации метода Send Message в Electronic Vostok"
+  },
+  {
+    "url": "https://developers.hubspot.com/docs/api-reference/crm-deals-v3/guide",
+    "type": "html",
+    "name": "DaCRM API - create a deal",
+    "description": "Мониторинг документации метода create a deal в DaCRM"
+  },
+  {
+    "url": "https://github.com/easyweek/oauth2-public-doc",
+    "type": "html",
+    "name": "EasyWeek API - New User Bookings",
+    "description": "Мониторинг документации метода New User Bookings в EasyWeek"
+  },
+  {
+    "url": "https://apps.make.com/easyweek?_gl=1*1ouwmym*_gcl_au*NTgxMjUwNDkwLjE3MzczODQ0MDY.*_ga*MTU4NDUyNjExNS4xNzM3Mzg0NDA0*_ga_MY0CJTCDSF*MTc0NDAxOTEwNi4xODYuMS4xNzQ0MDIyNjU3LjkuMC4w",
+    "type": "html",
+    "name": "EasyWeek API - New Bookings",
+    "description": "Мониторинг документации метода New Bookings в EasyWeek"
+  },
+  {
+    "url": "https://api.salesdrive.me",
+    "type": "html",
+    "name": "SalesDrive API - New order",
+    "description": "Мониторинг документации метода New order в SalesDrive"
+  },
+  {
+    "url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/dome_update_fields.htm",
+    "type": "html",
+    "name": "SalesDrive API - Add / update goods",
+    "description": "Мониторинг документации метода Add / update goods в SalesDrive"
+  },
+  {
+    "url": "https://devdocs.contaazul.com",
+    "type": "html",
+    "name": "Conta Azul API - Sales by emission date",
+    "description": "Мониторинг документации метода Sales by emission date в Conta Azul"
+  },
+  {
+    "url": "https://devdocs.contaazul.com",
+    "type": "html",
+    "name": "Conta Azul API - Create customer",
+    "description": "Мониторинг документации метода Create customer в Conta Azul"
+  },
+  {
+    "url": "https://devdocs.contaazul.com",
+    "type": "html",
+    "name": "Conta Azul API - Update customer",
+    "description": "Мониторинг документации метода Update customer в Conta Azul"
+  },
+  {
+    "url": "https://devdocs.contaazul.com",
+    "type": "html",
+    "name": "Conta Azul API - Get customer by ID",
+    "description": "Мониторинг документации метода Get customer by ID в Conta Azul"
+  },
+  {
+    "url": "https://devdocs.contaazul.com",
+    "type": "html",
+    "name": "Conta Azul API - Find customer by filter",
+    "description": "Мониторинг документации метода Find customer by filter в Conta Azul"
+  },
+  {
+    "url": "https://devdocs.contaazul.com/#!/Product/list",
+    "type": "html",
+    "name": "Conta Azul API - Create product",
+    "description": "Мониторинг документации метода Create product в Conta Azul"
+  },
+  {
+    "url": "https://devdocs.contaazul.com",
+    "type": "html",
+    "name": "Conta Azul API - Update product",
+    "description": "Мониторинг документации метода Update product в Conta Azul"
+  },
+  {
+    "url": "https://devdocs.contaazul.com/#!/Product/findById",
+    "type": "html",
+    "name": "Conta Azul API - Get product by ID",
+    "description": "Мониторинг документации метода Get product by ID в Conta Azul"
+  },
+  {
+    "url": "https://devdocs.contaazul.com/#!/Product/list",
+    "type": "html",
+    "name": "Conta Azul API - Find product by filter",
+    "description": "Мониторинг документации метода Find product by filter в Conta Azul"
+  },
+  {
+    "url": "https://devdocs.contaazul.com",
+    "type": "html",
+    "name": "Conta Azul API - Create service",
+    "description": "Мониторинг документации метода Create service в Conta Azul"
+  },
+  {
+    "url": "https://devdocs.contaazul.com",
+    "type": "html",
+    "name": "Conta Azul API - Update service",
+    "description": "Мониторинг документации метода Update service в Conta Azul"
+  },
+  {
+    "url": "https://devdocs.contaazul.com",
+    "type": "html",
+    "name": "Conta Azul API - Get service by ID",
+    "description": "Мониторинг документации метода Get service by ID в Conta Azul"
+  },
+  {
+    "url": "https://devdocs.contaazul.com",
+    "type": "html",
+    "name": "Conta Azul API - Find service by filter",
+    "description": "Мониторинг документации метода Find service by filter в Conta Azul"
+  },
+  {
+    "url": "https://devdocs.contaazul.com",
+    "type": "html",
+    "name": "Conta Azul API - Create sale",
+    "description": "Мониторинг документации метода Create sale в Conta Azul"
+  },
+  {
+    "url": "https://developers.contaazul.com",
+    "type": "html",
+    "name": "Conta Azul API - Update sale",
+    "description": "Мониторинг документации метода Update sale в Conta Azul"
+  },
+  {
+    "url": "https://azul.rs/api/1.0.0-alpha1",
+    "type": "html",
+    "name": "Conta Azul API - Get sale by ID",
+    "description": "Мониторинг документации метода Get sale by ID в Conta Azul"
+  },
+  {
+    "url": "https://devdocs.contaazul.com/#!/Customer/inactivate",
+    "type": "html",
+    "name": "Conta Azul API - Create contract",
+    "description": "Мониторинг документации метода Create contract в Conta Azul"
+  },
+  {
+    "url": "https://apps.make.com/finolog",
+    "type": "html",
+    "name": "Finolog API - New invoice for payment (issued for the current day)",
+    "description": "Мониторинг документации метода New invoice for payment (issued for the current day) в Finolog"
+  },
+  {
+    "url": "https://api.finolog.ru",
+    "type": "html",
+    "name": "Finolog API - Changed account data",
+    "description": "Мониторинг документации метода Changed account data в Finolog"
+  },
+  {
+    "url": "https://apps.make.com/finolog",
+    "type": "html",
+    "name": "Finolog API - New order (formed for the current day)",
+    "description": "Мониторинг документации метода New order (formed for the current day) в Finolog"
+  },
+  {
+    "url": "https://apps.make.com/finolog",
+    "type": "html",
+    "name": "Finolog API - Order data changed",
+    "description": "Мониторинг документации метода Order data changed в Finolog"
+  },
+  {
+    "url": "https://api.finolog.ru",
+    "type": "html",
+    "name": "Finolog API - Create contractor",
+    "description": "Мониторинг документации метода Create contractor в Finolog"
+  },
+  {
+    "url": "https://apps.make.com/finolog",
+    "type": "html",
+    "name": "Finolog API - Create Item",
+    "description": "Мониторинг документации метода Create Item в Finolog"
+  },
+  {
+    "url": "https://apps.make.com/finolog",
+    "type": "html",
+    "name": "Finolog API - Create an order",
+    "description": "Мониторинг документации метода Create an order в Finolog"
+  },
+  {
+    "url": "https://help.finolog.ru/article/4209",
+    "type": "html",
+    "name": "Finolog API - Get order all details by ID",
+    "description": "Мониторинг документации метода Get order all details by ID в Finolog"
+  },
+  {
+    "url": "https://apps.make.com/finolog",
+    "type": "html",
+    "name": "Finolog API - Create an order",
+    "description": "Мониторинг документации метода Create an order в Finolog"
+  },
+  {
+    "url": "https://developers.kit.com",
+    "type": "html",
+    "name": "Kit API - Add Subscriber to Form",
+    "description": "Мониторинг документации метода Add Subscriber to Form в Kit"
+  },
+  {
+    "url": "https://developers.kit.com",
+    "type": "html",
+    "name": "Kit API - Tag a subscriber",
+    "description": "Мониторинг документации метода Tag a subscriber в Kit"
+  },
+  {
+    "url": "https://developers.kit.com/api-reference/v3/sequences",
+    "type": "html",
+    "name": "Kit API - Add subscriber to a sequence",
+    "description": "Мониторинг документации метода Add subscriber to a sequence в Kit"
+  },
+  {
+    "url": "https://developers.kit.com/api-reference/purchases/create-a-purchase",
+    "type": "html",
+    "name": "Kit API - Create a Purchase",
+    "description": "Мониторинг документации метода Create a Purchase в Kit"
+  },
+  {
+    "url": "https://developers.kit.com",
+    "type": "html",
+    "name": "Kit API - Remove tag from a subscriber by email",
+    "description": "Мониторинг документации метода Remove tag from a subscriber by email в Kit"
+  },
+  {
+    "url": "https://dev.clickmeeting.com/api-doc/",
+    "type": "html",
+    "name": "Clickmeeting API - New contact",
+    "description": "Мониторинг документации метода New contact в Clickmeeting"
+  },
+  {
+    "url": "https://dev.clickmeeting.com/api-guide/conferences/create-conference/",
+    "type": "html",
+    "name": "Clickmeeting API - Adding new conference room",
+    "description": "Мониторинг документации метода Adding new conference room в Clickmeeting"
+  },
+  {
+    "url": "https://dev.clickmeeting.com/api-guide/registration/register/",
+    "type": "html",
+    "name": "Clickmeeting API - Registration of a participant",
+    "description": "Мониторинг документации метода Registration of a participant в Clickmeeting"
+  },
+  {
+    "url": "https://developer.todoist.com",
+    "type": "html",
+    "name": "Todoist API - New task",
+    "description": "Мониторинг документации метода New task в Todoist"
+  },
+  {
+    "url": "https://developer.todoist.com",
+    "type": "html",
+    "name": "Todoist API - Edit Task",
+    "description": "Мониторинг документации метода Edit Task в Todoist"
+  },
+  {
+    "url": "https://developer.todoist.com",
+    "type": "html",
+    "name": "Todoist API - Close a task",
+    "description": "Мониторинг документации метода Close a task в Todoist"
+  }
+]

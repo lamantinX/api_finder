@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Moe delo",
+    "method": "New invoice",
+    "method_link": "https://restapi.moedelo.org/accounting/api/v1/sales/bill"
+  },
+  {
+    "name": "Zoom",
+    "method": "Create webinar",
+    "method_link": "https://api.zoom.us/v2/users/me/webinars"
+  },
+  {
+    "name": "Livesklad",
+    "method": "New counterparty",
+    "method_link": "https://api.livesklad.com/counteragents"
+  },
+  {
+    "name": "Integrilla",
+    "method": "Send text message with cascade system",
+    "method_link": "https://cascade.touch-api.com/message/send"
+  },
+  {
+    "name": "Smsdigital",
+    "method": "Send SMS",
+    "method_link": "https://ws.smsdigital.com.br/sms/envio"
+  },
+  {
+    "name": "Livesklad",
+    "method": "New order",
+    "method_link": "https://api.livesklad.com/shops/{{data.w_id}}/orders"
+  },
+  {
+    "name": "Livesklad",
+    "method": "New order",
+    "method_link": "https://api.livesklad.com/company/orders"
+  },
+  {
+    "name": "Zoom",
+    "method": "Add meeting registrant",
+    "method_link": "https://api.zoom.us/v2/meetings/{{data.meetingId}}/registrants"
+  },
+  {
+    "name": "Todoist",
+    "method": "Create a new comment to project",
+    "method_link": "https://api.todoist.com/rest/v2/comments"
+  },
+  {
+    "name": "Integrilla",
+    "method": "Send text message to SMS",
+    "method_link": "https://cascade.touch-api.com/message/send"
+  },
+  {
+    "name": "Todoist",
+    "method": "Create a new comment to task",
+    "method_link": "https://api.todoist.com/rest/v2/comments"
+  },
+  {
+    "name": "Moe delo",
+    "method": "New invoice",
+    "method_link": "https://restapi.moedelo.org/accounting/api/v1/sales/bill"
+  },
+  {
+    "name": "Planfact",
+    "method": "Creating a new company",
+    "method_link": "https://api.planfact.io/api/v1/companies"
+  },
+  {
+    "name": "Moe delo",
+    "method": "Edit supplier order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/SupplierOrders/{{data.orderId}}"
+  },
+  {
+    "name": "Planfact",
+    "method": "Counterparty changed",
+    "method_link": "https://api.planfact.io/api/v1/contragents"
+  },
+  {
+    "name": "Moe delo",
+    "method": "Find order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/CustomerOrders/{{data.orderId}}"
+  },
+  {
+    "name": "LocaSMS",
+    "method": "Send SMS(Beta)",
+    "method_link": "https://api.locaplataforma.com.br/servicesms/sendsingle/{{auth.accessToken}}/{{data.phone}}/{{data.message}}/{{data.type_service}}/{{data.Assunto}}"
+  },
+  {
+    "name": "Integrilla",
+    "method": "Send text message to Whatsapp",
+    "method_link": "https://cascade.touch-api.com/message/send"
+  },
+  {
+    "name": "SIGNL4",
+    "method": "Resolve alert",
+    "method_link": "https://connect.signl4.com/webhook/{{credential.teamSecret}}"
+  },
+  {
+    "name": "SIGNL4",
+    "method": "Send alert",
+    "method_link": "https://connect.signl4.com/webhook/{{credential.teamSecret}}"
+  },
+  {
+    "name": "Planfact",
+    "method": "Update company account",
+    "method_link": "https://api.planfact.io/api/v1/accounts/{{data.accountId}}"
+  },
+  {
+    "name": "Planfact",
+    "method": "Edit outcome operation by ID",
+    "method_link": "https://api.planfact.io/api/v1/operations/outcome/{{data.operationId}}"
+  },
+  {
+    "name": "Todoist",
+    "method": "Reopen a task",
+    "method_link": "https://api.todoist.com/rest/v2/tasks/{{data.id}}/reopen"
+  },
+  {
+    "name": "Livesklad",
+    "method": "Change the order",
+    "method_link": "https://api.livesklad.com/orders/{{data.id}}"
+  },
+  {
+    "name": "Zoom",
+    "method": "Add webinar registrant",
+    "method_link": "https://api.zoom.us/v2/webinars/{{data.webinarId}}/registrants"
+  },
+  {
+    "name": "Moe delo",
+    "method": "Search UPD",
+    "method_link": "https://restapi.moedelo.org/upds/api/v1/Sales/GetByCriteria"
+  },
+  {
+    "name": "Zenvia",
+    "method": "Send SMS",
+    "method_link": "https://api.zenvia.com/v2/channels/sms/messages"
+  },
+  {
+    "name": "Integrilla",
+    "method": "Send image to WhatsApp",
+    "method_link": "https://cascade.touch-api.com/message/send"
+  },
+  {
+    "name": "Zenvia",
+    "method": "Send WhatsApp",
+    "method_link": "https://api.zenvia.com/v2/channels/whatsapp/messages"
+  },
+  {
+    "name": "Todoist",
+    "method": "Deleting a project",
+    "method_link": "https://api.todoist.com/rest/v2/projects/{{data.project_id}}"
+  },
+  {
+    "name": "Todoist",
+    "method": "Edit comment",
+    "method_link": "https://api.todoist.com/rest/v2/comments/{{data.id}}"
+  },
+  {
+    "name": "Zoom",
+    "method": "Create meeting",
+    "method_link": "https://api.zoom.us/v2/users/me/meetings"
+  },
+  {
+    "name": "Planfact",
+    "method": "New outcome operation",
+    "method_link": "https://api.planfact.io/api/v1/operations/outcome"
+  }
+]

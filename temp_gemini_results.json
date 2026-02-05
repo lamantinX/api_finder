@@ -1,0 +1,58 @@
+[
+  {
+    "service": "Activecampaign",
+    "doc_root_url": "https://developers.activecampaign.com",
+    "type": "documentation_root",
+    "source": "gemini_grounding",
+    "description": "Корень документации для Activecampaign API"
+  },
+  {
+    "service": "AlphaSMS",
+    "doc_root_url": "https://alphasms.ua/api/",
+    "type": "documentation_root",
+    "source": "gemini_grounding",
+    "description": "Корень документации для AlphaSMS API"
+  },
+  {
+    "service": "ChatArchitect.com for WhatsApp",
+    "doc_root_url": "https://chatarchitect.readme.io/",
+    "type": "documentation_root",
+    "source": "gemini_grounding",
+    "description": "Корень документации для ChatArchitect.com for WhatsApp API"
+  },
+  {
+    "service": "Eyenewton",
+    "doc_root_url": "https://eyenewton.ru/help/api",
+    "type": "documentation_root",
+    "source": "gemini_grounding",
+    "description": "Корень документации для Eyenewton API"
+  },
+  {
+    "service": "Hollihop",
+    "doc_root_url": "https://api.hollihop.ru/docs/v2/",
+    "type": "documentation_root",
+    "source": "gemini_grounding",
+    "description": "Корень документации для Hollihop API"
+  },
+  {
+    "service": "MTS Link",
+    "doc_root_url": "https://help.mts-link.ru/ru/collections/3642306-api-i-webhooks",
+    "type": "documentation_root",
+    "source": "gemini_grounding",
+    "description": "Корень документации для MTS Link API"
+  },
+  {
+    "service": "ManyChat",
+    "doc_root_url": "https://api.manychat.com/swagger",
+    "type": "documentation_root",
+    "source": "gemini_grounding",
+    "description": "Корень документации для ManyChat API"
+  },
+  {
+    "service": "Ortto",
+    "doc_root_url": "https://help.ortto.com/developer/latest/",
+    "type": "documentation_root",
+    "source": "gemini_grounding",
+    "description": "Корень документации для Ortto API"
+  }
+]

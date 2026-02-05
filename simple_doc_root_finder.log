@@ -1,0 +1,175 @@
+2026-01-19 14:30:40,291 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-19 14:30:40,291 - INFO - 🔍 [HubSpot] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:30:46,204 - INFO - 🔍 [HubSpot] Получен snippet: 'https://developers.hubspot.com'
+2026-01-19 14:30:46,204 - INFO - ✅ [HubSpot] Найден корень документации: https://developers.hubspot.com
+2026-01-19 14:30:46,206 - INFO - ✅ [HubSpot] УСПЕХ: {'service': 'HubSpot', 'doc_root_url': 'https://developers.hubspot.com', 'type': 'documentation_root', 'description': 'Корень документации для HubSpot API'}
+2026-01-19 14:30:46,209 - INFO - 🚀 Начинаем поиск корней документации для 4 сервисов
+2026-01-19 14:30:46,209 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-19 14:30:46,209 - INFO - 🔍 [HubSpot] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:30:46,370 - INFO - 🔍 [HubSpot] Получен snippet: 'https://developers.hubspot.com'
+2026-01-19 14:30:46,370 - INFO - ✅ [HubSpot] Найден корень документации: https://developers.hubspot.com
+2026-01-19 14:30:46,372 - INFO - ✅ [HubSpot] УСПЕХ: {'service': 'HubSpot', 'doc_root_url': 'https://developers.hubspot.com', 'type': 'documentation_root', 'description': 'Корень документации для HubSpot API'}
+2026-01-19 14:30:46,372 - INFO - ✅ [HubSpot] Корень документации найден
+2026-01-19 14:30:46,372 - INFO - 🚀 [Slack] Начинаем поиск корня документации
+2026-01-19 14:30:46,372 - INFO - 🔍 [Slack] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:30:49,015 - INFO - 🔍 [Slack] Получен snippet: 'https://api.slack.com'
+2026-01-19 14:30:49,015 - INFO - ✅ [Slack] Найден корень документации: https://api.slack.com
+2026-01-19 14:30:49,016 - INFO - ✅ [Slack] УСПЕХ: {'service': 'Slack', 'doc_root_url': 'https://api.slack.com', 'type': 'documentation_root', 'description': 'Корень документации для Slack API'}
+2026-01-19 14:30:49,017 - INFO - ✅ [Slack] Корень документации найден
+2026-01-19 14:30:49,017 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-19 14:30:49,017 - INFO - 🔍 [Stripe] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:30:52,559 - INFO - 🔍 [Stripe] Получен snippet: 'https://docs.stripe.com/api'
+2026-01-19 14:30:52,559 - INFO - ✅ [Stripe] Найден корень документации: https://docs.stripe.com/api
+2026-01-19 14:30:52,560 - INFO - ✅ [Stripe] УСПЕХ: {'service': 'Stripe', 'doc_root_url': 'https://docs.stripe.com/api', 'type': 'documentation_root', 'description': 'Корень документации для Stripe API'}
+2026-01-19 14:30:52,561 - INFO - ✅ [Stripe] Корень документации найден
+2026-01-19 14:30:52,561 - INFO - 🚀 [GitHub] Начинаем поиск корня документации
+2026-01-19 14:30:52,561 - INFO - 🔍 [GitHub] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:30:58,939 - INFO - 🔍 [GitHub] Получен snippet: 'https://docs.github.com/en/rest'
+2026-01-19 14:30:58,939 - INFO - ✅ [GitHub] Найден корень документации: https://docs.github.com/en/rest
+2026-01-19 14:30:58,940 - INFO - ✅ [GitHub] УСПЕХ: {'service': 'GitHub', 'doc_root_url': 'https://docs.github.com/en/rest', 'type': 'documentation_root', 'description': 'Корень документации для GitHub API'}
+2026-01-19 14:30:58,940 - INFO - ✅ [GitHub] Корень документации найден
+2026-01-19 14:30:58,941 - INFO - 
+============================================================
+2026-01-19 14:30:58,941 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ
+2026-01-19 14:30:58,941 - INFO - ============================================================
+2026-01-19 14:30:58,941 - INFO - ✅ Найдено корней документации: 4 из 4
+2026-01-19 14:30:58,942 - INFO - ❌ Не найдено: 0 из 4
+2026-01-19 14:30:58,942 - INFO - 📈 Процент успеха: 100.0%
+2026-01-19 14:30:58,943 - INFO - 💾 Результаты сохранены в test_results.json
+2026-01-19 14:30:58,964 - INFO - 📋 Извлечено 10 уникальных сервисов из файла api_methods.json
+2026-01-19 14:30:58,964 - INFO - 🚀 Начинаем поиск корней документации для 10 сервисов
+2026-01-19 14:30:58,964 - INFO - 🚀 [Integrilla] Начинаем поиск корня документации
+2026-01-19 14:30:58,965 - INFO - 🔍 [Integrilla] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:31:07,510 - INFO - 🔍 [Integrilla] Получен snippet: 'https://support.integrilla.io/en/'
+2026-01-19 14:31:07,511 - INFO - ✅ [Integrilla] Найден корень документации: https://support.integrilla.io/en/
+2026-01-19 14:31:07,512 - INFO - ✅ [Integrilla] УСПЕХ: {'service': 'Integrilla', 'doc_root_url': 'https://support.integrilla.io/en/', 'type': 'documentation_root', 'description': 'Корень документации для Integrilla API'}
+2026-01-19 14:31:07,512 - INFO - ✅ [Integrilla] Корень документации найден
+2026-01-19 14:31:07,513 - INFO - 🚀 [Livesklad] Начинаем поиск корня документации
+2026-01-19 14:31:07,513 - INFO - 🔍 [Livesklad] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:31:13,457 - INFO - 🔍 [Livesklad] Получен snippet: 'https://developer.livesklad.com'
+2026-01-19 14:31:13,458 - INFO - ✅ [Livesklad] Найден корень документации: https://developer.livesklad.com
+2026-01-19 14:31:13,459 - INFO - ✅ [Livesklad] УСПЕХ: {'service': 'Livesklad', 'doc_root_url': 'https://developer.livesklad.com', 'type': 'documentation_root', 'description': 'Корень документации для Livesklad API'}
+2026-01-19 14:31:13,459 - INFO - ✅ [Livesklad] Корень документации найден
+2026-01-19 14:31:13,460 - INFO - 🚀 [LocaSMS] Начинаем поиск корня документации
+2026-01-19 14:31:13,460 - INFO - 🔍 [LocaSMS] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:31:22,782 - INFO - 🔍 [LocaSMS] Получен snippet: 'https://locasms.com.br/downloads-loca-sms/'
+2026-01-19 14:31:22,782 - INFO - ✅ [LocaSMS] Найден корень документации: https://locasms.com.br/downloads-loca-sms/
+2026-01-19 14:31:22,783 - INFO - ✅ [LocaSMS] УСПЕХ: {'service': 'LocaSMS', 'doc_root_url': 'https://locasms.com.br/downloads-loca-sms/', 'type': 'documentation_root', 'description': 'Корень документации для LocaSMS API'}
+2026-01-19 14:31:22,784 - INFO - ✅ [LocaSMS] Корень документации найден
+2026-01-19 14:31:22,784 - INFO - 🚀 [Moe delo] Начинаем поиск корня документации
+2026-01-19 14:31:22,785 - INFO - 🔍 [Moe delo] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:31:26,810 - INFO - 🔍 [Moe delo] Получен snippet: 'https://www.moedelo.org/landingpage/api/developers'
+2026-01-19 14:31:26,810 - INFO - ✅ [Moe delo] Найден корень документации: https://www.moedelo.org/landingpage/api/developers
+2026-01-19 14:31:26,811 - INFO - ✅ [Moe delo] УСПЕХ: {'service': 'Moe delo', 'doc_root_url': 'https://www.moedelo.org/landingpage/api/developers', 'type': 'documentation_root', 'description': 'Корень документации для Moe delo API'}
+2026-01-19 14:31:26,811 - INFO - ✅ [Moe delo] Корень документации найден
+2026-01-19 14:31:26,812 - INFO - 🚀 [Planfact] Начинаем поиск корня документации
+2026-01-19 14:31:26,812 - INFO - 🔍 [Planfact] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:31:32,661 - INFO - 🔍 [Planfact] Получен snippet: 'https://apidoc.planfact.io/'
+2026-01-19 14:31:32,661 - INFO - ✅ [Planfact] Найден корень документации: https://apidoc.planfact.io/
+2026-01-19 14:31:32,662 - INFO - ✅ [Planfact] УСПЕХ: {'service': 'Planfact', 'doc_root_url': 'https://apidoc.planfact.io/', 'type': 'documentation_root', 'description': 'Корень документации для Planfact API'}
+2026-01-19 14:31:32,663 - INFO - ✅ [Planfact] Корень документации найден
+2026-01-19 14:31:32,664 - INFO - 🚀 [SIGNL4] Начинаем поиск корня документации
+2026-01-19 14:31:32,664 - INFO - 🔍 [SIGNL4] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:31:42,379 - INFO - 🔍 [SIGNL4] Получен snippet: 'https://connect.signl4.com/api/docs/index.html'
+2026-01-19 14:31:42,379 - INFO - ✅ [SIGNL4] Найден корень документации: https://connect.signl4.com/api/docs/index.html
+2026-01-19 14:31:42,380 - INFO - ✅ [SIGNL4] УСПЕХ: {'service': 'SIGNL4', 'doc_root_url': 'https://connect.signl4.com/api/docs/index.html', 'type': 'documentation_root', 'description': 'Корень документации для SIGNL4 API'}
+2026-01-19 14:31:42,380 - INFO - ✅ [SIGNL4] Корень документации найден
+2026-01-19 14:31:42,381 - INFO - 🚀 [Smsdigital] Начинаем поиск корня документации
+2026-01-19 14:31:42,381 - INFO - 🔍 [Smsdigital] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:31:48,240 - INFO - 🔍 [Smsdigital] Получен snippet: 'https://www.smsdigital.net/restApi/'
+2026-01-19 14:31:48,240 - INFO - ✅ [Smsdigital] Найден корень документации: https://www.smsdigital.net/restApi/
+2026-01-19 14:31:48,241 - INFO - ✅ [Smsdigital] УСПЕХ: {'service': 'Smsdigital', 'doc_root_url': 'https://www.smsdigital.net/restApi/', 'type': 'documentation_root', 'description': 'Корень документации для Smsdigital API'}
+2026-01-19 14:31:48,242 - INFO - ✅ [Smsdigital] Корень документации найден
+2026-01-19 14:31:48,242 - INFO - 🚀 [Todoist] Начинаем поиск корня документации
+2026-01-19 14:31:48,242 - INFO - 🔍 [Todoist] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:31:55,457 - INFO - 🔍 [Todoist] Получен snippet: 'https://developer.todoist.com'
+2026-01-19 14:31:55,457 - INFO - ✅ [Todoist] Найден корень документации: https://developer.todoist.com
+2026-01-19 14:31:55,459 - INFO - ✅ [Todoist] УСПЕХ: {'service': 'Todoist', 'doc_root_url': 'https://developer.todoist.com', 'type': 'documentation_root', 'description': 'Корень документации для Todoist API'}
+2026-01-19 14:31:55,459 - INFO - ✅ [Todoist] Корень документации найден
+2026-01-19 14:31:55,459 - INFO - 🚀 [Zenvia] Начинаем поиск корня документации
+2026-01-19 14:31:55,460 - INFO - 🔍 [Zenvia] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:32:03,003 - INFO - 🔍 [Zenvia] Получен snippet: 'https://zenvia.github.io/'
+2026-01-19 14:32:03,003 - INFO - ✅ [Zenvia] Найден корень документации: https://zenvia.github.io/
+2026-01-19 14:32:03,005 - INFO - ✅ [Zenvia] УСПЕХ: {'service': 'Zenvia', 'doc_root_url': 'https://zenvia.github.io/', 'type': 'documentation_root', 'description': 'Корень документации для Zenvia API'}
+2026-01-19 14:32:03,005 - INFO - ✅ [Zenvia] Корень документации найден
+2026-01-19 14:32:03,005 - INFO - 🚀 [Zoom] Начинаем поиск корня документации
+2026-01-19 14:32:03,006 - INFO - 🔍 [Zoom] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-19 14:32:08,364 - INFO - 🔍 [Zoom] Получен snippet: 'https://developers.zoom.us/docs/api/'
+2026-01-19 14:32:08,364 - INFO - ✅ [Zoom] Найден корень документации: https://developers.zoom.us/docs/api/
+2026-01-19 14:32:08,366 - INFO - ✅ [Zoom] УСПЕХ: {'service': 'Zoom', 'doc_root_url': 'https://developers.zoom.us/docs/api/', 'type': 'documentation_root', 'description': 'Корень документации для Zoom API'}
+2026-01-19 14:32:08,366 - INFO - ✅ [Zoom] Корень документации найден
+2026-01-19 14:32:08,367 - INFO - 
+============================================================
+2026-01-19 14:32:08,367 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ
+2026-01-19 14:32:08,367 - INFO - ============================================================
+2026-01-19 14:32:08,367 - INFO - ✅ Найдено корней документации: 10 из 10
+2026-01-19 14:32:08,368 - INFO - ❌ Не найдено: 0 из 10
+2026-01-19 14:32:08,368 - INFO - 📈 Процент успеха: 100.0%
+2026-01-19 14:32:08,369 - INFO - 💾 Результаты сохранены в test_from_methods.json
+2026-01-20 14:04:40,863 - INFO - 🚀 Начинаем поиск корней документации для 2 сервисов
+2026-01-20 14:04:40,864 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-20 14:04:40,864 - INFO - 🔍 [HubSpot] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-20 14:04:43,858 - INFO - 🔍 [HubSpot] Получен snippet: 'https://developers.hubspot.com'
+2026-01-20 14:04:43,858 - INFO - ✅ [HubSpot] Найден корень документации: https://developers.hubspot.com
+2026-01-20 14:04:43,860 - INFO - ✅ [HubSpot] УСПЕХ: {'service': 'HubSpot', 'doc_root_url': 'https://developers.hubspot.com', 'type': 'documentation_root', 'description': 'Корень документации для HubSpot API'}
+2026-01-20 14:04:43,861 - INFO - ✅ [HubSpot] Корень документации найден
+2026-01-20 14:04:43,861 - INFO - 🚀 [Slack] Начинаем поиск корня документации
+2026-01-20 14:04:43,861 - INFO - 🔍 [Slack] Поиск корня документации через SerpAPI Google AI Mode...
+2026-01-20 14:04:47,215 - INFO - 🔍 [Slack] Получен snippet: 'https://api.slack.com'
+2026-01-20 14:04:47,216 - INFO - ✅ [Slack] Найден корень документации: https://api.slack.com
+2026-01-20 14:04:47,217 - INFO - ✅ [Slack] УСПЕХ: {'service': 'Slack', 'doc_root_url': 'https://api.slack.com', 'type': 'documentation_root', 'description': 'Корень документации для Slack API'}
+2026-01-20 14:04:47,217 - INFO - ✅ [Slack] Корень документации найден
+2026-01-20 14:04:47,218 - INFO - 
+============================================================
+2026-01-20 14:04:47,218 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ
+2026-01-20 14:04:47,218 - INFO - ============================================================
+2026-01-20 14:04:47,218 - INFO - ✅ Найдено корней документации: 2 из 2
+2026-01-20 14:04:47,218 - INFO - ❌ Не найдено: 0 из 2
+2026-01-20 14:04:47,219 - INFO - 📈 Процент успеха: 100.0%
+2026-01-20 14:04:47,222 - INFO - 💾 Результаты сохранены в test_all_simple_results.json
+2026-01-20 14:04:48,327 - INFO - 🚀 Начинаем поиск корней документации для 2 сервисов через Gemini
+2026-01-20 14:04:48,328 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-20 14:04:48,329 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini Grounding...
+2026-01-20 14:04:48,329 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:04:52,115 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:04:52,116 - INFO - ✅ [HubSpot] Найден корень документации: https://developers.hubspot.com/docs/api/overview
+2026-01-20 14:04:52,117 - INFO - ✅ [HubSpot] УСПЕХ: {'service': 'HubSpot', 'doc_root_url': 'https://developers.hubspot.com/docs/api/overview', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для HubSpot API'}
+2026-01-20 14:04:52,117 - INFO - ✅ [HubSpot] Корень документации найден
+2026-01-20 14:04:52,117 - INFO - 🚀 [Slack] Начинаем поиск корня документации
+2026-01-20 14:04:52,118 - INFO - 🔍 [Slack] Поиск корня документации через Gemini Grounding...
+2026-01-20 14:04:52,118 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:04:55,373 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:04:55,375 - INFO - ✅ [Slack] Найден корень документации: https://api.slack.com
+2026-01-20 14:04:55,375 - INFO - ✅ [Slack] УСПЕХ: {'service': 'Slack', 'doc_root_url': 'https://api.slack.com', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Slack API'}
+2026-01-20 14:04:55,375 - INFO - ✅ [Slack] Корень документации найден
+2026-01-20 14:04:55,375 - INFO - 
+============================================================
+2026-01-20 14:04:55,376 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (GEMINI GROUNDING)
+2026-01-20 14:04:55,376 - INFO - ============================================================
+2026-01-20 14:04:55,376 - INFO - ✅ Найдено корней документации: 2 из 2
+2026-01-20 14:04:55,376 - INFO - ❌ Не найдено: 0 из 2
+2026-01-20 14:04:55,376 - INFO - 📈 Процент успеха: 100.0%
+2026-01-20 14:04:55,377 - INFO - 💾 Результаты сохранены в test_all_gemini_grounding_results.json
+2026-01-20 14:04:55,410 - INFO - 🚀 Начинаем поиск корней документации для 2 сервисов через Gemini Simple
+2026-01-20 14:04:55,410 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-20 14:04:55,410 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini...
+2026-01-20 14:04:55,411 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:04:59,498 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:04:59,499 - INFO - ✅ [HubSpot] Найден корень документации: https://developers.hubspot.com
+2026-01-20 14:04:59,499 - INFO - ✅ [HubSpot] УСПЕХ: {'service': 'HubSpot', 'doc_root_url': 'https://developers.hubspot.com', 'type': 'documentation_root', 'source': 'gemini_simple', 'description': 'Корень документации для HubSpot API'}
+2026-01-20 14:04:59,500 - INFO - ✅ [HubSpot] Корень документации найден
+2026-01-20 14:04:59,500 - INFO - 🚀 [Slack] Начинаем поиск корня документации
+2026-01-20 14:04:59,500 - INFO - 🔍 [Slack] Поиск корня документации через Gemini...
+2026-01-20 14:04:59,500 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:05:01,034 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:05:01,035 - INFO - ✅ [Slack] Найден корень документации: https://api.slack.com
+2026-01-20 14:05:01,035 - INFO - ✅ [Slack] УСПЕХ: {'service': 'Slack', 'doc_root_url': 'https://api.slack.com', 'type': 'documentation_root', 'source': 'gemini_simple', 'description': 'Корень документации для Slack API'}
+2026-01-20 14:05:01,035 - INFO - ✅ [Slack] Корень документации найден
+2026-01-20 14:05:01,036 - INFO - 
+============================================================
+2026-01-20 14:05:01,036 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (GEMINI SIMPLE)
+2026-01-20 14:05:01,036 - INFO - ============================================================
+2026-01-20 14:05:01,036 - INFO - ✅ Найдено корней документации: 2 из 2
+2026-01-20 14:05:01,036 - INFO - ❌ Не найдено: 0 из 2
+2026-01-20 14:05:01,036 - INFO - 📈 Процент успеха: 100.0%
+2026-01-20 14:05:01,037 - INFO - 💾 Результаты сохранены в test_all_gemini_simple_results.json

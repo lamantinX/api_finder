@@ -1,0 +1,264 @@
+[{"name": "Twilio",
+    "method": "Send SMS",
+    "method_link": "https://api.twilio.com/2010-04-01/Accounts/{{auth.login}}/Messages.json"
+  },
+  {
+    "name": "Twilio",
+    "method": "Make an outbound call to a phone number",
+    "method_link": "https://api.twilio.com/2010-04-01/Accounts/{{auth.login}}/Calls.json"
+  },
+  {
+    "name": "Twilio",
+    "method": "Make an outbound call to a Twilio Client",
+    "method_link": "https://api.twilio.com/2010-04-01/Accounts/{{auth.login}}/Calls.json"
+  },
+  {
+    "name": "Twilio",
+    "method": "Make an outbound call to a SIP address",
+    "method_link": "https://api.twilio.com/2010-04-01/Accounts/{{auth.login}}/Calls.json"
+  },
+  {
+    "name": "Twilio",
+    "method": "Make an outbound call to a phone number with TwiML",
+    "method_link": "https://api.twilio.com/2010-04-01/Accounts/{{auth.login}}/Calls.json"
+  },
+  {
+    "name": "SMSimple",
+    "method": "Send SMS",
+    "method_link": "https://smsimple.ru/http_send.php"
+  },
+  {
+    "name": "PrimeGate",
+    "method": "Create Contact",
+    "method_link": "https://api.primegate.io/v2/contact/create"
+  },
+  {
+    "name": "PrimeGate",
+    "method": "Create Lead",
+    "method_link": "https://api.primegate.io/v2/lead/create"
+  },
+  {
+    "name": "PrimeGate",
+    "method": "Create Deal",
+    "method_link": "https://api.primegate.io/v2/deal/create"
+  },
+  {
+    "name": "MTS: Marketer",
+    "method": "Send an SMS",
+    "method_link": "https://omnichannel.mts.ru/http-api/v1/messages"
+  },
+  {
+    "name": "Electronic Vostok",
+    "method": "Send Message",
+    "method_link": "https://clients.e-vostok.ru/albato/sendsms"
+  },
+  {
+    "name": "DaCRM",
+    "method": "create a deal",
+    "method_link": "{{credential.webhook}}"
+  },
+  {
+    "name": "EasyWeek",
+    "method": "New User Bookings",
+    "method_link": "https://my.easyweek.io/api/ext/user/bookings"
+  },
+  {
+    "name": "EasyWeek",
+    "method": "New Bookings",
+    "method_link": "https://my.easyweek.io/api/ext/bookings"
+  },
+  {
+    "name": "SalesDrive",
+    "method": "New order",
+    "method_link": "https://{{credential.domen}}.salesdrive.me/handler/"
+  },
+  {
+    "name": "SalesDrive",
+    "method": "Add / update goods",
+    "method_link": "https://{{credential.domen}}.salesdrive.me/product-handler/"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Sales by emission date",
+    "method_link": "https://api.contaazul.com/v1/sales"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Create customer",
+    "method_link": "https://api.contaazul.com/v1/customers"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Update customer",
+    "method_link": "https://api.contaazul.com/v1/customers/{{data.id}}"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Get customer by ID",
+    "method_link": "https://api.contaazul.com/v1/customers/{{data.id}}"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Find customer by filter",
+    "method_link": "https://api.contaazul.com/v1/customers"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Create product",
+    "method_link": "https://api.contaazul.com/v1/products"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Update product",
+    "method_link": "https://api.contaazul.com/v1/products/{{data.id}}"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Get product by ID",
+    "method_link": "https://api.contaazul.com/v1/products/{{data.id}}"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Find product by filter",
+    "method_link": "https://api.contaazul.com/v1/products"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Create service",
+    "method_link": "https://api.contaazul.com/v1/services"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Update service",
+    "method_link": "https://api.contaazul.com/v1/services/{{data.id}}"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Get service by ID",
+    "method_link": "https://api.contaazul.com/v1/services/{{data.id}}"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Find service by filter",
+    "method_link": "https://api.contaazul.com/v1/services"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Create sale",
+    "method_link": "https://api.contaazul.com/v1/sales"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Update sale",
+    "method_link": "https://api.contaazul.com/v1/sales/{{data.id}}"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Get sale by ID",
+    "method_link": "https://api.contaazul.com/v1/sales/{{data.id}}"
+  },
+  {
+    "name": "Conta Azul",
+    "method": "Create contract",
+    "method_link": "https://api.contaazul.com/v1/contracts"
+  },
+  {
+    "name": "Finolog",
+    "method": "New invoice for payment (issued for the current day)",
+    "method_link": "https://api.finolog.ru/v1/biz/{{data.biz_id}}/orders/document"
+  },
+  {
+    "name": "Finolog",
+    "method": "Changed account data",
+    "method_link": "https://api.finolog.ru/v1/biz/{{data.biz_id}}/orders/document"
+  },
+  {
+    "name": "Finolog",
+    "method": "New order (formed for the current day)",
+    "method_link": "https://api.finolog.ru/v1/biz/{{data.biz_id}}/orders/order"
+  },
+  {
+    "name": "Finolog",
+    "method": "Order data changed",
+    "method_link": "https://api.finolog.ru/v1/biz/{{data.biz_id}}/orders/order"
+  },
+  {
+    "name": "Finolog",
+    "method": "Create contractor",
+    "method_link": "https://api.finolog.ru/v1/biz/{{data.biz_id}}/contractor"
+  },
+  {
+    "name": "Finolog",
+    "method": "Create Item",
+    "method_link": "https://api.finolog.ru/v1/biz/{{data.biz_id}}/orders/item"
+  },
+  {
+    "name": "Finolog",
+    "method": "Create an order",
+    "method_link": "https://api.finolog.ru/v1/biz/{{data.biz_id}}/orders/order"
+  },
+  {
+    "name": "Finolog",
+    "method": "Get order all details by ID",
+    "method_link": "https://api.finolog.ru/v1/biz/{{data.biz_id}}/orders/order/{{data.order_id}}"
+  },
+  {
+    "name": "Finolog",
+    "method": "Create an order",
+    "method_link": "https://api.finolog.ru/v1/biz/{{data.biz_id}}/orders/order/{{data.id}}"
+  },
+  {
+    "name": "Kit",
+    "method": "Add Subscriber to Form",
+    "method_link": "https://api.convertkit.com/v3/forms/{{data.form}}/subscribe"
+  },
+  {
+    "name": "Kit",
+    "method": "Tag a subscriber",
+    "method_link": "https://api.convertkit.com/v3/tags/{{data.tags}}/subscribe"
+  },
+  {
+    "name": "Kit",
+    "method": "Add subscriber to a sequence",
+    "method_link": "https://api.convertkit.com/v3/sequences/{{data.sequences}}/subscribe"
+  },
+  {
+    "name": "Kit",
+    "method": "Create a Purchase",
+    "method_link": "https://api.convertkit.com/v3/purchases"
+  },
+  {
+    "name": "Kit",
+    "method": "Remove tag from a subscriber by email",
+    "method_link": "https://api.convertkit.com/v3/tags/{{data.tags}}/unsubscribe/"
+  },
+  {
+    "name": "Clickmeeting",
+    "method": "New contact",
+    "method_link": "https://api.clickmeeting.com/v1/contacts"
+  },
+  {
+    "name": "Clickmeeting",
+    "method": "Adding new conference room",
+    "method_link": "https://api.clickmeeting.com/v1/conferences"
+  },
+  {
+    "name": "Clickmeeting",
+    "method": "Registration of a participant",
+    "method_link": "https://api.clickmeeting.com/v1/conferences/{{credentialWizard.room}}/registration"
+  },
+  {
+    "name": "Todoist",
+    "method": "New task",
+    "method_link": "https://api.todoist.com/rest/v2/tasks"
+  },
+  {
+    "name": "Todoist",
+    "method": "Edit Task",
+    "method_link": "https://api.todoist.com/rest/v2/tasks/{{data.id}}"
+  },
+  {
+    "name": "Todoist",
+    "method": "Close a task",
+    "method_link": "https://api.todoist.com/rest/v2/tasks/{{data.id}}/close"
+  }]

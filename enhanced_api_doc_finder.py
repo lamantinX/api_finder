@@ -235,64 +235,129 @@ class EnhancedAPIDocFinder:
         # Основной запрос
         if method_link:
             queries.append(f'''
-            Your task is to find a link to the documentation page for the specified API method.
+            Your task is to find the Official Developer Documentation URL for the specified API method.
 
-Search order and rules (strict):
-1. First, search ONLY for machine-readable API documentation:
-   - OpenAPI / Swagger specifications (openapi.yaml, openapi.json, swagger.yaml, swagger.json)
-   - Public API schema endpoints (e.g. /openapi, /swagger, /v3/api-docs)
-   - Official API repositories containing OpenAPI specs
+Priority:
 
-2. A result is considered valid ONLY if:
-   - The documentation explicitly contains the exact API method requested
-   - The format is machine-readable (OpenAPI / Swagger / JSON / YAML)
+Official HTML documentation page (e.g., https://www.google.com/url?sa=E&source=gmail&q=developers.hubspot.com, dev.bitly.com) describing the SPECIFIC method/endpoint.
 
-3. If and ONLY if no machine-readable documentation is found,
-   then search for official HTML documentation pages describing the exact same method.
+Official Swagger UI / ReDoc pages hosting the documentation.
 
-4. If no official documentation (machine-readable or HTML) is found for the exact method,
-   return exactly: "No"
+Strict Negative Constraints:
 
-Output rules:
-- Return ONLY a single direct URL to the exact documentation page
-- Do NOT return multiple links
-- Do NOT add explanations or comments
-- Do NOT return general API overview pages
-- Do NOT guess or infer links
+NO github.com or gitlab.com links unless it is the verified official SDK source.
 
-API method to search for:
-             {service_name} - {method_name}. The API endpoint is: {method_link}.
+NO generic homepages (e.g., do not return just 'https://api.example.com' if the method is deep inside).
+
+NO broken URLs like 'https://The' or 'https://No'.
+
+Method to find: {service_name}  API - {method_name}. The API endpoint is: {method_link}.
+
+Here are EXAMPLES of how to perform the task. Study them carefully.
+
+---
+### 🛑 NEGATIVE EXAMPLES (DO NOT DO THIS)
+
+User Request: "Find documentation for: CoMagic API - Unset tag"
+❌ BAD RESPONSE: "https://The"
+(Reason: This is a hallucination/broken text, not a URL)
+
+User Request: "Find documentation for: HubSpot API - Find Tasks associated to Contact ID"
+❌ BAD RESPONSE: "https://github.com"
+(Reason: This is a generic homepage of a code repository, not the official documentation page)
+
+User Request: "Find documentation for: InSales API - New order"
+❌ BAD RESPONSE: "https://api.insales.ru"
+(Reason: This is the API root URL. I need the specific page describing the 'New order' method)
+
+User Request: "Find documentation for: CallTracking.ru API - New chat"
+❌ BAD RESPONSE: "https://Documentation"
+(Reason: Hallucination based on text fragments)
+
+---
+### ✅ POSITIVE EXAMPLES (FOLLOW THIS FORMAT)
+
+User Request: "Find documentation for: HubSpot API - Create new Contact"
+✅ GOOD RESPONSE: "https://developers.hubspot.com/docs/api-reference/crm-contacts-v3/basic/post-crm-v3-objects-contacts"
+(Reason: Direct link to the official vendor documentation for the specific endpoint)
+
+User Request: "Find documentation for: Stripe API - Create a charge"
+✅ GOOD RESPONSE: "https://docs.stripe.com/api/charges/create"
+(Reason: Deep link to the specific method in the official docs)
+
+User Request: "Find documentation for: Telegram Bot API - sendMessage"
+✅ GOOD RESPONSE: "https://core.telegram.org/bots/api#sendmessage"
+(Reason: Correct anchor link pointing to the specific method on a long page)
+
+---
+Reminder:
+1. If the URL looks like "https://The" or "https://I", it is WRONG. Return "No".
+2. If you find a GitHub root ("github.com"), search again for the official "developers.*" site.
+3. Return ONLY the URL.
+             
             ''')
         else:
 
             queries.append(f'''
-            Your task is to find a link to the documentation page for the specified API method.
+            Your task is to find the Official Developer Documentation URL for the specified API method.
 
-Search order and rules (strict):
-1. First, search ONLY for machine-readable API documentation:
-   - OpenAPI / Swagger specifications (openapi.yaml, openapi.json, swagger.yaml, swagger.json)
-   - Public API schema endpoints (e.g. /openapi, /swagger, /v3/api-docs)
-   - Official API repositories containing OpenAPI specs
+Priority:
 
-2. A result is considered valid ONLY if:
-   - The documentation explicitly contains the exact API method requested
-   - The format is machine-readable (OpenAPI / Swagger / JSON / YAML)
+Official HTML documentation page (e.g., https://www.google.com/url?sa=E&source=gmail&q=developers.hubspot.com, dev.bitly.com) describing the SPECIFIC method/endpoint.
 
-3. If and ONLY if no machine-readable documentation is found,
-   then search for official HTML documentation pages describing the exact same method.
+Official Swagger UI / ReDoc pages hosting the documentation.
 
-4. If no official documentation (machine-readable or HTML) is found for the exact method,
-   return exactly: "No"
+Strict Negative Constraints:
 
-Output rules:
-- Return ONLY a single direct URL to the exact documentation page
-- Do NOT return multiple links
-- Do NOT add explanations or comments
-- Do NOT return general API overview pages
-- Do NOT guess or infer links
+NO github.com or gitlab.com links unless it is the verified official SDK source.
 
-API method to search for:
-             {service_name} - {method_name}.
+NO generic homepages (e.g., do not return just 'https://api.example.com' if the method is deep inside).
+
+NO broken URLs like 'https://The' or 'https://No'.
+
+Method to find: {service_name}  API - {method_name}. 
+
+Here are EXAMPLES of how to perform the task. Study them carefully.
+
+---
+### 🛑 NEGATIVE EXAMPLES (DO NOT DO THIS)
+
+User Request: "Find documentation for: CoMagic API - Unset tag"
+❌ BAD RESPONSE: "https://The"
+(Reason: This is a hallucination/broken text, not a URL)
+
+User Request: "Find documentation for: HubSpot API - Find Tasks associated to Contact ID"
+❌ BAD RESPONSE: "https://github.com"
+(Reason: This is a generic homepage of a code repository, not the official documentation page)
+
+User Request: "Find documentation for: InSales API - New order"
+❌ BAD RESPONSE: "https://api.insales.ru"
+(Reason: This is the API root URL. I need the specific page describing the 'New order' method)
+
+User Request: "Find documentation for: CallTracking.ru API - New chat"
+❌ BAD RESPONSE: "https://Documentation"
+(Reason: Hallucination based on text fragments)
+
+---
+### ✅ POSITIVE EXAMPLES (FOLLOW THIS FORMAT)
+
+User Request: "Find documentation for: HubSpot API - Create new Contact"
+✅ GOOD RESPONSE: "https://developers.hubspot.com/docs/api-reference/crm-contacts-v3/basic/post-crm-v3-objects-contacts"
+(Reason: Direct link to the official vendor documentation for the specific endpoint)
+
+User Request: "Find documentation for: Stripe API - Create a charge"
+✅ GOOD RESPONSE: "https://docs.stripe.com/api/charges/create"
+(Reason: Deep link to the specific method in the official docs)
+
+User Request: "Find documentation for: Telegram Bot API - sendMessage"
+✅ GOOD RESPONSE: "https://core.telegram.org/bots/api#sendmessage"
+(Reason: Correct anchor link pointing to the specific method on a long page)
+
+---
+Reminder:
+1. If the URL looks like "https://The" or "https://I", it is WRONG. Return "No".
+2. If you find a GitHub root ("github.com"), search again for the official "developers.*" site.
+3. Return ONLY the URL.
              ''')
         
         # Альтернативные запросы

@@ -1,0 +1,27 @@
+[
+{
+    "name": "Ortto",
+    "method": "Add/Update Contact",
+    "method_link": "https://api2.autopilothq.com/v1/contact"
+  },
+  {
+    "name": "Hollihop",
+    "method": "Editing custom Lead/Student fields",
+    "method_link": "http://{{credential.234242}}/Api/V2/EditUserExtraFields"
+  },
+  {
+    "name": "MTS Link",
+    "method": "Upload statistics on webinars",
+    "method_link": "{{systemVar.domain}}/v3/stats/events"
+  },
+  {
+    "name": "MTS Link",
+    "method": "The webinar is completed",
+    "method_link": "{{systemVar.domain}}/v3/organization/events/schedule"
+  },
+  {
+    "name": "MTS Link",
+    "method": "The webinar is over. Get participants",
+    "method_link": "{{systemVar.domain}}/v3/organization/events/schedule\nhttps://userapi.webinar.ru/v3/eventsessions/{{data.eventSessionsID}}/participations"
+  }
+]

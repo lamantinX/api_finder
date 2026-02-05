@@ -1,0 +1,74 @@
+[
+  {
+    "url": "https://developer.todoist.com/rest/v2/#reopen-a-task",
+    "type": "html",
+    "name": "Todoist API - Reopen a task",
+    "description": "Мониторинг документации метода Reopen a task в Todoist"
+  },
+  {
+    "url": "https://developer.todoist.com/rest/v2/#create-a-new-comment",
+    "type": "html",
+    "name": "Todoist API - Create a new comment to task",
+    "description": "Мониторинг документации метода Create a new comment to task в Todoist"
+  },
+  {
+    "url": "https://developer.todoist.com/rest/v2/#delete-a-project",
+    "type": "html",
+    "name": "Todoist API - Deleting a project",
+    "description": "Мониторинг документации метода Deleting a project в Todoist"
+  },
+  {
+    "url": "https://developer.todoist.com/rest/v2/#create-a-new-comment",
+    "type": "html",
+    "name": "Todoist API - Create a new comment to project",
+    "description": "Мониторинг документации метода Create a new comment to project в Todoist"
+  },
+  {
+    "url": "https://developer.livesklad.com/api/order",
+    "type": "html",
+    "name": "Livesklad API - New order",
+    "description": "Мониторинг документации метода New order в Livesklad"
+  },
+  {
+    "url": "https://www.smsapi.com/docs/",
+    "type": "html",
+    "name": "LocaSMS API - Send SMS(Beta)",
+    "description": "Мониторинг документации метода Send SMS(Beta) в LocaSMS"
+  },
+  {
+    "url": "https://albato.com/apps/planfact",
+    "type": "html",
+    "name": "Planfact API - Edit accrual operation by ID",
+    "description": "Мониторинг документации метода Edit accrual operation by ID в Planfact"
+  },
+  {
+    "url": "https://docs.facturapi.io/en/api/",
+    "type": "html",
+    "name": "Planfact API - Create a new invoice",
+    "description": "Мониторинг документации метода Create a new invoice в Planfact"
+  },
+  {
+    "url": "https://connect.signl4.com/webhook/docs/index.html",
+    "type": "html",
+    "name": "SIGNL4 API - Send alert",
+    "description": "Мониторинг документации метода Send alert в SIGNL4"
+  },
+  {
+    "url": "https://docs.signl4.com/integrations/webhook/webhook.html",
+    "type": "html",
+    "name": "SIGNL4 API - Resolve alert",
+    "description": "Мониторинг документации метода Resolve alert в SIGNL4"
+  },
+  {
+    "url": "https://touch-api.com/en",
+    "type": "html",
+    "name": "Integrilla API - Send text message to SMS",
+    "description": "Мониторинг документации метода Send text message to SMS в Integrilla"
+  },
+  {
+    "url": "https://support.integrilla.io/en/articles/8493864-messages-cascading-settings",
+    "type": "html",
+    "name": "Integrilla API - Send text message with cascade system",
+    "description": "Мониторинг документации метода Send text message with cascade system в Integrilla"
+  }
+]

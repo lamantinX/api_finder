@@ -1,0 +1,72 @@
+[
+  {
+    "service": "Integrilla",
+    "doc_root_url": "https://touch-api.com",
+    "type": "documentation_root",
+    "source": "combined",
+    "description": "Корень документации для Integrilla API"
+  },
+  {
+    "service": "Livesklad",
+    "doc_root_url": "https://livesklad.com/api-doc/",
+    "type": "documentation_root",
+    "source": "combined",
+    "description": "Корень документации для Livesklad API"
+  },
+  {
+    "service": "LocaSMS",
+    "doc_root_url": "https://www.locasms.com.br/downloads",
+    "type": "documentation_root",
+    "source": "combined",
+    "description": "Корень документации для LocaSMS API"
+  },
+  {
+    "service": "Moe delo",
+    "doc_root_url": "https://restapi.moedelo.org",
+    "type": "documentation_root",
+    "source": "combined",
+    "description": "Корень документации для Moe delo API"
+  },
+  {
+    "service": "Planfact",
+    "doc_root_url": "https://planfact.io/api/v1/help",
+    "type": "documentation_root",
+    "source": "combined",
+    "description": "Корень документации для Planfact API"
+  },
+  {
+    "service": "SIGNL4",
+    "doc_root_url": "https://connect.signl4.com/api/docs/index.html",
+    "type": "documentation_root",
+    "source": "combined",
+    "description": "Корень документации для SIGNL4 API"
+  },
+  {
+    "service": "Smsdigital",
+    "doc_root_url": "https://i-dgtl.ru/api",
+    "type": "documentation_root",
+    "source": "combined",
+    "description": "Корень документации для Smsdigital API"
+  },
+  {
+    "service": "Todoist",
+    "doc_root_url": "https://developer.todoist.com",
+    "type": "documentation_root",
+    "source": "combined",
+    "description": "Корень документации для Todoist API"
+  },
+  {
+    "service": "Zenvia",
+    "doc_root_url": "https://devs.zenvia.com/",
+    "type": "documentation_root",
+    "source": "combined",
+    "description": "Корень документации для Zenvia API"
+  },
+  {
+    "service": "Zoom",
+    "doc_root_url": "https://developers.zoom.us/docs/api/",
+    "type": "documentation_root",
+    "source": "combined",
+    "description": "Корень документации для Zoom API"
+  }
+]

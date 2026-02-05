@@ -1,0 +1,950 @@
+2026-01-19 14:39:33,504 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-19 14:39:33,504 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini Grounding...
+2026-01-19 14:39:33,505 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:39:33,783 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 403 Forbidden"
+2026-01-19 14:39:33,784 - ERROR - ❌ [HubSpot] Ошибка при поиске через Gemini: 403 Forbidden. {'message': '<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">\n  <title>Error 403 (Forbidden)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>403.</b> <ins>That’s an error.</ins>\n  <p>Your client does not have permission to get URL <code>/v1beta/models/gemini-2.0-flash-exp:generateContent</code> from this server.  <ins>That’s all we know.</ins>\n', 'status': 'Forbidden'}
+2026-01-19 14:39:33,787 - ERROR - ❌ [HubSpot] НЕУДАЧА: Корень документации не найден
+2026-01-19 14:39:33,819 - INFO - 🚀 Начинаем поиск корней документации для 4 сервисов через Gemini
+2026-01-19 14:39:33,819 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-19 14:39:33,820 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini Grounding...
+2026-01-19 14:39:33,820 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:39:34,046 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 403 Forbidden"
+2026-01-19 14:39:34,049 - ERROR - ❌ [HubSpot] Ошибка при поиске через Gemini: 403 Forbidden. {'message': '<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">\n  <title>Error 403 (Forbidden)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>403.</b> <ins>That’s an error.</ins>\n  <p>Your client does not have permission to get URL <code>/v1beta/models/gemini-2.0-flash-exp:generateContent</code> from this server.  <ins>That’s all we know.</ins>\n', 'status': 'Forbidden'}
+2026-01-19 14:39:34,052 - ERROR - ❌ [HubSpot] НЕУДАЧА: Корень документации не найден
+2026-01-19 14:39:34,052 - ERROR - ❌ [HubSpot] Корень документации не найден
+2026-01-19 14:39:34,053 - INFO - 🚀 [Slack] Начинаем поиск корня документации
+2026-01-19 14:39:34,054 - INFO - 🔍 [Slack] Поиск корня документации через Gemini Grounding...
+2026-01-19 14:39:34,054 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:39:34,279 - ERROR - ❌ [Slack] Ошибка при поиске через Gemini: Server disconnected without sending a response.
+2026-01-19 14:39:34,279 - ERROR - ❌ [Slack] НЕУДАЧА: Корень документации не найден
+2026-01-19 14:39:34,280 - ERROR - ❌ [Slack] Корень документации не найден
+2026-01-19 14:39:34,280 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-19 14:39:34,280 - INFO - 🔍 [Stripe] Поиск корня документации через Gemini Grounding...
+2026-01-19 14:39:34,281 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:39:34,508 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 403 Forbidden"
+2026-01-19 14:39:34,509 - ERROR - ❌ [Stripe] Ошибка при поиске через Gemini: 403 Forbidden. {'message': '<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">\n  <title>Error 403 (Forbidden)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>403.</b> <ins>That’s an error.</ins>\n  <p>Your client does not have permission to get URL <code>/v1beta/models/gemini-2.0-flash-exp:generateContent</code> from this server.  <ins>That’s all we know.</ins>\n', 'status': 'Forbidden'}
+2026-01-19 14:39:34,510 - ERROR - ❌ [Stripe] НЕУДАЧА: Корень документации не найден
+2026-01-19 14:39:34,510 - ERROR - ❌ [Stripe] Корень документации не найден
+2026-01-19 14:39:34,511 - INFO - 🚀 [Todoist] Начинаем поиск корня документации
+2026-01-19 14:39:34,511 - INFO - 🔍 [Todoist] Поиск корня документации через Gemini Grounding...
+2026-01-19 14:39:34,511 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:39:34,738 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 403 Forbidden"
+2026-01-19 14:39:34,739 - ERROR - ❌ [Todoist] Ошибка при поиске через Gemini: 403 Forbidden. {'message': '<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">\n  <title>Error 403 (Forbidden)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>403.</b> <ins>That’s an error.</ins>\n  <p>Your client does not have permission to get URL <code>/v1beta/models/gemini-2.0-flash-exp:generateContent</code> from this server.  <ins>That’s all we know.</ins>\n', 'status': 'Forbidden'}
+2026-01-19 14:39:34,740 - ERROR - ❌ [Todoist] НЕУДАЧА: Корень документации не найден
+2026-01-19 14:39:34,740 - ERROR - ❌ [Todoist] Корень документации не найден
+2026-01-19 14:39:34,741 - INFO - 
+============================================================
+2026-01-19 14:39:34,741 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (GEMINI GROUNDING)
+2026-01-19 14:39:34,741 - INFO - ============================================================
+2026-01-19 14:39:34,742 - INFO - ✅ Найдено корней документации: 0 из 4
+2026-01-19 14:39:34,742 - INFO - ❌ Не найдено: 4 из 4
+2026-01-19 14:39:34,742 - INFO - 📈 Процент успеха: 0.0%
+2026-01-19 14:39:34,742 - INFO - 
+❌ Сервисы без найденной документации:
+2026-01-19 14:39:34,742 - INFO -    - HubSpot
+2026-01-19 14:39:34,743 - INFO -    - Slack
+2026-01-19 14:39:34,743 - INFO -    - Stripe
+2026-01-19 14:39:34,743 - INFO -    - Todoist
+2026-01-19 14:39:34,744 - INFO - 💾 Результаты сохранены в test_gemini_results.json
+2026-01-19 14:39:34,778 - INFO - 🚀 Начинаем поиск корней документации для 3 сервисов через Gemini
+2026-01-19 14:39:34,779 - INFO - 🚀 [LocaSMS] Начинаем поиск корня документации
+2026-01-19 14:39:34,779 - INFO - 🔍 [LocaSMS] Поиск корня документации через Gemini Grounding...
+2026-01-19 14:39:34,779 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:39:35,010 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 403 Forbidden"
+2026-01-19 14:39:35,011 - ERROR - ❌ [LocaSMS] Ошибка при поиске через Gemini: 403 Forbidden. {'message': '<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">\n  <title>Error 403 (Forbidden)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>403.</b> <ins>That’s an error.</ins>\n  <p>Your client does not have permission to get URL <code>/v1beta/models/gemini-2.0-flash-exp:generateContent</code> from this server.  <ins>That’s all we know.</ins>\n', 'status': 'Forbidden'}
+2026-01-19 14:39:35,012 - ERROR - ❌ [LocaSMS] НЕУДАЧА: Корень документации не найден
+2026-01-19 14:39:35,012 - ERROR - ❌ [LocaSMS] Корень документации не найден
+2026-01-19 14:39:35,012 - INFO - 🚀 [Smsdigital] Начинаем поиск корня документации
+2026-01-19 14:39:35,013 - INFO - 🔍 [Smsdigital] Поиск корня документации через Gemini Grounding...
+2026-01-19 14:39:35,013 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:39:35,238 - ERROR - ❌ [Smsdigital] Ошибка при поиске через Gemini: Server disconnected without sending a response.
+2026-01-19 14:39:35,238 - ERROR - ❌ [Smsdigital] НЕУДАЧА: Корень документации не найден
+2026-01-19 14:39:35,238 - ERROR - ❌ [Smsdigital] Корень документации не найден
+2026-01-19 14:39:35,239 - INFO - 🚀 [Planfact] Начинаем поиск корня документации
+2026-01-19 14:39:35,239 - INFO - 🔍 [Planfact] Поиск корня документации через Gemini Grounding...
+2026-01-19 14:39:35,239 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:39:35,472 - ERROR - ❌ [Planfact] Ошибка при поиске через Gemini: Server disconnected without sending a response.
+2026-01-19 14:39:35,472 - ERROR - ❌ [Planfact] НЕУДАЧА: Корень документации не найден
+2026-01-19 14:39:35,473 - ERROR - ❌ [Planfact] Корень документации не найден
+2026-01-19 14:39:35,473 - INFO - 
+============================================================
+2026-01-19 14:39:35,473 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (GEMINI GROUNDING)
+2026-01-19 14:39:35,473 - INFO - ============================================================
+2026-01-19 14:39:35,474 - INFO - ✅ Найдено корней документации: 0 из 3
+2026-01-19 14:39:35,474 - INFO - ❌ Не найдено: 3 из 3
+2026-01-19 14:39:35,474 - INFO - 📈 Процент успеха: 0.0%
+2026-01-19 14:39:35,474 - INFO - 
+❌ Сервисы без найденной документации:
+2026-01-19 14:39:35,474 - INFO -    - LocaSMS
+2026-01-19 14:39:35,475 - INFO -    - Smsdigital
+2026-01-19 14:39:35,475 - INFO -    - Planfact
+2026-01-19 14:39:35,475 - INFO - 💾 Результаты сохранены в test_gemini_from_methods.json
+2026-01-19 14:39:35,505 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-19 14:39:35,506 - INFO - 🔍 [Stripe] Поиск корня документации через Gemini Grounding...
+2026-01-19 14:39:35,506 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:39:35,743 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 403 Forbidden"
+2026-01-19 14:39:35,744 - ERROR - ❌ [Stripe] Ошибка при поиске через Gemini: 403 Forbidden. {'message': '<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">\n  <title>Error 403 (Forbidden)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>403.</b> <ins>That’s an error.</ins>\n  <p>Your client does not have permission to get URL <code>/v1beta/models/gemini-2.0-flash-exp:generateContent</code> from this server.  <ins>That’s all we know.</ins>\n', 'status': 'Forbidden'}
+2026-01-19 14:39:35,745 - ERROR - ❌ [Stripe] НЕУДАЧА: Корень документации не найден
+2026-01-19 14:39:35,745 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-19 14:39:35,745 - INFO - 🔍 [Stripe] Поиск корня документации через Gemini Grounding...
+2026-01-19 14:39:35,746 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:39:35,972 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 403 Forbidden"
+2026-01-19 14:39:35,973 - ERROR - ❌ [Stripe] Ошибка при поиске через Gemini: 403 Forbidden. {'message': '<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">\n  <title>Error 403 (Forbidden)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>403.</b> <ins>That’s an error.</ins>\n  <p>Your client does not have permission to get URL <code>/v1beta/models/gemini-2.0-flash-exp:generateContent</code> from this server.  <ins>That’s all we know.</ins>\n', 'status': 'Forbidden'}
+2026-01-19 14:39:35,974 - ERROR - ❌ [Stripe] НЕУДАЧА: Корень документации не найден
+2026-01-20 13:30:02,831 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-20 13:30:02,831 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini Grounding...
+2026-01-20 13:30:02,832 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 13:30:05,340 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2026-01-20 13:30:05,343 - INFO - ✅ [HubSpot] Найден корень документации: https://developers.hubspot.com/docs
+2026-01-20 13:30:05,343 - INFO - ✅ [HubSpot] УСПЕХ: {'service': 'HubSpot', 'doc_root_url': 'https://developers.hubspot.com/docs', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для HubSpot API'}
+2026-01-20 13:30:05,374 - INFO - 🚀 Начинаем поиск корней документации для 4 сервисов через Gemini
+2026-01-20 13:30:05,374 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-20 13:30:05,375 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini Grounding...
+2026-01-20 13:30:05,375 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 13:30:07,589 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2026-01-20 13:30:07,591 - INFO - ✅ [HubSpot] Найден корень документации: https://developers.hubspot.com
+2026-01-20 13:30:07,591 - INFO - ✅ [HubSpot] УСПЕХ: {'service': 'HubSpot', 'doc_root_url': 'https://developers.hubspot.com', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для HubSpot API'}
+2026-01-20 13:30:07,591 - INFO - ✅ [HubSpot] Корень документации найден
+2026-01-20 13:30:07,592 - INFO - 🚀 [Slack] Начинаем поиск корня документации
+2026-01-20 13:30:07,592 - INFO - 🔍 [Slack] Поиск корня документации через Gemini Grounding...
+2026-01-20 13:30:07,592 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 13:30:09,263 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2026-01-20 13:30:09,265 - INFO - ✅ [Slack] Найден корень документации: https://api.slack.com
+2026-01-20 13:30:09,266 - INFO - ✅ [Slack] УСПЕХ: {'service': 'Slack', 'doc_root_url': 'https://api.slack.com', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Slack API'}
+2026-01-20 13:30:09,266 - INFO - ✅ [Slack] Корень документации найден
+2026-01-20 13:30:09,266 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-20 13:30:09,267 - INFO - 🔍 [Stripe] Поиск корня документации через Gemini Grounding...
+2026-01-20 13:30:09,267 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 13:30:11,265 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2026-01-20 13:30:11,267 - INFO - ✅ [Stripe] Найден корень документации: https://docs.stripe.com/api
+2026-01-20 13:30:11,267 - INFO - ✅ [Stripe] УСПЕХ: {'service': 'Stripe', 'doc_root_url': 'https://docs.stripe.com/api', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Stripe API'}
+2026-01-20 13:30:11,267 - INFO - ✅ [Stripe] Корень документации найден
+2026-01-20 13:30:11,268 - INFO - 🚀 [Todoist] Начинаем поиск корня документации
+2026-01-20 13:30:11,269 - INFO - 🔍 [Todoist] Поиск корня документации через Gemini Grounding...
+2026-01-20 13:30:11,269 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 13:30:13,497 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2026-01-20 13:30:13,499 - INFO - ✅ [Todoist] Найден корень документации: https://developer.todoist.com
+2026-01-20 13:30:13,499 - INFO - ✅ [Todoist] УСПЕХ: {'service': 'Todoist', 'doc_root_url': 'https://developer.todoist.com', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Todoist API'}
+2026-01-20 13:30:13,499 - INFO - ✅ [Todoist] Корень документации найден
+2026-01-20 13:30:13,499 - INFO - 
+============================================================
+2026-01-20 13:30:13,499 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (GEMINI GROUNDING)
+2026-01-20 13:30:13,499 - INFO - ============================================================
+2026-01-20 13:30:13,500 - INFO - ✅ Найдено корней документации: 4 из 4
+2026-01-20 13:30:13,500 - INFO - ❌ Не найдено: 0 из 4
+2026-01-20 13:30:13,500 - INFO - 📈 Процент успеха: 100.0%
+2026-01-20 13:30:13,503 - INFO - 💾 Результаты сохранены в test_gemini_results.json
+2026-01-20 13:30:13,550 - INFO - 🚀 Начинаем поиск корней документации для 3 сервисов через Gemini
+2026-01-20 13:30:13,550 - INFO - 🚀 [Moe delo] Начинаем поиск корня документации
+2026-01-20 13:30:13,551 - INFO - 🔍 [Moe delo] Поиск корня документации через Gemini Grounding...
+2026-01-20 13:30:13,551 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 13:30:20,541 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2026-01-20 13:30:20,584 - WARNING - ❌ [Moe delo] Не удалось выбрать релевантный URL из найденных
+2026-01-20 13:30:20,585 - ERROR - ❌ [Moe delo] НЕУДАЧА: Корень документации не найден
+2026-01-20 13:30:20,585 - ERROR - ❌ [Moe delo] Корень документации не найден
+2026-01-20 13:30:20,585 - INFO - 🚀 [Zenvia] Начинаем поиск корня документации
+2026-01-20 13:30:20,586 - INFO - 🔍 [Zenvia] Поиск корня документации через Gemini Grounding...
+2026-01-20 13:30:20,586 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 13:30:25,653 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2026-01-20 13:30:25,673 - WARNING - ❌ [Zenvia] Не удалось выбрать релевантный URL из найденных
+2026-01-20 13:30:25,673 - ERROR - ❌ [Zenvia] НЕУДАЧА: Корень документации не найден
+2026-01-20 13:30:25,676 - ERROR - ❌ [Zenvia] Корень документации не найден
+2026-01-20 13:30:25,676 - INFO - 🚀 [Smsdigital] Начинаем поиск корня документации
+2026-01-20 13:30:25,677 - INFO - 🔍 [Smsdigital] Поиск корня документации через Gemini Grounding...
+2026-01-20 13:30:25,677 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 13:30:28,975 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2026-01-20 13:30:28,998 - WARNING - ❌ [Smsdigital] Gemini не вернул URL в ответе
+2026-01-20 13:30:28,998 - ERROR - ❌ [Smsdigital] НЕУДАЧА: Корень документации не найден
+2026-01-20 13:30:28,998 - ERROR - ❌ [Smsdigital] Корень документации не найден
+2026-01-20 13:30:28,999 - INFO - 
+============================================================
+2026-01-20 13:30:28,999 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (GEMINI GROUNDING)
+2026-01-20 13:30:28,999 - INFO - ============================================================
+2026-01-20 13:30:28,999 - INFO - ✅ Найдено корней документации: 0 из 3
+2026-01-20 13:30:28,999 - INFO - ❌ Не найдено: 3 из 3
+2026-01-20 13:30:29,000 - INFO - 📈 Процент успеха: 0.0%
+2026-01-20 13:30:29,000 - INFO - 
+❌ Сервисы без найденной документации:
+2026-01-20 13:30:29,000 - INFO -    - Moe delo
+2026-01-20 13:30:29,001 - INFO -    - Zenvia
+2026-01-20 13:30:29,001 - INFO -    - Smsdigital
+2026-01-20 13:30:29,001 - INFO - 💾 Результаты сохранены в test_gemini_from_methods.json
+2026-01-20 13:30:29,036 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-20 13:30:29,036 - INFO - 🔍 [Stripe] Поиск корня документации через Gemini Grounding...
+2026-01-20 13:30:29,036 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 13:30:30,995 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2026-01-20 13:30:30,996 - INFO - ✅ [Stripe] Найден корень документации: https://docs.stripe.com/api
+2026-01-20 13:30:30,996 - INFO - ✅ [Stripe] УСПЕХ: {'service': 'Stripe', 'doc_root_url': 'https://docs.stripe.com/api', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Stripe API'}
+2026-01-20 13:30:30,996 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-20 13:30:30,997 - INFO - 🔍 [Stripe] Найдено в кэше: https://docs.stripe.com/api
+2026-01-20 13:30:30,997 - INFO - ✅ [Stripe] УСПЕХ: {'service': 'Stripe', 'doc_root_url': 'https://docs.stripe.com/api', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Stripe API'}
+2026-01-20 14:02:11,060 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-20 14:02:11,061 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini Grounding...
+2026-01-20 14:02:11,061 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:02:13,661 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:02:13,666 - INFO - ✅ [HubSpot] Найден корень документации: https://developers.hubspot.com
+2026-01-20 14:02:13,667 - INFO - ✅ [HubSpot] УСПЕХ: {'service': 'HubSpot', 'doc_root_url': 'https://developers.hubspot.com', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для HubSpot API'}
+2026-01-20 14:02:13,701 - INFO - 🚀 Начинаем поиск корней документации для 4 сервисов через Gemini
+2026-01-20 14:02:13,702 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-20 14:02:13,702 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini Grounding...
+2026-01-20 14:02:13,702 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:02:18,736 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:02:18,737 - INFO - ✅ [HubSpot] Найден корень документации: https://developers.hubspot.com
+2026-01-20 14:02:18,738 - INFO - ✅ [HubSpot] УСПЕХ: {'service': 'HubSpot', 'doc_root_url': 'https://developers.hubspot.com', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для HubSpot API'}
+2026-01-20 14:02:18,738 - INFO - ✅ [HubSpot] Корень документации найден
+2026-01-20 14:02:18,738 - INFO - 🚀 [Slack] Начинаем поиск корня документации
+2026-01-20 14:02:18,739 - INFO - 🔍 [Slack] Поиск корня документации через Gemini Grounding...
+2026-01-20 14:02:18,739 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:02:20,778 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:02:20,779 - INFO - ✅ [Slack] Найден корень документации: https://api.slack.com
+2026-01-20 14:02:20,780 - INFO - ✅ [Slack] УСПЕХ: {'service': 'Slack', 'doc_root_url': 'https://api.slack.com', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Slack API'}
+2026-01-20 14:02:20,780 - INFO - ✅ [Slack] Корень документации найден
+2026-01-20 14:02:20,780 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-20 14:02:20,780 - INFO - 🔍 [Stripe] Поиск корня документации через Gemini Grounding...
+2026-01-20 14:02:20,780 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:02:23,879 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:02:23,883 - INFO - ✅ [Stripe] Найден корень документации: https://docs.stripe.com/api
+2026-01-20 14:02:23,883 - INFO - ✅ [Stripe] УСПЕХ: {'service': 'Stripe', 'doc_root_url': 'https://docs.stripe.com/api', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Stripe API'}
+2026-01-20 14:02:23,884 - INFO - ✅ [Stripe] Корень документации найден
+2026-01-20 14:02:23,884 - INFO - 🚀 [Todoist] Начинаем поиск корня документации
+2026-01-20 14:02:23,884 - INFO - 🔍 [Todoist] Поиск корня документации через Gemini Grounding...
+2026-01-20 14:02:23,884 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:02:27,858 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:02:27,868 - INFO - ✅ [Todoist] Найден корень документации: https://developer.todoist.com
+2026-01-20 14:02:27,868 - INFO - ✅ [Todoist] УСПЕХ: {'service': 'Todoist', 'doc_root_url': 'https://developer.todoist.com', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Todoist API'}
+2026-01-20 14:02:27,868 - INFO - ✅ [Todoist] Корень документации найден
+2026-01-20 14:02:27,869 - INFO - 
+============================================================
+2026-01-20 14:02:27,869 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (GEMINI GROUNDING)
+2026-01-20 14:02:27,873 - INFO - ============================================================
+2026-01-20 14:02:27,873 - INFO - ✅ Найдено корней документации: 4 из 4
+2026-01-20 14:02:27,873 - INFO - ❌ Не найдено: 0 из 4
+2026-01-20 14:02:27,873 - INFO - 📈 Процент успеха: 100.0%
+2026-01-20 14:02:27,874 - INFO - 💾 Результаты сохранены в test_gemini_results.json
+2026-01-20 14:02:27,912 - INFO - 🚀 Начинаем поиск корней документации для 3 сервисов через Gemini
+2026-01-20 14:02:27,913 - INFO - 🚀 [Zoom] Начинаем поиск корня документации
+2026-01-20 14:02:27,913 - INFO - 🔍 [Zoom] Поиск корня документации через Gemini Grounding...
+2026-01-20 14:02:27,913 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:02:32,151 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:02:32,153 - INFO - ✅ [Zoom] Найден корень документации: https://developers.zoom.us
+2026-01-20 14:02:32,154 - INFO - ✅ [Zoom] УСПЕХ: {'service': 'Zoom', 'doc_root_url': 'https://developers.zoom.us', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Zoom API'}
+2026-01-20 14:02:32,155 - INFO - ✅ [Zoom] Корень документации найден
+2026-01-20 14:02:32,156 - INFO - 🚀 [SIGNL4] Начинаем поиск корня документации
+2026-01-20 14:02:32,156 - INFO - 🔍 [SIGNL4] Поиск корня документации через Gemini Grounding...
+2026-01-20 14:02:32,156 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:02:46,169 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:02:46,173 - INFO - ✅ [SIGNL4] Найден корень документации: https://connect.signl4.com/api/docs/index.html
+2026-01-20 14:02:46,173 - INFO - ✅ [SIGNL4] УСПЕХ: {'service': 'SIGNL4', 'doc_root_url': 'https://connect.signl4.com/api/docs/index.html', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для SIGNL4 API'}
+2026-01-20 14:02:46,174 - INFO - ✅ [SIGNL4] Корень документации найден
+2026-01-20 14:02:46,174 - INFO - 🚀 [Todoist] Начинаем поиск корня документации
+2026-01-20 14:02:46,174 - INFO - 🔍 [Todoist] Поиск корня документации через Gemini Grounding...
+2026-01-20 14:02:46,175 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:02:52,151 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:02:52,163 - INFO - ✅ [Todoist] Найден корень документации: https://developer.todoist.com
+2026-01-20 14:02:52,163 - INFO - ✅ [Todoist] УСПЕХ: {'service': 'Todoist', 'doc_root_url': 'https://developer.todoist.com', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Todoist API'}
+2026-01-20 14:02:52,164 - INFO - ✅ [Todoist] Корень документации найден
+2026-01-20 14:02:52,164 - INFO - 
+============================================================
+2026-01-20 14:02:52,164 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (GEMINI GROUNDING)
+2026-01-20 14:02:52,164 - INFO - ============================================================
+2026-01-20 14:02:52,164 - INFO - ✅ Найдено корней документации: 3 из 3
+2026-01-20 14:02:52,165 - INFO - ❌ Не найдено: 0 из 3
+2026-01-20 14:02:52,165 - INFO - 📈 Процент успеха: 100.0%
+2026-01-20 14:02:52,167 - INFO - 💾 Результаты сохранены в test_gemini_from_methods.json
+2026-01-20 14:02:52,198 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-20 14:02:52,198 - INFO - 🔍 [Stripe] Поиск корня документации через Gemini Grounding...
+2026-01-20 14:02:52,199 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:02:55,160 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:02:55,161 - INFO - ✅ [Stripe] Найден корень документации: https://docs.stripe.com/api
+2026-01-20 14:02:55,162 - INFO - ✅ [Stripe] УСПЕХ: {'service': 'Stripe', 'doc_root_url': 'https://docs.stripe.com/api', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Stripe API'}
+2026-01-20 14:02:55,162 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-20 14:02:55,163 - INFO - 🔍 [Stripe] Найдено в кэше: https://docs.stripe.com/api
+2026-01-20 14:02:55,163 - INFO - ✅ [Stripe] УСПЕХ: {'service': 'Stripe', 'doc_root_url': 'https://docs.stripe.com/api', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Stripe API'}
+2026-01-23 13:28:48,974 - INFO - 🚀 Начинаем поиск корней документации для 5 сервисов через Gemini
+2026-01-23 13:28:48,975 - INFO - 🚀 [Todoist] Начинаем поиск корня документации
+2026-01-23 13:28:48,975 - INFO - 🔍 [Todoist] Поиск корня документации через Gemini Grounding...
+2026-01-23 13:28:48,976 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 13:28:49,462 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 400 Bad Request"
+2026-01-23 13:28:49,464 - ERROR - ❌ [Todoist] Ошибка при поиске через Gemini: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+2026-01-23 13:28:49,464 - ERROR - ❌ [Todoist] НЕУДАЧА: Корень документации не найден
+2026-01-23 13:28:49,465 - ERROR - ❌ [Todoist] Корень документации не найден
+2026-01-23 13:28:49,465 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-23 13:28:49,466 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini Grounding...
+2026-01-23 13:28:49,466 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 13:28:49,664 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 400 Bad Request"
+2026-01-23 13:28:49,665 - ERROR - ❌ [HubSpot] Ошибка при поиске через Gemini: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+2026-01-23 13:28:49,665 - ERROR - ❌ [HubSpot] НЕУДАЧА: Корень документации не найден
+2026-01-23 13:28:49,666 - ERROR - ❌ [HubSpot] Корень документации не найден
+2026-01-23 13:28:49,666 - INFO - 🚀 [Slack] Начинаем поиск корня документации
+2026-01-23 13:28:49,666 - INFO - 🔍 [Slack] Поиск корня документации через Gemini Grounding...
+2026-01-23 13:28:49,667 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 13:28:49,884 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 400 Bad Request"
+2026-01-23 13:28:49,884 - ERROR - ❌ [Slack] Ошибка при поиске через Gemini: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+2026-01-23 13:28:49,887 - ERROR - ❌ [Slack] НЕУДАЧА: Корень документации не найден
+2026-01-23 13:28:49,887 - ERROR - ❌ [Slack] Корень документации не найден
+2026-01-23 13:28:49,888 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-23 13:28:49,888 - INFO - 🔍 [Stripe] Поиск корня документации через Gemini Grounding...
+2026-01-23 13:28:49,888 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 13:28:50,090 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 400 Bad Request"
+2026-01-23 13:28:50,091 - ERROR - ❌ [Stripe] Ошибка при поиске через Gemini: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+2026-01-23 13:28:50,091 - ERROR - ❌ [Stripe] НЕУДАЧА: Корень документации не найден
+2026-01-23 13:28:50,091 - ERROR - ❌ [Stripe] Корень документации не найден
+2026-01-23 13:28:50,092 - INFO - 🚀 [GitHub] Начинаем поиск корня документации
+2026-01-23 13:28:50,092 - INFO - 🔍 [GitHub] Поиск корня документации через Gemini Grounding...
+2026-01-23 13:28:50,092 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 13:28:50,297 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 400 Bad Request"
+2026-01-23 13:28:50,298 - ERROR - ❌ [GitHub] Ошибка при поиске через Gemini: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+2026-01-23 13:28:50,298 - ERROR - ❌ [GitHub] НЕУДАЧА: Корень документации не найден
+2026-01-23 13:28:50,298 - ERROR - ❌ [GitHub] Корень документации не найден
+2026-01-23 13:28:50,299 - INFO - 
+============================================================
+2026-01-23 13:28:50,299 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (GEMINI GROUNDING)
+2026-01-23 13:28:50,299 - INFO - ============================================================
+2026-01-23 13:28:50,299 - INFO - ✅ Найдено корней документации: 0 из 5
+2026-01-23 13:28:50,299 - INFO - ❌ Не найдено: 5 из 5
+2026-01-23 13:28:50,300 - INFO - 📈 Процент успеха: 0.0%
+2026-01-23 13:28:50,300 - INFO - 
+❌ Сервисы без найденной документации:
+2026-01-23 13:28:50,300 - INFO -    - Todoist
+2026-01-23 13:28:50,300 - INFO -    - HubSpot
+2026-01-23 13:28:50,301 - INFO -    - Slack
+2026-01-23 13:28:50,301 - INFO -    - Stripe
+2026-01-23 13:28:50,301 - INFO -    - GitHub
+2026-01-23 13:28:50,304 - INFO - 💾 Результаты сохранены в quick_gemini_doc_roots.json
+2026-01-23 13:31:54,922 - INFO - ✅ Gemini Doc Root Finder инициализирован
+2026-01-23 13:31:54,922 - INFO - ✅ SerpAPI Method Finder инициализирован
+2026-01-23 13:31:54,922 - INFO - 🚀 Запуск Combined API Doc Finder
+2026-01-23 13:31:54,922 - INFO - 📋 Входной файл: test_combined_methods.json
+2026-01-23 13:31:54,935 - INFO - 📊 Загружено 5 методов
+2026-01-23 13:31:54,935 - INFO - 🏢 Найдено 4 уникальных сервисов
+2026-01-23 13:31:54,936 - INFO - 🚀 Поиск корней документации для 4 сервисов
+2026-01-23 13:31:54,936 - INFO - 🔍 Этап 1: Поиск через Gemini Grounding
+2026-01-23 13:31:54,936 - INFO - 🚀 Начинаем поиск корней документации для 4 сервисов через Gemini
+2026-01-23 13:31:54,939 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-23 13:31:54,939 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini Grounding...
+2026-01-23 13:31:54,939 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 13:31:55,339 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 400 Bad Request"
+2026-01-23 13:31:55,340 - ERROR - ❌ [HubSpot] Ошибка при поиске через Gemini: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+2026-01-23 13:31:55,340 - ERROR - ❌ [HubSpot] НЕУДАЧА: Корень документации не найден
+2026-01-23 13:31:55,340 - ERROR - ❌ [HubSpot] Корень документации не найден
+2026-01-23 13:31:55,341 - INFO - 🚀 [Slack] Начинаем поиск корня документации
+2026-01-23 13:31:55,341 - INFO - 🔍 [Slack] Поиск корня документации через Gemini Grounding...
+2026-01-23 13:31:55,341 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 13:31:55,559 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 400 Bad Request"
+2026-01-23 13:31:55,560 - ERROR - ❌ [Slack] Ошибка при поиске через Gemini: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+2026-01-23 13:31:55,560 - ERROR - ❌ [Slack] НЕУДАЧА: Корень документации не найден
+2026-01-23 13:31:55,560 - ERROR - ❌ [Slack] Корень документации не найден
+2026-01-23 13:31:55,561 - INFO - 🚀 [Todoist] Начинаем поиск корня документации
+2026-01-23 13:31:55,561 - INFO - 🔍 [Todoist] Поиск корня документации через Gemini Grounding...
+2026-01-23 13:31:55,561 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 13:31:55,817 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 400 Bad Request"
+2026-01-23 13:31:55,821 - ERROR - ❌ [Todoist] Ошибка при поиске через Gemini: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+2026-01-23 13:31:55,821 - ERROR - ❌ [Todoist] НЕУДАЧА: Корень документации не найден
+2026-01-23 13:31:55,822 - ERROR - ❌ [Todoist] Корень документации не найден
+2026-01-23 13:31:55,823 - INFO - 🚀 [UnknownService] Начинаем поиск корня документации
+2026-01-23 13:31:55,823 - INFO - 🔍 [UnknownService] Поиск корня документации через Gemini Grounding...
+2026-01-23 13:31:55,824 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 13:31:56,035 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 400 Bad Request"
+2026-01-23 13:31:56,043 - ERROR - ❌ [UnknownService] Ошибка при поиске через Gemini: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+2026-01-23 13:31:56,044 - ERROR - ❌ [UnknownService] НЕУДАЧА: Корень документации не найден
+2026-01-23 13:31:56,044 - ERROR - ❌ [UnknownService] Корень документации не найден
+2026-01-23 13:31:56,044 - INFO - 
+============================================================
+2026-01-23 13:31:56,044 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (GEMINI GROUNDING)
+2026-01-23 13:31:56,045 - INFO - ============================================================
+2026-01-23 13:31:56,045 - INFO - ✅ Найдено корней документации: 0 из 4
+2026-01-23 13:31:56,045 - INFO - ❌ Не найдено: 4 из 4
+2026-01-23 13:31:56,046 - INFO - 📈 Процент успеха: 0.0%
+2026-01-23 13:31:56,046 - INFO - 
+❌ Сервисы без найденной документации:
+2026-01-23 13:31:56,046 - INFO -    - HubSpot
+2026-01-23 13:31:56,046 - INFO -    - Slack
+2026-01-23 13:31:56,046 - INFO -    - Todoist
+2026-01-23 13:31:56,047 - INFO -    - UnknownService
+2026-01-23 13:31:56,048 - INFO - 💾 Результаты сохранены в temp_gemini_results.json
+2026-01-23 13:31:56,049 - INFO - ✅ Gemini нашел 0 корней документации
+2026-01-23 13:31:56,049 - INFO - 🔍 Этап 2: Дополнение известными корнями документации
+2026-01-23 13:31:56,049 - INFO - ✅ Добавлено 3 известных корней документации
+2026-01-23 13:31:56,050 - INFO - 📊 Итого найдено 3 из 4 корней документации
+2026-01-23 13:31:56,050 - INFO - ✅ Найдены корни документации для:
+2026-01-23 13:31:56,050 - INFO -    - HubSpot: https://developers.hubspot.com (known)
+2026-01-23 13:31:56,051 - INFO -    - Slack: https://api.slack.com (known)
+2026-01-23 13:31:56,051 - INFO -    - Todoist: https://developer.todoist.com (known)
+2026-01-23 13:31:56,051 - WARNING - ❌ Не найдены корни документации для:
+2026-01-23 13:31:56,051 - WARNING -    - UnknownService
+2026-01-23 13:31:56,052 - INFO - 💾 Корни документации сохранены в test_combined_doc_roots.json
+2026-01-23 13:31:56,052 - INFO - 🔍 Будем искать документацию для 4 методов из 3 сервисов
+2026-01-23 13:31:56,053 - INFO - 🔍 Этап 3: Поиск документации методов через SerpAPI
+2026-01-23 13:31:56,074 - INFO - 🚀 Начинаем поиск 4 методов через SerpAPI
+2026-01-23 13:31:56,074 - INFO - 📋 Доступно корней документации: 3
+2026-01-23 13:31:56,075 - INFO - 🔍 [Todoist] Поиск 'Create a new task' через SerpAPI: site:developer.todoist.com "Create a new task" endpoint
+2026-01-23 13:31:56,420 - INFO - ✅ [Todoist] Найдено 4 результатов для 'Create a new task'
+2026-01-23 13:31:56,421 - INFO - ✅ [Todoist] Найдена документация для 'Create a new task'
+2026-01-23 13:31:57,423 - INFO - 🔍 [Todoist] Поиск 'Get all projects' через SerpAPI: site:developer.todoist.com "Get all projects" endpoint
+2026-01-23 13:31:57,778 - INFO - ✅ [Todoist] Найдено 2 результатов для 'Get all projects'
+2026-01-23 13:31:57,779 - INFO - ✅ [Todoist] Найдена документация для 'Get all projects'
+2026-01-23 13:31:58,781 - INFO - 🔍 [HubSpot] Поиск 'Create Contact' через SerpAPI: site:developers.hubspot.com "Create Contact" endpoint
+2026-01-23 13:31:59,100 - INFO - ✅ [HubSpot] Найдено 3 результатов для 'Create Contact'
+2026-01-23 13:31:59,102 - INFO - ✅ [HubSpot] Найдена документация для 'Create Contact'
+2026-01-23 13:32:00,104 - INFO - 🔍 [Slack] Поиск 'Send message' через SerpAPI: site:api.slack.com "Send message" endpoint
+2026-01-23 13:32:00,487 - INFO - ✅ [Slack] Найдено 3 результатов для 'Send message'
+2026-01-23 13:32:00,488 - INFO - ✅ [Slack] Найдена документация для 'Send message'
+2026-01-23 13:32:00,488 - INFO - 
+============================================================
+2026-01-23 13:32:00,489 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (SERPAPI METHOD FINDER)
+2026-01-23 13:32:00,490 - INFO - ============================================================
+2026-01-23 13:32:00,490 - INFO - ✅ Найдено документации методов: 4 из 4
+2026-01-23 13:32:00,490 - INFO - ❌ Не найдено: 0 из 4
+2026-01-23 13:32:00,490 - INFO - 📈 Процент успеха: 100.0%
+2026-01-23 13:32:00,491 - INFO - 💾 Результаты сохранены в test_combined_results.json
+2026-01-23 13:32:00,492 - INFO - 
+============================================================
+2026-01-23 13:32:00,492 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (COMBINED API DOC FINDER)
+2026-01-23 13:32:00,492 - INFO - ============================================================
+2026-01-23 13:32:00,492 - INFO - 📋 Всего методов в файле: 5
+2026-01-23 13:32:00,493 - INFO - 🏢 Уникальных сервисов: 4
+2026-01-23 13:32:00,493 - INFO - ✅ Найдено корней документации: 3 из 4
+2026-01-23 13:32:00,493 - INFO - 🔍 Обработано методов: 4
+2026-01-23 13:32:00,493 - INFO - 📖 Найдено документации методов: 4
+2026-01-23 13:32:00,493 - INFO - 📈 Процент успеха поиска методов: 100.0%
+2026-01-23 13:32:00,494 - INFO - 💾 Результаты сохранены:
+2026-01-23 13:32:00,494 - INFO -    - Корни документации: test_combined_doc_roots.json
+2026-01-23 13:32:00,494 - INFO -    - Документация методов: test_combined_results.json
+2026-01-23 14:18:28,434 - INFO - ✅ Gemini Doc Root Finder инициализирован
+2026-01-23 14:18:28,435 - INFO - ✅ SerpAPI Method Finder инициализирован
+2026-01-23 14:18:28,435 - INFO - 🚀 Запуск Combined API Doc Finder
+2026-01-23 14:18:28,435 - INFO - 📋 Входной файл: sample_50_methods.json
+2026-01-23 14:18:28,455 - INFO - 📊 Загружено 33 методов
+2026-01-23 14:18:28,455 - INFO - 🏢 Найдено 10 уникальных сервисов
+2026-01-23 14:18:28,455 - INFO - 🚀 Поиск корней документации для 10 сервисов
+2026-01-23 14:18:28,455 - INFO - 🔍 Этап 1: Поиск через Gemini Grounding
+2026-01-23 14:18:28,455 - INFO - 🚀 Начинаем поиск корней документации для 10 сервисов через Gemini
+2026-01-23 14:18:28,455 - INFO - 🚀 [Integrilla] Начинаем поиск корня документации
+2026-01-23 14:18:28,456 - INFO - 🔍 [Integrilla] Поиск корня документации через Gemini Grounding...
+2026-01-23 14:18:28,456 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 14:18:49,484 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-23 14:18:49,495 - INFO - ✅ [Integrilla] Найден корень документации: https://touch-api.com
+2026-01-23 14:18:49,495 - INFO - ✅ [Integrilla] УСПЕХ: {'service': 'Integrilla', 'doc_root_url': 'https://touch-api.com', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Integrilla API'}
+2026-01-23 14:18:49,496 - INFO - ✅ [Integrilla] Корень документации найден
+2026-01-23 14:18:49,496 - INFO - 🚀 [Livesklad] Начинаем поиск корня документации
+2026-01-23 14:18:49,496 - INFO - 🔍 [Livesklad] Поиск корня документации через Gemini Grounding...
+2026-01-23 14:18:49,497 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 14:19:29,447 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-23 14:19:29,467 - INFO - ✅ [Livesklad] Найден корень документации: https://livesklad.com/api-doc/
+2026-01-23 14:19:29,469 - INFO - ✅ [Livesklad] УСПЕХ: {'service': 'Livesklad', 'doc_root_url': 'https://livesklad.com/api-doc/', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Livesklad API'}
+2026-01-23 14:19:29,471 - INFO - ✅ [Livesklad] Корень документации найден
+2026-01-23 14:19:29,473 - INFO - 🚀 [LocaSMS] Начинаем поиск корня документации
+2026-01-23 14:19:29,473 - INFO - 🔍 [LocaSMS] Поиск корня документации через Gemini Grounding...
+2026-01-23 14:19:29,474 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 14:20:59,266 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-23 14:20:59,276 - INFO - ✅ [LocaSMS] Найден корень документации: https://www.locasms.com.br/downloads
+2026-01-23 14:20:59,276 - INFO - ✅ [LocaSMS] УСПЕХ: {'service': 'LocaSMS', 'doc_root_url': 'https://www.locasms.com.br/downloads', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для LocaSMS API'}
+2026-01-23 14:20:59,277 - INFO - ✅ [LocaSMS] Корень документации найден
+2026-01-23 14:20:59,277 - INFO - 🚀 [Moe delo] Начинаем поиск корня документации
+2026-01-23 14:20:59,277 - INFO - 🔍 [Moe delo] Поиск корня документации через Gemini Grounding...
+2026-01-23 14:20:59,278 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 14:21:07,129 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-23 14:21:07,154 - INFO - ✅ [Moe delo] Найден корень документации: https://restapi.moedelo.org
+2026-01-23 14:21:07,154 - INFO - ✅ [Moe delo] УСПЕХ: {'service': 'Moe delo', 'doc_root_url': 'https://restapi.moedelo.org', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Moe delo API'}
+2026-01-23 14:21:07,154 - INFO - ✅ [Moe delo] Корень документации найден
+2026-01-23 14:21:07,156 - INFO - 🚀 [Planfact] Начинаем поиск корня документации
+2026-01-23 14:21:07,156 - INFO - 🔍 [Planfact] Поиск корня документации через Gemini Grounding...
+2026-01-23 14:21:07,157 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 14:21:17,304 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-23 14:21:17,316 - INFO - ✅ [Planfact] Найден корень документации: https://planfact.io/api/v1/help
+2026-01-23 14:21:17,317 - INFO - ✅ [Planfact] УСПЕХ: {'service': 'Planfact', 'doc_root_url': 'https://planfact.io/api/v1/help', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Planfact API'}
+2026-01-23 14:21:17,317 - INFO - ✅ [Planfact] Корень документации найден
+2026-01-23 14:21:17,317 - INFO - 🚀 [SIGNL4] Начинаем поиск корня документации
+2026-01-23 14:21:17,317 - INFO - 🔍 [SIGNL4] Поиск корня документации через Gemini Grounding...
+2026-01-23 14:21:17,318 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 14:21:52,399 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-23 14:21:52,685 - INFO - ✅ [SIGNL4] Найден корень документации: https://connect.signl4.com/api/docs/index.html
+2026-01-23 14:21:52,686 - INFO - ✅ [SIGNL4] УСПЕХ: {'service': 'SIGNL4', 'doc_root_url': 'https://connect.signl4.com/api/docs/index.html', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для SIGNL4 API'}
+2026-01-23 14:21:52,686 - INFO - ✅ [SIGNL4] Корень документации найден
+2026-01-23 14:21:52,686 - INFO - 🚀 [Smsdigital] Начинаем поиск корня документации
+2026-01-23 14:21:52,687 - INFO - 🔍 [Smsdigital] Поиск корня документации через Gemini Grounding...
+2026-01-23 14:21:52,687 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 14:23:16,516 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-23 14:23:16,554 - INFO - ✅ [Smsdigital] Найден корень документации: https://i-dgtl.ru/api
+2026-01-23 14:23:16,564 - INFO - ✅ [Smsdigital] УСПЕХ: {'service': 'Smsdigital', 'doc_root_url': 'https://i-dgtl.ru/api', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Smsdigital API'}
+2026-01-23 14:23:16,583 - INFO - ✅ [Smsdigital] Корень документации найден
+2026-01-23 14:23:16,617 - INFO - 🚀 [Todoist] Начинаем поиск корня документации
+2026-01-23 14:23:16,618 - INFO - 🔍 [Todoist] Поиск корня документации через Gemini Grounding...
+2026-01-23 14:23:16,618 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 14:23:26,176 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-23 14:23:26,192 - INFO - ✅ [Todoist] Найден корень документации: https://developer.todoist.com
+2026-01-23 14:23:26,193 - INFO - ✅ [Todoist] УСПЕХ: {'service': 'Todoist', 'doc_root_url': 'https://developer.todoist.com', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Todoist API'}
+2026-01-23 14:23:26,193 - INFO - ✅ [Todoist] Корень документации найден
+2026-01-23 14:23:26,193 - INFO - 🚀 [Zenvia] Начинаем поиск корня документации
+2026-01-23 14:23:26,194 - INFO - 🔍 [Zenvia] Поиск корня документации через Gemini Grounding...
+2026-01-23 14:23:26,194 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 14:23:45,429 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-23 14:23:45,450 - INFO - ✅ [Zenvia] Найден корень документации: https://devs.zenvia.com/
+2026-01-23 14:23:45,450 - INFO - ✅ [Zenvia] УСПЕХ: {'service': 'Zenvia', 'doc_root_url': 'https://devs.zenvia.com/', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Zenvia API'}
+2026-01-23 14:23:45,451 - INFO - ✅ [Zenvia] Корень документации найден
+2026-01-23 14:23:45,451 - INFO - 🚀 [Zoom] Начинаем поиск корня документации
+2026-01-23 14:23:45,451 - INFO - 🔍 [Zoom] Поиск корня документации через Gemini Grounding...
+2026-01-23 14:23:45,452 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-23 14:23:47,714 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-23 14:23:47,715 - INFO - ✅ [Zoom] Найден корень документации: https://developers.zoom.us/docs/api/
+2026-01-23 14:23:47,716 - INFO - ✅ [Zoom] УСПЕХ: {'service': 'Zoom', 'doc_root_url': 'https://developers.zoom.us/docs/api/', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Zoom API'}
+2026-01-23 14:23:47,716 - INFO - ✅ [Zoom] Корень документации найден
+2026-01-23 14:23:47,716 - INFO - 
+============================================================
+2026-01-23 14:23:47,716 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (GEMINI GROUNDING)
+2026-01-23 14:23:47,717 - INFO - ============================================================
+2026-01-23 14:23:47,717 - INFO - ✅ Найдено корней документации: 10 из 10
+2026-01-23 14:23:47,717 - INFO - ❌ Не найдено: 0 из 10
+2026-01-23 14:23:47,717 - INFO - 📈 Процент успеха: 100.0%
+2026-01-23 14:23:47,721 - INFO - 💾 Результаты сохранены в temp_gemini_results.json
+2026-01-23 14:23:47,721 - INFO - ✅ Gemini нашел 10 корней документации
+2026-01-23 14:23:47,721 - INFO - 🔍 Этап 2: Дополнение известными корнями документации
+2026-01-23 14:23:47,721 - INFO - ✅ Добавлено 0 известных корней документации
+2026-01-23 14:23:47,722 - INFO - 📊 Итого найдено 10 из 10 корней документации
+2026-01-23 14:23:47,722 - INFO - ✅ Найдены корни документации для:
+2026-01-23 14:23:47,722 - INFO -    - Integrilla: https://touch-api.com (gemini)
+2026-01-23 14:23:47,722 - INFO -    - Livesklad: https://livesklad.com/api-doc/ (gemini)
+2026-01-23 14:23:47,722 - INFO -    - LocaSMS: https://www.locasms.com.br/downloads (gemini)
+2026-01-23 14:23:47,723 - INFO -    - Moe delo: https://restapi.moedelo.org (gemini)
+2026-01-23 14:23:47,723 - INFO -    - Planfact: https://planfact.io/api/v1/help (gemini)
+2026-01-23 14:23:47,723 - INFO -    - SIGNL4: https://connect.signl4.com/api/docs/index.html (gemini)
+2026-01-23 14:23:47,723 - INFO -    - Smsdigital: https://i-dgtl.ru/api (gemini)
+2026-01-23 14:23:47,723 - INFO -    - Todoist: https://developer.todoist.com (gemini)
+2026-01-23 14:23:47,724 - INFO -    - Zenvia: https://devs.zenvia.com/ (gemini)
+2026-01-23 14:23:47,724 - INFO -    - Zoom: https://developers.zoom.us/docs/api/ (gemini)
+2026-01-23 14:23:47,724 - INFO - 💾 Корни документации сохранены в sample_doc_roots.json
+2026-01-23 14:23:47,725 - INFO - 🔍 Будем искать документацию для 33 методов из 10 сервисов
+2026-01-23 14:23:47,726 - INFO - 🔍 Этап 3: Поиск документации методов через SerpAPI
+2026-01-23 14:23:47,741 - INFO - 🚀 Начинаем поиск 33 методов через SerpAPI
+2026-01-23 14:23:47,742 - INFO - 📋 Доступно корней документации: 10
+2026-01-23 14:23:47,742 - INFO - 🔍 [Moe delo] Поиск 'New invoice' через SerpAPI: site:restapi.moedelo.org "New invoice" endpoint
+2026-01-23 14:23:53,002 - WARNING - ❌ [Moe delo] Нет результатов для 'New invoice' с запросом: site:restapi.moedelo.org "New invoice" endpoint
+2026-01-23 14:23:53,003 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "New invoice" API
+2026-01-23 14:23:53,004 - INFO - 🔍 [Moe delo] Поиск 'New invoice' через SerpAPI: site:restapi.moedelo.org "New invoice" API
+2026-01-23 14:23:56,237 - WARNING - ❌ [Moe delo] Нет результатов для 'New invoice' с запросом: site:restapi.moedelo.org "New invoice" API
+2026-01-23 14:23:56,239 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "New invoice" method
+2026-01-23 14:23:56,239 - INFO - 🔍 [Moe delo] Поиск 'New invoice' через SerpAPI: site:restapi.moedelo.org "New invoice" method
+2026-01-23 14:23:59,901 - WARNING - ❌ [Moe delo] Нет результатов для 'New invoice' с запросом: site:restapi.moedelo.org "New invoice" method
+2026-01-23 14:23:59,902 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "New invoice" documentation
+2026-01-23 14:23:59,902 - INFO - 🔍 [Moe delo] Поиск 'New invoice' через SerpAPI: site:restapi.moedelo.org "New invoice" documentation
+2026-01-23 14:24:03,544 - WARNING - ❌ [Moe delo] Нет результатов для 'New invoice' с запросом: site:restapi.moedelo.org "New invoice" documentation
+2026-01-23 14:24:03,548 - ERROR - ❌ [Moe delo] Нет результатов поиска для 'New invoice'
+2026-01-23 14:24:04,549 - INFO - 🔍 [Zoom] Поиск 'Create webinar' через SerpAPI: site:developers.zoom.us "Create webinar" endpoint
+2026-01-23 14:24:10,519 - INFO - ✅ [Zoom] Найдено 2 результатов для 'Create webinar'
+2026-01-23 14:24:10,520 - INFO - ✅ [Zoom] Найдена документация для 'Create webinar'
+2026-01-23 14:24:11,521 - INFO - 🔍 [Livesklad] Поиск 'New counterparty' через SerpAPI: site:livesklad.com "New counterparty" endpoint
+2026-01-23 14:24:13,624 - WARNING - ❌ [Livesklad] Нет результатов для 'New counterparty' с запросом: site:livesklad.com "New counterparty" endpoint
+2026-01-23 14:24:13,625 - INFO - 🔄 [Livesklad] Пробуем альтернативный запрос: site:livesklad.com "New counterparty" API
+2026-01-23 14:24:13,625 - INFO - 🔍 [Livesklad] Поиск 'New counterparty' через SerpAPI: site:livesklad.com "New counterparty" API
+2026-01-23 14:24:15,106 - WARNING - ❌ [Livesklad] Нет результатов для 'New counterparty' с запросом: site:livesklad.com "New counterparty" API
+2026-01-23 14:24:15,107 - INFO - 🔄 [Livesklad] Пробуем альтернативный запрос: site:livesklad.com "New counterparty" method
+2026-01-23 14:24:15,107 - INFO - 🔍 [Livesklad] Поиск 'New counterparty' через SerpAPI: site:livesklad.com "New counterparty" method
+2026-01-23 14:24:23,158 - WARNING - ❌ [Livesklad] Нет результатов для 'New counterparty' с запросом: site:livesklad.com "New counterparty" method
+2026-01-23 14:24:23,159 - INFO - 🔄 [Livesklad] Пробуем альтернативный запрос: site:livesklad.com "New counterparty" documentation
+2026-01-23 14:24:23,160 - INFO - 🔍 [Livesklad] Поиск 'New counterparty' через SerpAPI: site:livesklad.com "New counterparty" documentation
+2026-01-23 14:24:25,961 - WARNING - ❌ [Livesklad] Нет результатов для 'New counterparty' с запросом: site:livesklad.com "New counterparty" documentation
+2026-01-23 14:24:25,962 - ERROR - ❌ [Livesklad] Нет результатов поиска для 'New counterparty'
+2026-01-23 14:24:26,964 - INFO - 🔍 [Integrilla] Поиск 'Send text message with cascade system' через SerpAPI: site:touch-api.com "Send text message with cascade system" endpoint
+2026-01-23 14:24:29,782 - WARNING - ❌ [Integrilla] Нет результатов для 'Send text message with cascade system' с запросом: site:touch-api.com "Send text message with cascade system" endpoint
+2026-01-23 14:24:29,783 - INFO - 🔄 [Integrilla] Пробуем альтернативный запрос: site:touch-api.com "Send text message with cascade system" API
+2026-01-23 14:24:29,783 - INFO - 🔍 [Integrilla] Поиск 'Send text message with cascade system' через SerpAPI: site:touch-api.com "Send text message with cascade system" API
+2026-01-23 14:24:31,499 - INFO - ✅ [Integrilla] Найдено 1 результатов для 'Send text message with cascade system'
+2026-01-23 14:24:31,500 - INFO - ✅ [Integrilla] Найдена документация для 'Send text message with cascade system'
+2026-01-23 14:24:32,501 - INFO - 🔍 [Smsdigital] Поиск 'Send SMS' через SerpAPI: site:i-dgtl.ru "Send SMS" endpoint
+2026-01-23 14:24:38,901 - WARNING - ❌ [Smsdigital] Нет результатов для 'Send SMS' с запросом: site:i-dgtl.ru "Send SMS" endpoint
+2026-01-23 14:24:38,902 - INFO - 🔄 [Smsdigital] Пробуем альтернативный запрос: site:i-dgtl.ru "Send SMS" API
+2026-01-23 14:24:38,903 - INFO - 🔍 [Smsdigital] Поиск 'Send SMS' через SerpAPI: site:i-dgtl.ru "Send SMS" API
+2026-01-23 14:24:46,320 - INFO - ✅ [Smsdigital] Найдено 2 результатов для 'Send SMS'
+2026-01-23 14:24:46,322 - INFO - ✅ [Smsdigital] Найдена документация для 'Send SMS'
+2026-01-23 14:24:47,323 - INFO - 🔍 [Livesklad] Поиск 'New order' через SerpAPI: site:livesklad.com "New order" endpoint
+2026-01-23 14:24:52,288 - WARNING - ❌ [Livesklad] Нет результатов для 'New order' с запросом: site:livesklad.com "New order" endpoint
+2026-01-23 14:24:52,290 - INFO - 🔄 [Livesklad] Пробуем альтернативный запрос: site:livesklad.com "New order" API
+2026-01-23 14:24:52,291 - INFO - 🔍 [Livesklad] Поиск 'New order' через SerpAPI: site:livesklad.com "New order" API
+2026-01-23 14:24:55,394 - INFO - ✅ [Livesklad] Найдено 1 результатов для 'New order'
+2026-01-23 14:24:55,396 - INFO - ✅ [Livesklad] Найдена документация для 'New order'
+2026-01-23 14:24:56,397 - INFO - 🔍 [Livesklad] Поиск 'New order' через SerpAPI: site:livesklad.com "New order" endpoint
+2026-01-23 14:24:56,733 - WARNING - ❌ [Livesklad] Нет результатов для 'New order' с запросом: site:livesklad.com "New order" endpoint
+2026-01-23 14:24:56,734 - INFO - 🔄 [Livesklad] Пробуем альтернативный запрос: site:livesklad.com "New order" API
+2026-01-23 14:24:56,734 - INFO - 🔍 [Livesklad] Поиск 'New order' через SerpAPI: site:livesklad.com "New order" API
+2026-01-23 14:24:57,222 - INFO - ✅ [Livesklad] Найдено 1 результатов для 'New order'
+2026-01-23 14:24:57,223 - INFO - ✅ [Livesklad] Найдена документация для 'New order'
+2026-01-23 14:24:58,225 - INFO - 🔍 [Zoom] Поиск 'Add meeting registrant' через SerpAPI: site:developers.zoom.us "Add meeting registrant" endpoint
+2026-01-23 14:25:03,699 - INFO - ✅ [Zoom] Найдено 1 результатов для 'Add meeting registrant'
+2026-01-23 14:25:03,705 - INFO - ✅ [Zoom] Найдена документация для 'Add meeting registrant'
+2026-01-23 14:25:04,711 - INFO - 🔍 [Todoist] Поиск 'Create a new comment to project' через SerpAPI: site:developer.todoist.com "Create a new comment to project" endpoint
+2026-01-23 14:25:05,371 - INFO - ✅ [Todoist] Найдено 4 результатов для 'Create a new comment to project'
+2026-01-23 14:25:05,373 - INFO - ✅ [Todoist] Найдена документация для 'Create a new comment to project'
+2026-01-23 14:25:06,374 - INFO - 🔍 [Integrilla] Поиск 'Send text message to SMS' через SerpAPI: site:touch-api.com "Send text message to SMS" endpoint
+2026-01-23 14:25:11,897 - WARNING - ❌ [Integrilla] Нет результатов для 'Send text message to SMS' с запросом: site:touch-api.com "Send text message to SMS" endpoint
+2026-01-23 14:25:11,898 - INFO - 🔄 [Integrilla] Пробуем альтернативный запрос: site:touch-api.com "Send text message to SMS" API
+2026-01-23 14:25:11,898 - INFO - 🔍 [Integrilla] Поиск 'Send text message to SMS' через SerpAPI: site:touch-api.com "Send text message to SMS" API
+2026-01-23 14:25:17,495 - INFO - ✅ [Integrilla] Найдено 1 результатов для 'Send text message to SMS'
+2026-01-23 14:25:17,497 - INFO - ✅ [Integrilla] Найдена документация для 'Send text message to SMS'
+2026-01-23 14:25:18,498 - INFO - 🔍 [Todoist] Поиск 'Create a new comment to task' через SerpAPI: site:developer.todoist.com "Create a new comment to task" endpoint
+2026-01-23 14:25:19,089 - INFO - ✅ [Todoist] Найдено 5 результатов для 'Create a new comment to task'
+2026-01-23 14:25:19,090 - INFO - ✅ [Todoist] Найдена документация для 'Create a new comment to task'
+2026-01-23 14:25:20,092 - INFO - 🔍 [Moe delo] Поиск 'New invoice' через SerpAPI: site:restapi.moedelo.org "New invoice" endpoint
+2026-01-23 14:25:20,450 - WARNING - ❌ [Moe delo] Нет результатов для 'New invoice' с запросом: site:restapi.moedelo.org "New invoice" endpoint
+2026-01-23 14:25:20,451 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "New invoice" API
+2026-01-23 14:25:20,452 - INFO - 🔍 [Moe delo] Поиск 'New invoice' через SerpAPI: site:restapi.moedelo.org "New invoice" API
+2026-01-23 14:25:20,763 - WARNING - ❌ [Moe delo] Нет результатов для 'New invoice' с запросом: site:restapi.moedelo.org "New invoice" API
+2026-01-23 14:25:20,764 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "New invoice" method
+2026-01-23 14:25:20,765 - INFO - 🔍 [Moe delo] Поиск 'New invoice' через SerpAPI: site:restapi.moedelo.org "New invoice" method
+2026-01-23 14:25:21,124 - WARNING - ❌ [Moe delo] Нет результатов для 'New invoice' с запросом: site:restapi.moedelo.org "New invoice" method
+2026-01-23 14:25:21,125 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "New invoice" documentation
+2026-01-23 14:25:21,125 - INFO - 🔍 [Moe delo] Поиск 'New invoice' через SerpAPI: site:restapi.moedelo.org "New invoice" documentation
+2026-01-23 14:25:21,471 - WARNING - ❌ [Moe delo] Нет результатов для 'New invoice' с запросом: site:restapi.moedelo.org "New invoice" documentation
+2026-01-23 14:25:21,473 - ERROR - ❌ [Moe delo] Нет результатов поиска для 'New invoice'
+2026-01-23 14:25:22,474 - INFO - 🔍 [Planfact] Поиск 'Creating a new company' через SerpAPI: site:planfact.io "Creating a new company" endpoint
+2026-01-23 14:25:24,237 - WARNING - ❌ [Planfact] Нет результатов для 'Creating a new company' с запросом: site:planfact.io "Creating a new company" endpoint
+2026-01-23 14:25:24,239 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "Creating a new company" API
+2026-01-23 14:25:24,239 - INFO - 🔍 [Planfact] Поиск 'Creating a new company' через SerpAPI: site:planfact.io "Creating a new company" API
+2026-01-23 14:25:29,987 - WARNING - ❌ [Planfact] Нет результатов для 'Creating a new company' с запросом: site:planfact.io "Creating a new company" API
+2026-01-23 14:25:29,988 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "Creating a new company" method
+2026-01-23 14:25:29,989 - INFO - 🔍 [Planfact] Поиск 'Creating a new company' через SerpAPI: site:planfact.io "Creating a new company" method
+2026-01-23 14:25:38,938 - WARNING - ❌ [Planfact] Нет результатов для 'Creating a new company' с запросом: site:planfact.io "Creating a new company" method
+2026-01-23 14:25:38,939 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "Creating a new company" documentation
+2026-01-23 14:25:38,939 - INFO - 🔍 [Planfact] Поиск 'Creating a new company' через SerpAPI: site:planfact.io "Creating a new company" documentation
+2026-01-23 14:25:44,996 - WARNING - ❌ [Planfact] Нет результатов для 'Creating a new company' с запросом: site:planfact.io "Creating a new company" documentation
+2026-01-23 14:25:44,997 - ERROR - ❌ [Planfact] Нет результатов поиска для 'Creating a new company'
+2026-01-23 14:25:45,998 - INFO - 🔍 [Moe delo] Поиск 'Edit supplier order' через SerpAPI: site:restapi.moedelo.org "Edit supplier order" endpoint
+2026-01-23 14:25:58,223 - WARNING - ❌ [Moe delo] Нет результатов для 'Edit supplier order' с запросом: site:restapi.moedelo.org "Edit supplier order" endpoint
+2026-01-23 14:25:58,224 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "Edit supplier order" API
+2026-01-23 14:25:58,224 - INFO - 🔍 [Moe delo] Поиск 'Edit supplier order' через SerpAPI: site:restapi.moedelo.org "Edit supplier order" API
+2026-01-23 14:26:01,452 - WARNING - ❌ [Moe delo] Нет результатов для 'Edit supplier order' с запросом: site:restapi.moedelo.org "Edit supplier order" API
+2026-01-23 14:26:01,454 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "Edit supplier order" method
+2026-01-23 14:26:01,455 - INFO - 🔍 [Moe delo] Поиск 'Edit supplier order' через SerpAPI: site:restapi.moedelo.org "Edit supplier order" method
+2026-01-23 14:26:08,358 - WARNING - ❌ [Moe delo] Нет результатов для 'Edit supplier order' с запросом: site:restapi.moedelo.org "Edit supplier order" method
+2026-01-23 14:26:08,360 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "Edit supplier order" documentation
+2026-01-23 14:26:08,360 - INFO - 🔍 [Moe delo] Поиск 'Edit supplier order' через SerpAPI: site:restapi.moedelo.org "Edit supplier order" documentation
+2026-01-23 14:26:10,997 - WARNING - ❌ [Moe delo] Нет результатов для 'Edit supplier order' с запросом: site:restapi.moedelo.org "Edit supplier order" documentation
+2026-01-23 14:26:11,003 - ERROR - ❌ [Moe delo] Нет результатов поиска для 'Edit supplier order'
+2026-01-23 14:26:12,004 - INFO - 🔍 [Planfact] Поиск 'Counterparty changed' через SerpAPI: site:planfact.io "Counterparty changed" endpoint
+2026-01-23 14:26:14,938 - WARNING - ❌ [Planfact] Нет результатов для 'Counterparty changed' с запросом: site:planfact.io "Counterparty changed" endpoint
+2026-01-23 14:26:14,939 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "Counterparty changed" API
+2026-01-23 14:26:14,939 - INFO - 🔍 [Planfact] Поиск 'Counterparty changed' через SerpAPI: site:planfact.io "Counterparty changed" API
+2026-01-23 14:26:19,645 - WARNING - ❌ [Planfact] Нет результатов для 'Counterparty changed' с запросом: site:planfact.io "Counterparty changed" API
+2026-01-23 14:26:19,647 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "Counterparty changed" method
+2026-01-23 14:26:19,647 - INFO - 🔍 [Planfact] Поиск 'Counterparty changed' через SerpAPI: site:planfact.io "Counterparty changed" method
+2026-01-23 14:26:31,166 - WARNING - ❌ [Planfact] Нет результатов для 'Counterparty changed' с запросом: site:planfact.io "Counterparty changed" method
+2026-01-23 14:26:31,167 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "Counterparty changed" documentation
+2026-01-23 14:26:31,167 - INFO - 🔍 [Planfact] Поиск 'Counterparty changed' через SerpAPI: site:planfact.io "Counterparty changed" documentation
+2026-01-23 14:26:33,256 - WARNING - ❌ [Planfact] Нет результатов для 'Counterparty changed' с запросом: site:planfact.io "Counterparty changed" documentation
+2026-01-23 14:26:33,258 - ERROR - ❌ [Planfact] Нет результатов поиска для 'Counterparty changed'
+2026-01-23 14:26:34,259 - INFO - 🔍 [Moe delo] Поиск 'Find order' через SerpAPI: site:restapi.moedelo.org "Find order" endpoint
+2026-01-23 14:26:36,237 - WARNING - ❌ [Moe delo] Нет результатов для 'Find order' с запросом: site:restapi.moedelo.org "Find order" endpoint
+2026-01-23 14:26:36,238 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "Find order" API
+2026-01-23 14:26:36,238 - INFO - 🔍 [Moe delo] Поиск 'Find order' через SerpAPI: site:restapi.moedelo.org "Find order" API
+2026-01-23 14:26:44,235 - WARNING - ❌ [Moe delo] Нет результатов для 'Find order' с запросом: site:restapi.moedelo.org "Find order" API
+2026-01-23 14:26:44,236 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "Find order" method
+2026-01-23 14:26:44,237 - INFO - 🔍 [Moe delo] Поиск 'Find order' через SerpAPI: site:restapi.moedelo.org "Find order" method
+2026-01-23 14:26:50,576 - WARNING - ❌ [Moe delo] Нет результатов для 'Find order' с запросом: site:restapi.moedelo.org "Find order" method
+2026-01-23 14:26:50,577 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "Find order" documentation
+2026-01-23 14:26:50,577 - INFO - 🔍 [Moe delo] Поиск 'Find order' через SerpAPI: site:restapi.moedelo.org "Find order" documentation
+2026-01-23 14:26:55,450 - WARNING - ❌ [Moe delo] Нет результатов для 'Find order' с запросом: site:restapi.moedelo.org "Find order" documentation
+2026-01-23 14:26:55,451 - ERROR - ❌ [Moe delo] Нет результатов поиска для 'Find order'
+2026-01-23 14:26:56,453 - INFO - 🔍 [LocaSMS] Поиск 'Send SMS(Beta)' через SerpAPI: site:www.locasms.com.br "Send SMSBeta" endpoint
+2026-01-23 14:26:59,265 - WARNING - ❌ [LocaSMS] Нет результатов для 'Send SMS(Beta)' с запросом: site:www.locasms.com.br "Send SMSBeta" endpoint
+2026-01-23 14:26:59,266 - INFO - 🔄 [LocaSMS] Пробуем альтернативный запрос: site:www.locasms.com.br "Send SMSBeta" API
+2026-01-23 14:26:59,266 - INFO - 🔍 [LocaSMS] Поиск 'Send SMS(Beta)' через SerpAPI: site:www.locasms.com.br "Send SMSBeta" API
+2026-01-23 14:27:08,119 - WARNING - ❌ [LocaSMS] Нет результатов для 'Send SMS(Beta)' с запросом: site:www.locasms.com.br "Send SMSBeta" API
+2026-01-23 14:27:08,121 - INFO - 🔄 [LocaSMS] Пробуем альтернативный запрос: site:www.locasms.com.br "Send SMSBeta" method
+2026-01-23 14:27:08,121 - INFO - 🔍 [LocaSMS] Поиск 'Send SMS(Beta)' через SerpAPI: site:www.locasms.com.br "Send SMSBeta" method
+2026-01-23 14:27:12,938 - WARNING - ❌ [LocaSMS] Нет результатов для 'Send SMS(Beta)' с запросом: site:www.locasms.com.br "Send SMSBeta" method
+2026-01-23 14:27:12,939 - INFO - 🔄 [LocaSMS] Пробуем альтернативный запрос: site:www.locasms.com.br "Send SMSBeta" documentation
+2026-01-23 14:27:12,939 - INFO - 🔍 [LocaSMS] Поиск 'Send SMS(Beta)' через SerpAPI: site:www.locasms.com.br "Send SMSBeta" documentation
+2026-01-23 14:27:15,555 - WARNING - ❌ [LocaSMS] Нет результатов для 'Send SMS(Beta)' с запросом: site:www.locasms.com.br "Send SMSBeta" documentation
+2026-01-23 14:27:15,557 - ERROR - ❌ [LocaSMS] Нет результатов поиска для 'Send SMS(Beta)'
+2026-01-23 14:27:16,558 - INFO - 🔍 [Integrilla] Поиск 'Send text message to Whatsapp' через SerpAPI: site:touch-api.com "Send text message to Whatsapp" endpoint
+2026-01-23 14:27:19,640 - WARNING - ❌ [Integrilla] Нет результатов для 'Send text message to Whatsapp' с запросом: site:touch-api.com "Send text message to Whatsapp" endpoint
+2026-01-23 14:27:19,641 - INFO - 🔄 [Integrilla] Пробуем альтернативный запрос: site:touch-api.com "Send text message to Whatsapp" API
+2026-01-23 14:27:19,641 - INFO - 🔍 [Integrilla] Поиск 'Send text message to Whatsapp' через SerpAPI: site:touch-api.com "Send text message to Whatsapp" API
+2026-01-23 14:27:22,505 - INFO - ✅ [Integrilla] Найдено 1 результатов для 'Send text message to Whatsapp'
+2026-01-23 14:27:22,506 - INFO - ✅ [Integrilla] Найдена документация для 'Send text message to Whatsapp'
+2026-01-23 14:27:23,507 - INFO - 🔍 [SIGNL4] Поиск 'Resolve alert' через SerpAPI: site:connect.signl4.com "Resolve alert" endpoint
+2026-01-23 14:27:25,199 - WARNING - ❌ [SIGNL4] Нет результатов для 'Resolve alert' с запросом: site:connect.signl4.com "Resolve alert" endpoint
+2026-01-23 14:27:25,200 - INFO - 🔄 [SIGNL4] Пробуем альтернативный запрос: site:connect.signl4.com "Resolve alert" API
+2026-01-23 14:27:25,200 - INFO - 🔍 [SIGNL4] Поиск 'Resolve alert' через SerpAPI: site:connect.signl4.com "Resolve alert" API
+2026-01-23 14:27:29,865 - INFO - ✅ [SIGNL4] Найдено 1 результатов для 'Resolve alert'
+2026-01-23 14:27:29,866 - INFO - ✅ [SIGNL4] Найдена документация для 'Resolve alert'
+2026-01-23 14:27:30,868 - INFO - 🔍 [SIGNL4] Поиск 'Send alert' через SerpAPI: site:connect.signl4.com "Send alert" endpoint
+2026-01-23 14:27:34,086 - WARNING - ❌ [SIGNL4] Нет результатов для 'Send alert' с запросом: site:connect.signl4.com "Send alert" endpoint
+2026-01-23 14:27:34,087 - INFO - 🔄 [SIGNL4] Пробуем альтернативный запрос: site:connect.signl4.com "Send alert" API
+2026-01-23 14:27:34,088 - INFO - 🔍 [SIGNL4] Поиск 'Send alert' через SerpAPI: site:connect.signl4.com "Send alert" API
+2026-01-23 14:27:36,005 - INFO - ✅ [SIGNL4] Найдено 2 результатов для 'Send alert'
+2026-01-23 14:27:36,007 - INFO - ✅ [SIGNL4] Найдена документация для 'Send alert'
+2026-01-23 14:27:37,008 - INFO - 🔍 [Planfact] Поиск 'Update company account' через SerpAPI: site:planfact.io "Update company account" endpoint
+2026-01-23 14:27:53,549 - WARNING - ❌ [Planfact] Нет результатов для 'Update company account' с запросом: site:planfact.io "Update company account" endpoint
+2026-01-23 14:27:53,550 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "Update company account" API
+2026-01-23 14:27:53,550 - INFO - 🔍 [Planfact] Поиск 'Update company account' через SerpAPI: site:planfact.io "Update company account" API
+2026-01-23 14:27:58,499 - WARNING - ❌ [Planfact] Нет результатов для 'Update company account' с запросом: site:planfact.io "Update company account" API
+2026-01-23 14:27:58,500 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "Update company account" method
+2026-01-23 14:27:58,500 - INFO - 🔍 [Planfact] Поиск 'Update company account' через SerpAPI: site:planfact.io "Update company account" method
+2026-01-23 14:28:04,386 - WARNING - ❌ [Planfact] Нет результатов для 'Update company account' с запросом: site:planfact.io "Update company account" method
+2026-01-23 14:28:04,387 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "Update company account" documentation
+2026-01-23 14:28:04,388 - INFO - 🔍 [Planfact] Поиск 'Update company account' через SerpAPI: site:planfact.io "Update company account" documentation
+2026-01-23 14:28:06,265 - WARNING - ❌ [Planfact] Нет результатов для 'Update company account' с запросом: site:planfact.io "Update company account" documentation
+2026-01-23 14:28:06,267 - ERROR - ❌ [Planfact] Нет результатов поиска для 'Update company account'
+2026-01-23 14:28:07,268 - INFO - 🔍 [Planfact] Поиск 'Edit outcome operation by ID' через SerpAPI: site:planfact.io "Edit outcome operation by ID" endpoint
+2026-01-23 14:28:18,723 - WARNING - ❌ [Planfact] Нет результатов для 'Edit outcome operation by ID' с запросом: site:planfact.io "Edit outcome operation by ID" endpoint
+2026-01-23 14:28:18,724 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "Edit outcome operation by ID" API
+2026-01-23 14:28:18,725 - INFO - 🔍 [Planfact] Поиск 'Edit outcome operation by ID' через SerpAPI: site:planfact.io "Edit outcome operation by ID" API
+2026-01-23 14:28:28,535 - WARNING - ❌ [Planfact] Нет результатов для 'Edit outcome operation by ID' с запросом: site:planfact.io "Edit outcome operation by ID" API
+2026-01-23 14:28:28,536 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "Edit outcome operation by ID" method
+2026-01-23 14:28:28,536 - INFO - 🔍 [Planfact] Поиск 'Edit outcome operation by ID' через SerpAPI: site:planfact.io "Edit outcome operation by ID" method
+2026-01-23 14:28:35,363 - WARNING - ❌ [Planfact] Нет результатов для 'Edit outcome operation by ID' с запросом: site:planfact.io "Edit outcome operation by ID" method
+2026-01-23 14:28:35,364 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "Edit outcome operation by ID" documentation
+2026-01-23 14:28:35,364 - INFO - 🔍 [Planfact] Поиск 'Edit outcome operation by ID' через SerpAPI: site:planfact.io "Edit outcome operation by ID" documentation
+2026-01-23 14:28:37,911 - WARNING - ❌ [Planfact] Нет результатов для 'Edit outcome operation by ID' с запросом: site:planfact.io "Edit outcome operation by ID" documentation
+2026-01-23 14:28:37,912 - ERROR - ❌ [Planfact] Нет результатов поиска для 'Edit outcome operation by ID'
+2026-01-23 14:28:38,914 - INFO - 🔍 [Todoist] Поиск 'Reopen a task' через SerpAPI: site:developer.todoist.com "Reopen a task" endpoint
+2026-01-23 14:28:39,495 - INFO - ✅ [Todoist] Найдено 2 результатов для 'Reopen a task'
+2026-01-23 14:28:39,497 - INFO - ✅ [Todoist] Найдена документация для 'Reopen a task'
+2026-01-23 14:28:40,498 - INFO - 🔍 [Livesklad] Поиск 'Change the order' через SerpAPI: site:livesklad.com "Change the order" endpoint
+2026-01-23 14:28:43,949 - WARNING - ❌ [Livesklad] Нет результатов для 'Change the order' с запросом: site:livesklad.com "Change the order" endpoint
+2026-01-23 14:28:43,950 - INFO - 🔄 [Livesklad] Пробуем альтернативный запрос: site:livesklad.com "Change the order" API
+2026-01-23 14:28:43,951 - INFO - 🔍 [Livesklad] Поиск 'Change the order' через SerpAPI: site:livesklad.com "Change the order" API
+2026-01-23 14:28:54,002 - WARNING - ❌ [Livesklad] Нет результатов для 'Change the order' с запросом: site:livesklad.com "Change the order" API
+2026-01-23 14:28:54,003 - INFO - 🔄 [Livesklad] Пробуем альтернативный запрос: site:livesklad.com "Change the order" method
+2026-01-23 14:28:54,003 - INFO - 🔍 [Livesklad] Поиск 'Change the order' через SerpAPI: site:livesklad.com "Change the order" method
+2026-01-23 14:29:00,376 - WARNING - ❌ [Livesklad] Нет результатов для 'Change the order' с запросом: site:livesklad.com "Change the order" method
+2026-01-23 14:29:00,378 - INFO - 🔄 [Livesklad] Пробуем альтернативный запрос: site:livesklad.com "Change the order" documentation
+2026-01-23 14:29:00,378 - INFO - 🔍 [Livesklad] Поиск 'Change the order' через SerpAPI: site:livesklad.com "Change the order" documentation
+2026-01-23 14:29:07,270 - WARNING - ❌ [Livesklad] Нет результатов для 'Change the order' с запросом: site:livesklad.com "Change the order" documentation
+2026-01-23 14:29:07,271 - ERROR - ❌ [Livesklad] Нет результатов поиска для 'Change the order'
+2026-01-23 14:29:08,273 - INFO - 🔍 [Zoom] Поиск 'Add webinar registrant' через SerpAPI: site:developers.zoom.us "Add webinar registrant" endpoint
+2026-01-23 14:29:16,734 - INFO - ✅ [Zoom] Найдено 10 результатов для 'Add webinar registrant'
+2026-01-23 14:29:16,735 - INFO - ✅ [Zoom] Найдена документация для 'Add webinar registrant'
+2026-01-23 14:29:17,737 - INFO - 🔍 [Moe delo] Поиск 'Search UPD' через SerpAPI: site:restapi.moedelo.org "Search UPD" endpoint
+2026-01-23 14:29:21,535 - WARNING - ❌ [Moe delo] Нет результатов для 'Search UPD' с запросом: site:restapi.moedelo.org "Search UPD" endpoint
+2026-01-23 14:29:21,536 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "Search UPD" API
+2026-01-23 14:29:21,537 - INFO - 🔍 [Moe delo] Поиск 'Search UPD' через SerpAPI: site:restapi.moedelo.org "Search UPD" API
+2026-01-23 14:29:25,455 - WARNING - ❌ [Moe delo] Нет результатов для 'Search UPD' с запросом: site:restapi.moedelo.org "Search UPD" API
+2026-01-23 14:29:25,456 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "Search UPD" method
+2026-01-23 14:29:25,457 - INFO - 🔍 [Moe delo] Поиск 'Search UPD' через SerpAPI: site:restapi.moedelo.org "Search UPD" method
+2026-01-23 14:29:34,975 - WARNING - ❌ [Moe delo] Нет результатов для 'Search UPD' с запросом: site:restapi.moedelo.org "Search UPD" method
+2026-01-23 14:29:34,976 - INFO - 🔄 [Moe delo] Пробуем альтернативный запрос: site:restapi.moedelo.org "Search UPD" documentation
+2026-01-23 14:29:34,976 - INFO - 🔍 [Moe delo] Поиск 'Search UPD' через SerpAPI: site:restapi.moedelo.org "Search UPD" documentation
+2026-01-23 14:29:40,297 - WARNING - ❌ [Moe delo] Нет результатов для 'Search UPD' с запросом: site:restapi.moedelo.org "Search UPD" documentation
+2026-01-23 14:29:40,299 - ERROR - ❌ [Moe delo] Нет результатов поиска для 'Search UPD'
+2026-01-23 14:29:41,300 - INFO - 🔍 [Zenvia] Поиск 'Send SMS' через SerpAPI: site:devs.zenvia.com "Send SMS" endpoint
+2026-01-23 14:29:59,290 - WARNING - ❌ [Zenvia] Нет результатов для 'Send SMS' с запросом: site:devs.zenvia.com "Send SMS" endpoint
+2026-01-23 14:29:59,292 - INFO - 🔄 [Zenvia] Пробуем альтернативный запрос: site:devs.zenvia.com "Send SMS" API
+2026-01-23 14:29:59,292 - INFO - 🔍 [Zenvia] Поиск 'Send SMS' через SerpAPI: site:devs.zenvia.com "Send SMS" API
+2026-01-23 14:30:05,728 - WARNING - ❌ [Zenvia] Нет результатов для 'Send SMS' с запросом: site:devs.zenvia.com "Send SMS" API
+2026-01-23 14:30:05,730 - INFO - 🔄 [Zenvia] Пробуем альтернативный запрос: site:devs.zenvia.com "Send SMS" method
+2026-01-23 14:30:05,730 - INFO - 🔍 [Zenvia] Поиск 'Send SMS' через SerpAPI: site:devs.zenvia.com "Send SMS" method
+2026-01-23 14:30:09,698 - WARNING - ❌ [Zenvia] Нет результатов для 'Send SMS' с запросом: site:devs.zenvia.com "Send SMS" method
+2026-01-23 14:30:09,700 - INFO - 🔄 [Zenvia] Пробуем альтернативный запрос: site:devs.zenvia.com "Send SMS" documentation
+2026-01-23 14:30:09,700 - INFO - 🔍 [Zenvia] Поиск 'Send SMS' через SerpAPI: site:devs.zenvia.com "Send SMS" documentation
+2026-01-23 14:30:11,411 - WARNING - ❌ [Zenvia] Нет результатов для 'Send SMS' с запросом: site:devs.zenvia.com "Send SMS" documentation
+2026-01-23 14:30:11,413 - ERROR - ❌ [Zenvia] Нет результатов поиска для 'Send SMS'
+2026-01-23 14:30:12,414 - INFO - 🔍 [Integrilla] Поиск 'Send image to WhatsApp' через SerpAPI: site:touch-api.com "Send image to WhatsApp" endpoint
+2026-01-23 14:30:13,734 - WARNING - ❌ [Integrilla] Нет результатов для 'Send image to WhatsApp' с запросом: site:touch-api.com "Send image to WhatsApp" endpoint
+2026-01-23 14:30:13,736 - INFO - 🔄 [Integrilla] Пробуем альтернативный запрос: site:touch-api.com "Send image to WhatsApp" API
+2026-01-23 14:30:13,736 - INFO - 🔍 [Integrilla] Поиск 'Send image to WhatsApp' через SerpAPI: site:touch-api.com "Send image to WhatsApp" API
+2026-01-23 14:30:18,975 - WARNING - ❌ [Integrilla] Нет результатов для 'Send image to WhatsApp' с запросом: site:touch-api.com "Send image to WhatsApp" API
+2026-01-23 14:30:18,977 - INFO - 🔄 [Integrilla] Пробуем альтернативный запрос: site:touch-api.com "Send image to WhatsApp" method
+2026-01-23 14:30:18,977 - INFO - 🔍 [Integrilla] Поиск 'Send image to WhatsApp' через SerpAPI: site:touch-api.com "Send image to WhatsApp" method
+2026-01-23 14:30:23,902 - WARNING - ❌ [Integrilla] Нет результатов для 'Send image to WhatsApp' с запросом: site:touch-api.com "Send image to WhatsApp" method
+2026-01-23 14:30:23,903 - INFO - 🔄 [Integrilla] Пробуем альтернативный запрос: site:touch-api.com "Send image to WhatsApp" documentation
+2026-01-23 14:30:23,903 - INFO - 🔍 [Integrilla] Поиск 'Send image to WhatsApp' через SerpAPI: site:touch-api.com "Send image to WhatsApp" documentation
+2026-01-23 14:30:27,190 - WARNING - ❌ [Integrilla] Нет результатов для 'Send image to WhatsApp' с запросом: site:touch-api.com "Send image to WhatsApp" documentation
+2026-01-23 14:30:27,191 - ERROR - ❌ [Integrilla] Нет результатов поиска для 'Send image to WhatsApp'
+2026-01-23 14:30:28,193 - INFO - 🔍 [Zenvia] Поиск 'Send WhatsApp' через SerpAPI: site:devs.zenvia.com "Send WhatsApp" endpoint
+2026-01-23 14:30:31,398 - WARNING - ❌ [Zenvia] Нет результатов для 'Send WhatsApp' с запросом: site:devs.zenvia.com "Send WhatsApp" endpoint
+2026-01-23 14:30:31,399 - INFO - 🔄 [Zenvia] Пробуем альтернативный запрос: site:devs.zenvia.com "Send WhatsApp" API
+2026-01-23 14:30:31,399 - INFO - 🔍 [Zenvia] Поиск 'Send WhatsApp' через SerpAPI: site:devs.zenvia.com "Send WhatsApp" API
+2026-01-23 14:30:34,176 - WARNING - ❌ [Zenvia] Нет результатов для 'Send WhatsApp' с запросом: site:devs.zenvia.com "Send WhatsApp" API
+2026-01-23 14:30:34,177 - INFO - 🔄 [Zenvia] Пробуем альтернативный запрос: site:devs.zenvia.com "Send WhatsApp" method
+2026-01-23 14:30:34,177 - INFO - 🔍 [Zenvia] Поиск 'Send WhatsApp' через SerpAPI: site:devs.zenvia.com "Send WhatsApp" method
+2026-01-23 14:30:40,779 - WARNING - ❌ [Zenvia] Нет результатов для 'Send WhatsApp' с запросом: site:devs.zenvia.com "Send WhatsApp" method
+2026-01-23 14:30:40,780 - INFO - 🔄 [Zenvia] Пробуем альтернативный запрос: site:devs.zenvia.com "Send WhatsApp" documentation
+2026-01-23 14:30:40,781 - INFO - 🔍 [Zenvia] Поиск 'Send WhatsApp' через SerpAPI: site:devs.zenvia.com "Send WhatsApp" documentation
+2026-01-23 14:30:42,008 - WARNING - ❌ [Zenvia] Нет результатов для 'Send WhatsApp' с запросом: site:devs.zenvia.com "Send WhatsApp" documentation
+2026-01-23 14:30:42,010 - ERROR - ❌ [Zenvia] Нет результатов поиска для 'Send WhatsApp'
+2026-01-23 14:30:43,011 - INFO - 🔍 [Todoist] Поиск 'Deleting a project' через SerpAPI: site:developer.todoist.com "Deleting a project" endpoint
+2026-01-23 14:30:45,343 - INFO - ✅ [Todoist] Найдено 1 результатов для 'Deleting a project'
+2026-01-23 14:30:45,345 - INFO - ✅ [Todoist] Найдена документация для 'Deleting a project'
+2026-01-23 14:30:46,346 - INFO - 🔍 [Todoist] Поиск 'Edit comment' через SerpAPI: site:developer.todoist.com "Edit comment" endpoint
+2026-01-23 14:30:47,694 - INFO - ✅ [Todoist] Найдено 2 результатов для 'Edit comment'
+2026-01-23 14:30:47,695 - INFO - ✅ [Todoist] Найдена документация для 'Edit comment'
+2026-01-23 14:30:48,697 - INFO - 🔍 [Zoom] Поиск 'Create meeting' через SerpAPI: site:developers.zoom.us "Create meeting" endpoint
+2026-01-23 14:30:51,261 - INFO - ✅ [Zoom] Найдено 2 результатов для 'Create meeting'
+2026-01-23 14:30:51,263 - INFO - ✅ [Zoom] Найдена документация для 'Create meeting'
+2026-01-23 14:30:52,264 - INFO - 🔍 [Planfact] Поиск 'New outcome operation' через SerpAPI: site:planfact.io "New outcome operation" endpoint
+2026-01-23 14:30:53,687 - WARNING - ❌ [Planfact] Нет результатов для 'New outcome operation' с запросом: site:planfact.io "New outcome operation" endpoint
+2026-01-23 14:30:53,688 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "New outcome operation" API
+2026-01-23 14:30:53,689 - INFO - 🔍 [Planfact] Поиск 'New outcome operation' через SerpAPI: site:planfact.io "New outcome operation" API
+2026-01-23 14:31:01,265 - WARNING - ❌ [Planfact] Нет результатов для 'New outcome operation' с запросом: site:planfact.io "New outcome operation" API
+2026-01-23 14:31:01,266 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "New outcome operation" method
+2026-01-23 14:31:01,267 - INFO - 🔍 [Planfact] Поиск 'New outcome operation' через SerpAPI: site:planfact.io "New outcome operation" method
+2026-01-23 14:31:06,790 - WARNING - ❌ [Planfact] Нет результатов для 'New outcome operation' с запросом: site:planfact.io "New outcome operation" method
+2026-01-23 14:31:06,791 - INFO - 🔄 [Planfact] Пробуем альтернативный запрос: site:planfact.io "New outcome operation" documentation
+2026-01-23 14:31:06,791 - INFO - 🔍 [Planfact] Поиск 'New outcome operation' через SerpAPI: site:planfact.io "New outcome operation" documentation
+2026-01-23 14:31:15,758 - WARNING - ❌ [Planfact] Нет результатов для 'New outcome operation' с запросом: site:planfact.io "New outcome operation" documentation
+2026-01-23 14:31:15,759 - ERROR - ❌ [Planfact] Нет результатов поиска для 'New outcome operation'
+2026-01-23 14:31:15,759 - INFO - 
+============================================================
+2026-01-23 14:31:15,760 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (SERPAPI METHOD FINDER)
+2026-01-23 14:31:15,760 - INFO - ============================================================
+2026-01-23 14:31:15,760 - INFO - ✅ Найдено документации методов: 17 из 33
+2026-01-23 14:31:15,760 - INFO - ❌ Не найдено: 16 из 33
+2026-01-23 14:31:15,761 - INFO - 📈 Процент успеха: 51.5%
+2026-01-23 14:31:15,765 - INFO - 💾 Результаты сохранены в sample_results.json
+2026-01-23 14:31:15,766 - INFO - 
+============================================================
+2026-01-23 14:31:15,766 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (COMBINED API DOC FINDER)
+2026-01-23 14:31:15,766 - INFO - ============================================================
+2026-01-23 14:31:15,766 - INFO - 📋 Всего методов в файле: 33
+2026-01-23 14:31:15,767 - INFO - 🏢 Уникальных сервисов: 10
+2026-01-23 14:31:15,767 - INFO - ✅ Найдено корней документации: 10 из 10
+2026-01-23 14:31:15,767 - INFO - 🔍 Обработано методов: 33
+2026-01-23 14:31:15,767 - INFO - 📖 Найдено документации методов: 17
+2026-01-23 14:31:15,767 - INFO - 📈 Процент успеха поиска методов: 51.5%
+2026-01-23 14:31:15,768 - INFO - 💾 Результаты сохранены:
+2026-01-23 14:31:15,768 - INFO -    - Корни документации: sample_doc_roots.json
+2026-01-23 14:31:15,768 - INFO -    - Документация методов: sample_results.json
+2026-02-05 20:07:39,947 - INFO - ✅ Gemini Doc Root Finder инициализирован
+2026-02-05 20:07:39,947 - INFO - ✅ SerpAPI Method Finder инициализирован
+2026-02-05 20:07:39,948 - INFO - ✅ Combined API Doc Finder инициализирован
+2026-02-05 20:07:39,948 - INFO - ✅ OpenRouter Link Validator инициализирован
+2026-02-05 20:07:39,948 - INFO - 🚀 Запуск Ultimate API Doc Finder
+2026-02-05 20:07:39,948 - INFO - 📋 Входной файл: api_methods5.json
+2026-02-05 20:07:39,948 - INFO - 🔍 Этап 1: Поиск документации методов
+2026-02-05 20:07:39,949 - INFO - 🚀 Запуск Combined API Doc Finder
+2026-02-05 20:07:39,949 - INFO - 📋 Входной файл: api_methods5.json
+2026-02-05 20:07:39,949 - INFO - 📊 Загружено 93 методов
+2026-02-05 20:07:39,949 - INFO - 🏢 Найдено 8 уникальных сервисов
+2026-02-05 20:07:39,950 - INFO - 🚀 Поиск корней документации для 8 сервисов
+2026-02-05 20:07:39,950 - INFO - 🔍 Этап 1: Поиск через Gemini Grounding
+2026-02-05 20:07:39,950 - INFO - 🚀 Начинаем поиск корней документации для 8 сервисов через Gemini
+2026-02-05 20:07:39,950 - INFO - 🚀 [Activecampaign] Начинаем поиск корня документации
+2026-02-05 20:07:39,950 - INFO - 🔍 [Activecampaign] Поиск корня документации через Gemini Grounding...
+2026-02-05 20:07:39,951 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-05 20:07:45,805 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-05 20:07:45,808 - INFO - ✅ [Activecampaign] Найден корень документации: https://developers.activecampaign.com
+2026-02-05 20:07:45,808 - INFO - ✅ [Activecampaign] УСПЕХ: {'service': 'Activecampaign', 'doc_root_url': 'https://developers.activecampaign.com', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Activecampaign API'}
+2026-02-05 20:07:45,808 - INFO - ✅ [Activecampaign] Корень документации найден
+2026-02-05 20:07:45,809 - INFO - 🚀 [AlphaSMS] Начинаем поиск корня документации
+2026-02-05 20:07:45,809 - INFO - 🔍 [AlphaSMS] Поиск корня документации через Gemini Grounding...
+2026-02-05 20:07:45,809 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-05 20:07:59,665 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-05 20:07:59,691 - INFO - ✅ [AlphaSMS] Найден корень документации: https://alphasms.ua/api/
+2026-02-05 20:07:59,692 - INFO - ✅ [AlphaSMS] УСПЕХ: {'service': 'AlphaSMS', 'doc_root_url': 'https://alphasms.ua/api/', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для AlphaSMS API'}
+2026-02-05 20:07:59,692 - INFO - ✅ [AlphaSMS] Корень документации найден
+2026-02-05 20:07:59,693 - INFO - 🚀 [ChatArchitect.com for WhatsApp] Начинаем поиск корня документации
+2026-02-05 20:07:59,693 - INFO - 🔍 [ChatArchitect.com for WhatsApp] Поиск корня документации через Gemini Grounding...
+2026-02-05 20:07:59,693 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-05 20:08:39,890 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-05 20:08:39,903 - INFO - ✅ [ChatArchitect.com for WhatsApp] Найден корень документации: https://chatarchitect.readme.io/
+2026-02-05 20:08:39,903 - INFO - ✅ [ChatArchitect.com for WhatsApp] УСПЕХ: {'service': 'ChatArchitect.com for WhatsApp', 'doc_root_url': 'https://chatarchitect.readme.io/', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для ChatArchitect.com for WhatsApp API'}
+2026-02-05 20:08:39,904 - INFO - ✅ [ChatArchitect.com for WhatsApp] Корень документации найден
+2026-02-05 20:08:39,904 - INFO - 🚀 [Eyenewton] Начинаем поиск корня документации
+2026-02-05 20:08:39,904 - INFO - 🔍 [Eyenewton] Поиск корня документации через Gemini Grounding...
+2026-02-05 20:08:39,905 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-05 20:09:03,005 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-05 20:09:03,037 - INFO - ✅ [Eyenewton] Найден корень документации: https://eyenewton.ru/help/api
+2026-02-05 20:09:03,037 - INFO - ✅ [Eyenewton] УСПЕХ: {'service': 'Eyenewton', 'doc_root_url': 'https://eyenewton.ru/help/api', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Eyenewton API'}
+2026-02-05 20:09:03,038 - INFO - ✅ [Eyenewton] Корень документации найден
+2026-02-05 20:09:03,038 - INFO - 🚀 [Hollihop] Начинаем поиск корня документации
+2026-02-05 20:09:03,038 - INFO - 🔍 [Hollihop] Поиск корня документации через Gemini Grounding...
+2026-02-05 20:09:03,038 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-05 20:09:17,104 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-05 20:09:17,111 - INFO - ✅ [Hollihop] Найден корень документации: https://api.hollihop.ru/docs/v2/
+2026-02-05 20:09:17,112 - INFO - ✅ [Hollihop] УСПЕХ: {'service': 'Hollihop', 'doc_root_url': 'https://api.hollihop.ru/docs/v2/', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Hollihop API'}
+2026-02-05 20:09:17,112 - INFO - ✅ [Hollihop] Корень документации найден
+2026-02-05 20:09:17,112 - INFO - 🚀 [MTS Link] Начинаем поиск корня документации
+2026-02-05 20:09:17,113 - INFO - 🔍 [MTS Link] Поиск корня документации через Gemini Grounding...
+2026-02-05 20:09:17,113 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-05 20:10:33,468 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-05 20:10:33,598 - INFO - ✅ [MTS Link] Найден корень документации: https://help.mts-link.ru/ru/collections/3642306-api-i-webhooks
+2026-02-05 20:10:33,599 - INFO - ✅ [MTS Link] УСПЕХ: {'service': 'MTS Link', 'doc_root_url': 'https://help.mts-link.ru/ru/collections/3642306-api-i-webhooks', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для MTS Link API'}
+2026-02-05 20:10:33,599 - INFO - ✅ [MTS Link] Корень документации найден
+2026-02-05 20:10:33,599 - INFO - 🚀 [ManyChat] Начинаем поиск корня документации
+2026-02-05 20:10:33,599 - INFO - 🔍 [ManyChat] Поиск корня документации через Gemini Grounding...
+2026-02-05 20:10:33,600 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-05 20:11:09,286 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-05 20:11:09,502 - INFO - ✅ [ManyChat] Найден корень документации: https://api.manychat.com/swagger
+2026-02-05 20:11:09,502 - INFO - ✅ [ManyChat] УСПЕХ: {'service': 'ManyChat', 'doc_root_url': 'https://api.manychat.com/swagger', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для ManyChat API'}
+2026-02-05 20:11:09,503 - INFO - ✅ [ManyChat] Корень документации найден
+2026-02-05 20:11:09,503 - INFO - 🚀 [Ortto] Начинаем поиск корня документации
+2026-02-05 20:11:09,503 - INFO - 🔍 [Ortto] Поиск корня документации через Gemini Grounding...
+2026-02-05 20:11:09,504 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-05 20:12:18,160 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-05 20:12:18,252 - INFO - ✅ [Ortto] Найден корень документации: https://help.ortto.com/developer/latest/
+2026-02-05 20:12:18,252 - INFO - ✅ [Ortto] УСПЕХ: {'service': 'Ortto', 'doc_root_url': 'https://help.ortto.com/developer/latest/', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Ortto API'}
+2026-02-05 20:12:18,252 - INFO - ✅ [Ortto] Корень документации найден
+2026-02-05 20:12:18,252 - INFO - 
+============================================================
+2026-02-05 20:12:18,253 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (GEMINI GROUNDING)
+2026-02-05 20:12:18,253 - INFO - ============================================================
+2026-02-05 20:12:18,253 - INFO - ✅ Найдено корней документации: 8 из 8
+2026-02-05 20:12:18,253 - INFO - ❌ Не найдено: 0 из 8
+2026-02-05 20:12:18,254 - INFO - 📈 Процент успеха: 100.0%
+2026-02-05 20:12:18,257 - INFO - 💾 Результаты сохранены в temp_gemini_results.json
+2026-02-05 20:12:18,257 - INFO - ✅ Gemini нашел 8 корней документации
+2026-02-05 20:12:18,257 - INFO - 🔍 Этап 2: Дополнение известными корнями документации
+2026-02-05 20:12:18,257 - INFO - ✅ Добавлено 0 известных корней документации
+2026-02-05 20:12:18,257 - INFO - 📊 Итого найдено 8 из 8 корней документации
+2026-02-05 20:12:18,258 - INFO - ✅ Найдены корни документации для:
+2026-02-05 20:12:18,258 - INFO -    - Activecampaign: https://developers.activecampaign.com (gemini)
+2026-02-05 20:12:18,258 - INFO -    - AlphaSMS: https://alphasms.ua/api/ (gemini)
+2026-02-05 20:12:18,258 - INFO -    - ChatArchitect.com for WhatsApp: https://chatarchitect.readme.io/ (gemini)
+2026-02-05 20:12:18,258 - INFO -    - Eyenewton: https://eyenewton.ru/help/api (gemini)
+2026-02-05 20:12:18,258 - INFO -    - Hollihop: https://api.hollihop.ru/docs/v2/ (gemini)
+2026-02-05 20:12:18,259 - INFO -    - MTS Link: https://help.mts-link.ru/ru/collections/3642306-api-i-webhooks (gemini)
+2026-02-05 20:12:18,259 - INFO -    - ManyChat: https://api.manychat.com/swagger (gemini)
+2026-02-05 20:12:18,259 - INFO -    - Ortto: https://help.ortto.com/developer/latest/ (gemini)
+2026-02-05 20:12:18,259 - INFO - 💾 Корни документации сохранены в ultimate_doc_roots.json
+2026-02-05 20:12:18,259 - INFO - 🔍 Будем искать документацию для 93 методов из 8 сервисов
+2026-02-05 20:12:18,262 - INFO - 🔍 Этап 3: Поиск документации методов через SerpAPI
+2026-02-05 20:12:18,295 - INFO - 🚀 Начинаем поиск 93 методов через SerpAPI
+2026-02-05 20:12:18,295 - INFO - 📋 Доступно корней документации: 8
+2026-02-05 20:12:18,296 - INFO - 🔍 [Ortto] Поиск 'Add/Update Contact' через SerpAPI: site:help.ortto.com "AddUpdate Contact" endpoint
+2026-02-05 20:12:25,468 - INFO - ✅ [Ortto] Найдено 1 результатов для 'Add/Update Contact'
+2026-02-05 20:12:25,470 - INFO - ✅ [Ortto] Найдена документация для 'Add/Update Contact'
+2026-02-05 20:12:26,471 - INFO - 🔍 [Hollihop] Поиск 'New lead' через SerpAPI: site:api.hollihop.ru "New lead" endpoint
+2026-02-05 20:12:28,964 - WARNING - ❌ [Hollihop] Нет результатов для 'New lead' с запросом: site:api.hollihop.ru "New lead" endpoint
+2026-02-05 20:12:28,966 - INFO - 🔄 [Hollihop] Пробуем альтернативный запрос: site:api.hollihop.ru "New lead" API
+2026-02-05 20:12:28,966 - INFO - 🔍 [Hollihop] Поиск 'New lead' через SerpAPI: site:api.hollihop.ru "New lead" API
+2026-02-05 20:12:31,348 - WARNING - ❌ [Hollihop] Нет результатов для 'New lead' с запросом: site:api.hollihop.ru "New lead" API
+2026-02-05 20:12:31,349 - INFO - 🔄 [Hollihop] Пробуем альтернативный запрос: site:api.hollihop.ru "New lead" method
+2026-02-05 20:12:31,349 - INFO - 🔍 [Hollihop] Поиск 'New lead' через SerpAPI: site:api.hollihop.ru "New lead" method
+2026-02-05 20:12:33,212 - WARNING - ❌ [Hollihop] Нет результатов для 'New lead' с запросом: site:api.hollihop.ru "New lead" method
+2026-02-05 20:12:33,213 - INFO - 🔄 [Hollihop] Пробуем альтернативный запрос: site:api.hollihop.ru "New lead" documentation
+2026-02-05 20:12:33,214 - INFO - 🔍 [Hollihop] Поиск 'New lead' через SerpAPI: site:api.hollihop.ru "New lead" documentation
+2026-02-05 20:12:36,111 - WARNING - ❌ [Hollihop] Нет результатов для 'New lead' с запросом: site:api.hollihop.ru "New lead" documentation
+2026-02-05 20:12:36,112 - ERROR - ❌ [Hollihop] Нет результатов поиска для 'New lead'
+2026-02-05 20:12:37,113 - INFO - 🔍 [Hollihop] Поиск 'New invoice/payment (arrival to personal account)' через SerpAPI: site:api.hollihop.ru "New invoicepayment arrival to personal account" endpoint
+2026-02-05 20:12:42,465 - WARNING - ❌ [Hollihop] Нет результатов для 'New invoice/payment (arrival to personal account)' с запросом: site:api.hollihop.ru "New invoicepayment arrival to personal account" endpoint
+2026-02-05 20:12:42,466 - INFO - 🔄 [Hollihop] Пробуем альтернативный запрос: site:api.hollihop.ru "New invoicepayment arrival to personal account" API
+2026-02-05 20:12:42,466 - INFO - 🔍 [Hollihop] Поиск 'New invoice/payment (arrival to personal account)' через SerpAPI: site:api.hollihop.ru "New invoicepayment arrival to personal account" API
+2026-02-05 20:12:45,465 - WARNING - ❌ [Hollihop] Нет результатов для 'New invoice/payment (arrival to personal account)' с запросом: site:api.hollihop.ru "New invoicepayment arrival to personal account" API
+2026-02-05 20:12:45,466 - INFO - 🔄 [Hollihop] Пробуем альтернативный запрос: site:api.hollihop.ru "New invoicepayment arrival to personal account" method
+2026-02-05 20:12:45,466 - INFO - 🔍 [Hollihop] Поиск 'New invoice/payment (arrival to personal account)' через SerpAPI: site:api.hollihop.ru "New invoicepayment arrival to personal account" method
+2026-02-05 21:42:01,596 - INFO - ✅ Gemini Doc Root Finder инициализирован
+2026-02-05 21:42:01,597 - INFO - ✅ SerpAPI Method Finder инициализирован
+2026-02-05 21:42:01,597 - INFO - 🚀 Запуск Combined API Doc Finder
+2026-02-05 21:42:01,597 - INFO - 📋 Входной файл: api_methods5.json
+2026-02-05 21:42:01,598 - INFO - 📊 Загружено 17 методов
+2026-02-05 21:42:01,598 - INFO - 🏢 Найдено 8 уникальных сервисов
+2026-02-05 21:42:01,598 - INFO - 🚀 Поиск корней документации для 8 сервисов
+2026-02-05 21:42:01,598 - INFO - 🔍 Этап 1: Поиск через Gemini Grounding
+2026-02-05 21:42:01,598 - INFO - 🚀 Начинаем поиск корней документации для 8 сервисов через Gemini
+2026-02-05 21:42:01,599 - INFO - 🚀 [Activecampaign] Начинаем поиск корня документации
+2026-02-05 21:42:01,599 - INFO - 🔍 [Activecampaign] Поиск корня документации через Gemini Grounding...
+2026-02-05 21:42:01,599 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-05 21:42:05,465 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-02-05 21:42:05,473 - INFO - ✅ [Activecampaign] Найден корень документации: https://developers.activecampaign.com
+2026-02-05 21:42:05,473 - INFO - ✅ [Activecampaign] УСПЕХ: {'service': 'Activecampaign', 'doc_root_url': 'https://developers.activecampaign.com', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для Activecampaign API'}
+2026-02-05 21:42:05,473 - INFO - ✅ [Activecampaign] Корень документации найден
+2026-02-05 21:42:05,474 - INFO - 🚀 [AlphaSMS] Начинаем поиск корня документации
+2026-02-05 21:42:05,474 - INFO - 🔍 [AlphaSMS] Поиск корня документации через Gemini Grounding...
+2026-02-05 21:42:05,474 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-05 21:51:30,478 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-02-05 21:51:30,478 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini Grounding...
+2026-02-05 21:51:30,479 - INFO - AFC is enabled with max remote calls: 10.
+2026-02-05 21:51:34,799 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-02-05 21:51:34,804 - INFO - ✅ [HubSpot] Найден корень документации: https://developers.hubspot.com/docs
+2026-02-05 21:51:34,804 - INFO - ✅ [HubSpot] УСПЕХ: {'service': 'HubSpot', 'doc_root_url': 'https://developers.hubspot.com/docs', 'type': 'documentation_root', 'source': 'gemini_grounding', 'description': 'Корень документации для HubSpot API'}

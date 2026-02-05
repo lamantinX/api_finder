@@ -1,0 +1,59 @@
+2026-01-23 13:29:16,535 - INFO - 🚀 Начинаем поиск 5 методов через SerpAPI
+2026-01-23 13:29:16,535 - INFO - 📋 Доступно корней документации: 5
+2026-01-23 13:29:16,535 - INFO - 🔍 [Todoist] Поиск 'Create a new task' через SerpAPI: site:developer.todoist.com "Create a new task" endpoint
+2026-01-23 13:29:17,778 - INFO - ✅ [Todoist] Найдено 4 результатов для 'Create a new task'
+2026-01-23 13:29:17,780 - INFO - ✅ [Todoist] Найдена документация для 'Create a new task'
+2026-01-23 13:29:18,782 - INFO - 🔍 [Todoist] Поиск 'Get all projects' через SerpAPI: site:developer.todoist.com "Get all projects" endpoint
+2026-01-23 13:29:22,078 - INFO - ✅ [Todoist] Найдено 2 результатов для 'Get all projects'
+2026-01-23 13:29:22,079 - INFO - ✅ [Todoist] Найдена документация для 'Get all projects'
+2026-01-23 13:29:23,081 - INFO - 🔍 [HubSpot] Поиск 'Create Contact' через SerpAPI: site:developers.hubspot.com "Create Contact" endpoint
+2026-01-23 13:29:24,236 - INFO - ✅ [HubSpot] Найдено 3 результатов для 'Create Contact'
+2026-01-23 13:29:24,237 - INFO - ✅ [HubSpot] Найдена документация для 'Create Contact'
+2026-01-23 13:29:25,239 - INFO - 🔍 [Slack] Поиск 'Send message' через SerpAPI: site:api.slack.com "Send message" endpoint
+2026-01-23 13:29:28,419 - INFO - ✅ [Slack] Найдено 3 результатов для 'Send message'
+2026-01-23 13:29:28,420 - INFO - ✅ [Slack] Найдена документация для 'Send message'
+2026-01-23 13:29:29,421 - INFO - 🔍 [Stripe] Поиск 'Create payment intent' через SerpAPI: site:docs.stripe.com "Create payment intent" endpoint
+2026-01-23 13:29:32,684 - INFO - ✅ [Stripe] Найдено 10 результатов для 'Create payment intent'
+2026-01-23 13:29:32,686 - INFO - ✅ [Stripe] Найдена документация для 'Create payment intent'
+2026-01-23 13:29:32,686 - INFO - 
+============================================================
+2026-01-23 13:29:32,686 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (SERPAPI METHOD FINDER)
+2026-01-23 13:29:32,686 - INFO - ============================================================
+2026-01-23 13:29:32,687 - INFO - ✅ Найдено документации методов: 5 из 5
+2026-01-23 13:29:32,687 - INFO - ❌ Не найдено: 0 из 5
+2026-01-23 13:29:32,687 - INFO - 📈 Процент успеха: 100.0%
+2026-01-23 13:29:32,690 - INFO - 💾 Результаты сохранены в test_serpapi_quick_results.json
+2026-01-23 13:29:59,619 - INFO - 🚀 Начинаем поиск 8 методов через SerpAPI
+2026-01-23 13:29:59,619 - INFO - 📋 Доступно корней документации: 2
+2026-01-23 13:29:59,620 - INFO - 🔍 [Todoist] Поиск 'Reopen a task' через SerpAPI: site:developer.todoist.com "Reopen a task" endpoint
+2026-01-23 13:30:00,572 - INFO - ✅ [Todoist] Найдено 2 результатов для 'Reopen a task'
+2026-01-23 13:30:00,573 - INFO - ✅ [Todoist] Найдена документация для 'Reopen a task'
+2026-01-23 13:30:01,575 - INFO - 🔍 [Todoist] Поиск 'Create a new comment to task' через SerpAPI: site:developer.todoist.com "Create a new comment to task" endpoint
+2026-01-23 13:30:03,214 - INFO - ✅ [Todoist] Найдено 5 результатов для 'Create a new comment to task'
+2026-01-23 13:30:03,215 - INFO - ✅ [Todoist] Найдена документация для 'Create a new comment to task'
+2026-01-23 13:30:04,216 - INFO - 🔍 [Todoist] Поиск 'Edit comment' через SerpAPI: site:developer.todoist.com "Edit comment" endpoint
+2026-01-23 13:30:05,929 - INFO - ✅ [Todoist] Найдено 2 результатов для 'Edit comment'
+2026-01-23 13:30:05,930 - INFO - ✅ [Todoist] Найдена документация для 'Edit comment'
+2026-01-23 13:30:06,931 - INFO - 🔍 [Todoist] Поиск 'New project' через SerpAPI: site:developer.todoist.com "New project" endpoint
+2026-01-23 13:30:08,471 - INFO - ✅ [Todoist] Найдено 3 результатов для 'New project'
+2026-01-23 13:30:08,473 - INFO - ✅ [Todoist] Найдена документация для 'New project'
+2026-01-23 13:30:09,498 - INFO - 🔍 [Todoist] Поиск 'Edit Project' через SerpAPI: site:developer.todoist.com "Edit Project" endpoint
+2026-01-23 13:30:10,767 - INFO - ✅ [Todoist] Найдено 3 результатов для 'Edit Project'
+2026-01-23 13:30:10,769 - INFO - ✅ [Todoist] Найдена документация для 'Edit Project'
+2026-01-23 13:30:11,771 - INFO - 🔍 [Todoist] Поиск 'Deleting a project' через SerpAPI: site:developer.todoist.com "Deleting a project" endpoint
+2026-01-23 13:30:15,686 - INFO - ✅ [Todoist] Найдено 1 результатов для 'Deleting a project'
+2026-01-23 13:30:15,688 - INFO - ✅ [Todoist] Найдена документация для 'Deleting a project'
+2026-01-23 13:30:16,689 - INFO - 🔍 [Todoist] Поиск 'Get a project' через SerpAPI: site:developer.todoist.com "Get a project" endpoint
+2026-01-23 13:30:18,042 - INFO - ✅ [Todoist] Найдено 2 результатов для 'Get a project'
+2026-01-23 13:30:18,044 - INFO - ✅ [Todoist] Найдена документация для 'Get a project'
+2026-01-23 13:30:19,045 - INFO - 🔍 [Todoist] Поиск 'Create a new comment to project' через SerpAPI: site:developer.todoist.com "Create a new comment to project" endpoint
+2026-01-23 13:30:20,508 - INFO - ✅ [Todoist] Найдено 4 результатов для 'Create a new comment to project'
+2026-01-23 13:30:20,510 - INFO - ✅ [Todoist] Найдена документация для 'Create a new comment to project'
+2026-01-23 13:30:20,510 - INFO - 
+============================================================
+2026-01-23 13:30:20,510 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (SERPAPI METHOD FINDER)
+2026-01-23 13:30:20,511 - INFO - ============================================================
+2026-01-23 13:30:20,511 - INFO - ✅ Найдено документации методов: 8 из 8
+2026-01-23 13:30:20,511 - INFO - ❌ Не найдено: 0 из 8
+2026-01-23 13:30:20,511 - INFO - 📈 Процент успеха: 100.0%
+2026-01-23 13:30:20,512 - INFO - 💾 Результаты сохранены в test_serpapi_real_results.json

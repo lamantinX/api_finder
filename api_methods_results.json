@@ -1,0 +1,639 @@
+[
+  {
+    "name": "Todoist",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Todoist",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Todoist",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Todoist",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Todoist",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Todoist",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Todoist",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Todoist",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Livesklad",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Livesklad",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Livesklad",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Livesklad",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "LocaSMS",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Smsdigital",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Zenvia",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Zenvia",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Planfact",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Zoom",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Zoom",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Zoom",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Zoom",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Moe delo",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "SIGNL4",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "SIGNL4",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Integrilla",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Integrilla",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Integrilla",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  },
+  {
+    "name": "Integrilla",
+    "expected_url": "",
+    "found_url": null,
+    "match": false,
+    "error": "Не удалось распарсить name на platform и method"
+  }
+]

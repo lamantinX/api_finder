@@ -1,467 +1,455 @@
-[
-{
-    "name": "Ortto",
-    "method": "Add/Update Contact",
-    "method_link": "https://api2.autopilothq.com/v1/contact"
+[{
+    "name": "Todoist",
+    "method": "Reopen a task",
+    "method_link": "https://api.todoist.com/rest/v2/tasks/{{data.id}}/reopen"
   },
   {
-    "name": "Hollihop",
-    "method": "New lead",
-    "method_link": "https://{{credential.234242}}/Api/V2/GetLeads"
+    "name": "Todoist",
+    "method": "Create a new comment to task",
+    "method_link": "https://api.todoist.com/rest/v2/comments"
   },
   {
-    "name": "Hollihop",
-    "method": "New invoice/payment (arrival to personal account)",
-    "method_link": "https://{{credential.234242}}/Api/V2/GetPayments"
+    "name": "Todoist",
+    "method": "Edit comment",
+    "method_link": "https://api.todoist.com/rest/v2/comments/{{data.id}}"
   },
   {
-    "name": "Hollihop",
-    "method": "New applicant for studying",
-    "method_link": "https://{{credential.234242}}/Api/V2/GetStudyRequests"
+    "name": "Todoist",
+    "method": "New project",
+    "method_link": "https://api.todoist.com/rest/v2/projects"
   },
   {
-    "name": "Hollihop",
-    "method": "Change of lead status",
-    "method_link": "https://{{credential.234242}}/Api/V2/GetLeads"
+    "name": "Todoist",
+    "method": "Edit Project",
+    "method_link": "https://api.todoist.com/rest/v2/projects/{{data.id}}"
   },
   {
-    "name": "Hollihop",
-    "method": "Add Lead",
-    "method_link": "http://{{credential.234242}}/Api/V2/AddLead"
+    "name": "Todoist",
+    "method": "Deleting a project",
+    "method_link": "https://api.todoist.com/rest/v2/projects/{{data.project_id}}"
   },
   {
-    "name": "Hollihop",
-    "method": "Add payment (arrival to personal account)",
-    "method_link": "https://{{credential.234242}}/Api/V2/AddPayment"
+    "name": "Todoist",
+    "method": "Get a project",
+    "method_link": "https://api.todoist.com/rest/v2/projects/{{data.project_id}}"
   },
   {
-    "name": "Hollihop",
-    "method": "Edit payment",
-    "method_link": "https://{{credential.234242}}/Api/V2/EditPayment"
+    "name": "Todoist",
+    "method": "Create a new comment to project",
+    "method_link": "https://api.todoist.com/rest/v2/comments"
   },
   {
-    "name": "Hollihop",
-    "method": "Add EdUnit Payment",
-    "method_link": "https://{{credential.234242}}/Api/V2/AddEdUnitPayment"
+    "name": "Livesklad",
+    "method": "New order",
+    "method_link": "https://api.livesklad.com/company/orders"
   },
   {
-    "name": "Hollihop",
-    "method": "Add Student From Lead",
-    "method_link": "https://{{credential.234242}}/Api/V2/AddStudentFromLead"
+    "name": "Livesklad",
+    "method": "New counterparty",
+    "method_link": "https://api.livesklad.com/counteragents"
   },
   {
-    "name": "Hollihop",
-    "method": "Set Lead Status",
-    "method_link": "https://{{credential.234242}}/Api/V2/SetLeadStatus"
+    "name": "Livesklad",
+    "method": "New order",
+    "method_link": "https://api.livesklad.com/shops/{{data.w_id}}/orders"
   },
   {
-    "name": "Hollihop",
-    "method": "Set client status",
-    "method_link": "https://{{credential.234242}}/Api/V2/SetClientStatus"
+    "name": "Livesklad",
+    "method": "Change the order",
+    "method_link": "https://api.livesklad.com/orders/{{data.id}}"
   },
   {
-    "name": "Hollihop",
-    "method": "Add EdUnit lead",
-    "method_link": "https://{{credential.234242}}/Api/V2/AddEdUnitLead"
+    "name": "LocaSMS",
+    "method": "Send SMS(Beta)",
+    "method_link": "https://api.locaplataforma.com.br/servicesms/sendsingle/{{auth.accessToken}}/{{data.phone}}/{{data.message}}/{{data.type_service}}/{{data.Assunto}}"
   },
   {
-    "name": "Hollihop",
-    "method": "Add EdUnit Student",
-    "method_link": "https://{{credential.234242}}/Api/V2/AddEdUnitStudent"
+    "name": "Smsdigital",
+    "method": "Send SMS",
+    "method_link": "https://ws.smsdigital.com.br/sms/envio"
   },
   {
-    "name": "Hollihop",
-    "method": "Add Student",
-    "method_link": "https://{{credential.234242}}/Api/V2/AddStudent"
+    "name": "Zenvia",
+    "method": "Send SMS",
+    "method_link": "https://api.zenvia.com/v2/channels/sms/messages"
   },
   {
-    "name": "Hollihop",
-    "method": "Ed. unit request",
-    "method_link": "https://{{credential.234242}}/Api/V2/GetEdUnits"
+    "name": "Zenvia",
+    "method": "Send WhatsApp",
+    "method_link": "https://api.zenvia.com/v2/channels/whatsapp/messages"
   },
   {
-    "name": "Hollihop",
-    "method": "Add an applicant for studying",
-    "method_link": "https://{{credential.234242}}/Api/V2/AddStudyRequest"
+    "name": "Planfact",
+    "method": "New Deal (Sales)",
+    "method_link": "https://api.planfact.io/api/v1/deals"
   },
   {
-    "name": "Hollihop",
-    "method": "Lead request",
-    "method_link": "https://{{credential.234242}}/Api/V2/GetLeads"
+    "name": "Planfact",
+    "method": "Counterparty changed",
+    "method_link": "https://api.planfact.io/api/v1/contragents"
   },
   {
-    "name": "Hollihop",
-    "method": "Request for an applicant for studying",
-    "method_link": "https://{{credential.234242}}/Api/V2/GetStudyRequests"
+    "name": "Planfact",
+    "method": "New project",
+    "method_link": "https://api.planfact.io/api/v1/projects"
   },
   {
-    "name": "Hollihop",
-    "method": "Request for an invoice/payment (arrival to personal account)",
-    "method_link": "https://{{credential.234242}}/Api/V2/GetPayments"
+    "name": "Planfact",
+    "method": "The project has been updated",
+    "method_link": "https://api.planfact.io/api/v1/projects"
   },
   {
-    "name": "Hollihop",
-    "method": "Editing custom Lead/Student fields",
-    "method_link": "http://{{credential.234242}}/Api/V2/EditUserExtraFields"
+    "name": "Planfact",
+    "method": "Changing an operation",
+    "method_link": "https://api.planfact.io/api/v1/operations"
   },
   {
-    "name": "MTS Link",
-    "method": "Upload statistics on webinars",
-    "method_link": "{{systemVar.domain}}/v3/stats/events"
+    "name": "Planfact",
+    "method": "New counterparty",
+    "method_link": "https://api.planfact.io/api/v1/contragents"
   },
   {
-    "name": "MTS Link",
-    "method": "The webinar is completed",
-    "method_link": "{{systemVar.domain}}/v3/organization/events/schedule"
+    "name": "Planfact",
+    "method": "Update counterparty",
+    "method_link": "https://api.planfact.io/api/v1/contragents/{{data.contrAgentId}}"
   },
   {
-    "name": "MTS Link",
-    "method": "The webinar is over. Get participants",
-    "method_link": "{{systemVar.domain}}/v3/organization/events/schedule\nhttps://userapi.webinar.ru/v3/eventsessions/{{data.eventSessionsID}}/participations"
+    "name": "Planfact",
+    "method": "Find counterparty",
+    "method_link": "https://api.planfact.io/api/v1/contragents"
   },
   {
-    "name": "MTS Link",
-    "method": "New participant of the planned event",
-    "method_link": "{{systemVar.domain}}/v3/eventsessions/{{data.eventsessionsID}}/participations"
+    "name": "Planfact",
+    "method": "Create Product",
+    "method_link": "https://api.planfact.io/api/v1/products"
   },
   {
-    "name": "MTS Link",
-    "method": "Register a participant",
-    "method_link": "{{systemVar.domain}}/v3/eventsessions/{{credentialWizard.veb}}/register?utms[utm_source]={{data.utm_source}}&utms[utm_medium]={{data.utm_medium}}&utms[utm_campaign]={{data.utm_campaign}}&utms[utm_content]={{data.utm_campaign}}&utms[utm_term]={{data.utm_term}}"
+    "name": "Planfact",
+    "method": "Update the product",
+    "method_link": "https://api.planfact.io/api/v1/products/{{data.productId}}"
   },
   {
-    "name": "MTS Link",
-    "method": "Get statistics on participants",
-    "method_link": "{{systemVar.domain}}/v3/stats/users"
+    "name": "Planfact",
+    "method": "Find product",
+    "method_link": "https://api.planfact.io/api/v1/products"
   },
   {
-    "name": "MTS Link",
-    "method": "Get a file by its ID",
-    "method_link": "{{systemVar.domain}}/v3/fileSystem/file/{{data.fileID}}"
+    "name": "Planfact",
+    "method": "New income operation",
+    "method_link": "https://api.planfact.io/api/v1/operations/income"
   },
   {
-    "name": "MTS Link",
-    "method": "Receive chat messages",
-    "method_link": "{{systemVar.domain}}/v3/eventsessions/{{data.eventsessionID}}/chat"
+    "name": "Planfact",
+    "method": "Edit income operation by ID",
+    "method_link": "https://api.planfact.io/api/v1/operations/income/{{data.operationId}}"
   },
   {
-    "name": "MTS Link",
-    "method": "Get a list of participants of the event",
-    "method_link": "{{systemVar.domain}}/v3/eventsessions/{{credentialWizard.veb}}/participations"
+    "name": "Planfact",
+    "method": "New outcome operation",
+    "method_link": "https://api.planfact.io/api/v1/operations/outcome"
   },
   {
-    "name": "MTS Link",
-    "method": "Send a message to the chat",
-    "method_link": "{{systemVar.domain}}/v3/eventsessions/{{data.eventsessionID}}/chat"
+    "name": "Planfact",
+    "method": "Edit outcome operation by ID",
+    "method_link": "https://api.planfact.io/api/v1/operations/outcome/{{data.operationId}}"
   },
   {
-    "name": "MTS Link",
-    "method": "Get the results of passing the tests of a particular participant",
-    "method_link": "{{systemVar.domain}}/v3/users/{{data.userId}}/tests/stats"
+    "name": "Planfact",
+    "method": "New move operation",
+    "method_link": "https://api.planfact.io/api/v1/operations/move"
   },
   {
-    "name": "MTS Link",
-    "method": "Create a contact",
-    "method_link": "{{systemVar.domain}}/v3/users/{{data.userID}}/contacts"
+    "name": "Planfact",
+    "method": "Edit move operation by ID",
+    "method_link": "https://api.planfact.io/api/v1/operations/move/{{data.operationId}}"
   },
   {
-    "name": "MTS Link",
-    "method": "Update a contact",
-    "method_link": "{{systemVar.domain}}/v3/contacts/{{data.id}}"
+    "name": "Planfact",
+    "method": "New invoice document",
+    "method_link": "https://api.planfact.io/api/v1/invoices/document"
   },
   {
-    "name": "MTS Link",
-    "method": "Contact Search",
-    "method_link": "{{systemVar.domain}}/v3/contacts/search"
+    "name": "Planfact",
+    "method": "Find invoice",
+    "method_link": "https://api.planfact.io/api/v1/invoices"
   },
   {
-    "name": "MTS Link",
-    "method": "Add tags to contacts",
-    "method_link": "{{systemVar.domain}}/v3/contacts/tags/add"
+    "name": "Planfact",
+    "method": "New accrual operation",
+    "method_link": "https://api.planfact.io/api/v1/operations/accrual"
   },
   {
-    "name": "MTS Link",
-    "method": "Delete a contact",
-    "method_link": "{{systemVar.domain}}/v3/contacts/{{data.contactId}}"
+    "name": "Planfact",
+    "method": "Edit accrual operation by ID",
+    "method_link": "https://api.planfact.io/api/v1/operations/accrual/{{data.operationId}}"
   },
   {
-    "name": "MTS Link",
-    "method": "Get the test results",
-    "method_link": "{{systemVar.domain}}/v3/tests/{{data.testId}}/results"
+    "name": "Planfact",
+    "method": "Find operation",
+    "method_link": "https://api.planfact.io/api/v1/operations"
   },
   {
-    "name": "MTS Link",
-    "method": "Create an event template",
-    "method_link": "{{systemVar.domain}}/v3/events"
+    "name": "Planfact",
+    "method": "Create a new invoice",
+    "method_link": "https://api.planfact.io/api/v1/invoices/income"
   },
   {
-    "name": "MTS Link",
-    "method": "Create an event",
-    "method_link": "{{systemVar.domain}}/v3/events/{{data.eventID}}/sessions"
+    "name": "Planfact",
+    "method": "Edit invoice",
+    "method_link": "https://api.planfact.io/api/v1/invoices/income/{{data.invoiceId}}"
   },
   {
-    "name": "MTS Link",
-    "method": "Get information about the webinar",
-    "method_link": "{{systemVar.domain}}/v3/eventsessions/{{data.eventsessionID}}"
+    "name": "Planfact",
+    "method": "Bind an operation to invoice",
+    "method_link": "https://api.planfact.io/api/v1/invoices/bind"
   },
   {
-    "name": "MTS Link",
-    "method": "Invite a member to a group",
-    "method_link": "https://userapi.webinar.ru/v3/groups/{{data.group_id}}/invites?sendInvites={{data.sendInvites}}"
+    "name": "Planfact",
+    "method": "Create Project",
+    "method_link": "https://api.planfact.io/api/v1/projects"
   },
   {
-    "name": "MTS Link",
-    "method": "Get summarization and text transcription",
-    "method_link": "{{systemVar.domain}}/v3/transcript/{{data.transcriptId}}"
+    "name": "Planfact",
+    "method": "Update Project",
+    "method_link": "https://api.planfact.io/api/v1/projects/{{data.projectId}}"
   },
   {
-    "name": "MTS Link",
-    "method": "Get a list of text transcripts",
-    "method_link": "{{systemVar.domain}}/v3/eventsessions/{{data.eventSessions}}/transcript/list"
+    "name": "Planfact",
+    "method": "Find project",
+    "method_link": "https://api.planfact.io/api/v1/projects"
   },
   {
-    "name": "MTS Link",
-    "method": "Register a participant for a series of events",
-    "method_link": "{{systemVar.domain}}/v3/events/{{credentialWizard.series}}/register?utms[utm_source]={{data.utm_source}}&utms[utm_medium]={{data.utm_medium}}&utms[utm_campaign]={{data.utm_campaign}}&utms[utm_content]={{data.utm_campaign}}&utms[utm_term]={{data.utm_term}}"
+    "name": "Planfact",
+    "method": "Creating a deal (Sale)",
+    "method_link": "https://api.planfact.io/api/v1/deals/selling"
   },
   {
-    "name": "ChatArchitect.com for WhatsApp",
-    "method": "Send a Text",
-    "method_link": "https://api.chatarchitect.com/whatsappmessage"
+    "name": "Planfact",
+    "method": "Update the deal (Sales)",
+    "method_link": "https://api.planfact.io/api/v1/deals/selling/{{data.dealId}}"
   },
   {
-    "name": "ChatArchitect.com for WhatsApp",
-    "method": "Send an Audio",
-    "method_link": "https://api.chatarchitect.com/whatsappmessage"
+    "name": "Planfact",
+    "method": "Search for a deal by ID ",
+    "method_link": "https://api.planfact.io/api/v1/deals/{{data.dealId}}"
   },
   {
-    "name": "ChatArchitect.com for WhatsApp",
-    "method": "Send an Image",
-    "method_link": "https://api.chatarchitect.com/whatsappmessage"
+    "name": "Planfact",
+    "method": "Search for a deal",
+    "method_link": "https://api.planfact.io/api/v1/deals"
   },
   {
-    "name": "ChatArchitect.com for WhatsApp",
-    "method": "Send a Video",
-    "method_link": "https://api.chatarchitect.com/whatsappmessage"
+    "name": "Planfact",
+    "method": "Creating a new company",
+    "method_link": "https://api.planfact.io/api/v1/companies"
   },
   {
-    "name": "ChatArchitect.com for WhatsApp",
-    "method": "Send a Document",
-    "method_link": "https://api.chatarchitect.com/whatsappmessage"
+    "name": "Planfact",
+    "method": "Company Search",
+    "method_link": "https://api.planfact.io/api/v1/companies"
   },
   {
-    "name": "Activecampaign",
-    "method": "New contact (data migration)",
-    "method_link": "nan"
+    "name": "Planfact",
+    "method": "New company account",
+    "method_link": "https://api.planfact.io/api/v1/accounts"
   },
   {
-    "name": "Activecampaign",
-    "method": "Find contact",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contacts"
+    "name": "Planfact",
+    "method": "Update company account",
+    "method_link": "https://api.planfact.io/api/v1/accounts/{{data.accountId}}"
   },
   {
-    "name": "Activecampaign",
-    "method": "Create a deal",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/deals"
+    "name": "Planfact",
+    "method": "Company Account Search",
+    "method_link": "https://api.planfact.io/api/v1/accounts"
   },
   {
-    "name": "Activecampaign",
-    "method": "Create deal task",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/dealTasks?ownerType=deal"
+    "name": "Zoom",
+    "method": "Create meeting",
+    "method_link": "https://api.zoom.us/v2/users/me/meetings"
   },
   {
-    "name": "Activecampaign",
-    "method": "Find deal by name",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3deals"
+    "name": "Zoom",
+    "method": "Add meeting registrant",
+    "method_link": "https://api.zoom.us/v2/meetings/{{data.meetingId}}/registrants"
   },
   {
-    "name": "Activecampaign",
-    "method": "Find a deal by contact id",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/deals"
+    "name": "Zoom",
+    "method": "Add webinar registrant",
+    "method_link": "https://api.zoom.us/v2/webinars/{{data.webinarId}}/registrants"
   },
   {
-    "name": "Activecampaign",
-    "method": "Subscribe/unsubscribe a contact to the list",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contactLists"
+    "name": "Zoom",
+    "method": "Create webinar",
+    "method_link": "https://api.zoom.us/v2/users/me/webinars"
   },
   {
-    "name": "Activecampaign",
-    "method": "Update deal by id",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/deals/{{data.dealid}}"
+    "name": "Moe delo",
+    "method": "New invoice",
+    "method_link": "https://restapi.moedelo.org/accounting/api/v1/sales/bill"
   },
   {
-    "name": "Activecampaign",
-    "method": "Create contact",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contacts"
+    "name": "Moe delo",
+    "method": "New counterparty",
+    "method_link": "https://restapi.moedelo.org/kontragents/api/v1/kontragent"
   },
   {
-    "name": "Activecampaign",
-    "method": "Create/update contact",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contact/sync"
+    "name": "Moe delo",
+    "method": "Find counterparty",
+    "method_link": "https://restapi.moedelo.org/kontragents/api/v1/kontragent"
   },
   {
-    "name": "Activecampaign",
-    "method": "New contact (data migration)",
-    "method_link": "NaN"
+    "name": "Moe delo",
+    "method": "New counterparty for TIN",
+    "method_link": "https://restapi.moedelo.org/kontragents/api/v1/kontragent/inn"
   },
   {
-    "name": "Activecampaign",
-    "method": "Create contact",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contacts"
+    "name": "Moe delo",
+    "method": "New invoice",
+    "method_link": "https://restapi.moedelo.org/accounting/api/v1/sales/bill"
   },
   {
-    "name": "Activecampaign",
-    "method": "Create/update contact",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contact/sync"
+    "name": "Moe delo",
+    "method": "Find a product",
+    "method_link": "https://restapi.moedelo.org/stock/api/v1/good"
   },
   {
-    "name": "Activecampaign",
-    "method": "Find contact",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contacts"
+    "name": "Moe delo",
+    "method": "Create supplier order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/SupplierOrders"
   },
   {
-    "name": "Activecampaign",
-    "method": "Create a deal",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/deals"
+    "name": "Moe delo",
+    "method": "Find supplier order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/SupplierOrders/{{data.orderId}}"
   },
   {
-    "name": "Activecampaign",
-    "method": "Create deal task",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/dealTasks?ownerType=deal"
+    "name": "Moe delo",
+    "method": "Edit supplier order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/SupplierOrders/{{data.orderId}}"
   },
   {
-    "name": "Activecampaign",
-    "method": "Find deal by name",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3deals"
+    "name": "Moe delo",
+    "method": "Create order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/CustomerOrders"
   },
   {
-    "name": "Activecampaign",
-    "method": "Find a deal by contact id",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/deals"
+    "name": "Moe delo",
+    "method": "Update order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/CustomerOrders/{{data.orderId}}"
   },
   {
-    "name": "Activecampaign",
-    "method": "Update deal by id",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/deals/{{data.dealid}}"
+    "name": "Moe delo",
+    "method": "Find order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/CustomerOrders/{{data.orderId}}"
   },
   {
-    "name": "Activecampaign",
-    "method": "Subscribe/unsubscribe a contact to the list",
-    "method_link": "https://{{credential.Account}}.activehosted.com/api/3/contactLists"
+    "name": "Moe delo",
+    "method": "Create UPD",
+    "method_link": "https://restapi.moedelo.org/docs/api/v1/Sales/Upd"
   },
   {
-    "name": "Eyenewton",
-    "method": "Call",
-    "method_link": "https://eyenewton.ru/api/v1/json"
+    "name": "Moe delo",
+    "method": "Search UPD",
+    "method_link": "https://restapi.moedelo.org/upds/api/v1/Sales/GetByCriteria"
   },
   {
-    "name": "Eyenewton",
-    "method": "Create Call",
-    "method_link": "https://eyenewton.ru/api/v1/json"
+    "name": "Moe delo",
+    "method": "New invoice",
+    "method_link": "https://restapi.moedelo.org/accounting/api/v1/sales/bill"
   },
   {
-    "name": "Eyenewton",
-    "method": "Create Application Request",
-    "method_link": "https://eyenewton.ru/api/v1/json"
+    "name": "Moe delo",
+    "method": "New counterparty",
+    "method_link": "https://restapi.moedelo.org/kontragents/api/v1/kontragent"
   },
   {
-    "name": "Eyenewton",
-    "method": "Load deal",
-    "method_link": "https://eyenewton.ru/api/v1/json"
+    "name": "Moe delo",
+    "method": "Find counterparty",
+    "method_link": "https://restapi.moedelo.org/kontragents/api/v1/kontragent"
   },
   {
-    "name": "AlphaSMS",
-    "method": "SMS",
-    "method_link": "https://alphasms.ua/api/json.php"
+    "name": "Moe delo",
+    "method": "New counterparty for TIN",
+    "method_link": "https://restapi.moedelo.org/kontragents/api/v1/kontragent/inn"
   },
   {
-    "name": "AlphaSMS",
-    "method": "Text message to Viber",
-    "method_link": "https://alphasms.ua/api/json.php"
+    "name": "Moe delo",
+    "method": "New invoice",
+    "method_link": "https://restapi.moedelo.org/accounting/api/v1/sales/bill"
   },
   {
-    "name": "AlphaSMS",
-    "method": "Text+link to Viber",
-    "method_link": "https://alphasms.ua/api/json.php"
+    "name": "Moe delo",
+    "method": "Find a product",
+    "method_link": "https://restapi.moedelo.org/stock/api/v1/good"
   },
   {
-    "name": "AlphaSMS",
-    "method": "Text+image to Viber",
-    "method_link": "https://alphasms.ua/api/json.php"
+    "name": "Moe delo",
+    "method": "Create supplier order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/SupplierOrders"
   },
   {
-    "name": "ManyChat",
-    "method": "Find subscriber by name",
-    "method_link": "https://api.manychat.com/fb/subscriber/findByName"
+    "name": "Moe delo",
+    "method": "Find supplier order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/SupplierOrders/{{data.orderId}}"
   },
   {
-    "name": "ManyChat",
-    "method": "Create subscriber",
-    "method_link": "https://api.manychat.com/fb/subscriber/createSubscriber"
+    "name": "Moe delo",
+    "method": "Edit supplier order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/SupplierOrders/{{data.orderId}}"
   },
   {
-    "name": "ManyChat",
-    "method": "Get page info",
-    "method_link": "https://api.manychat.com/fb/page/getInfo"
+    "name": "Moe delo",
+    "method": "Create order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/CustomerOrders"
   },
   {
-    "name": "ManyChat",
-    "method": "Add tag to subscriber by tag id",
-    "method_link": "https://api.manychat.com/fb/subscriber/addTag"
+    "name": "Moe delo",
+    "method": "Update order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/CustomerOrders/{{data.orderId}}"
   },
   {
-    "name": "ManyChat",
-    "method": "Add tag to subscriber by tag name",
-    "method_link": "https://api.manychat.com/fb/subscriber/addTagByName"
+    "name": "Moe delo",
+    "method": "Find order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/CustomerOrders/{{data.orderId}}"
   },
   {
-    "name": "ManyChat",
-    "method": "Remove tag from subscriber by tag id",
-    "method_link": "https://api.manychat.com/fb/subscriber/removeTag"
+    "name": "Moe delo",
+    "method": "Create UPD",
+    "method_link": "https://restapi.moedelo.org/docs/api/v1/Sales/Upd"
   },
   {
-    "name": "ManyChat",
-    "method": "Remove tag from subscriber by tag name",
-    "method_link": "https://api.manychat.com/fb/subscriber/removeTagByName"
+    "name": "Moe delo",
+    "method": "Search UPD",
+    "method_link": "https://restapi.moedelo.org/upds/api/v1/Sales/GetByCriteria"
   },
   {
-    "name": "ManyChat",
-    "method": "Send text message to subscriber",
-    "method_link": "https://api.manychat.com/fb/sending/sendContent"
+    "name": "SIGNL4",
+    "method": "Send alert",
+    "method_link": "https://connect.signl4.com/webhook/{{credential.teamSecret}}"
   },
   {
-    "name": "ManyChat",
-    "method": "Send flow to subscriber",
-    "method_link": "https://api.manychat.com/fb/sending/sendFlow"
+    "name": "SIGNL4",
+    "method": "Resolve alert",
+    "method_link": "https://connect.signl4.com/webhook/{{credential.teamSecret}}"
   },
   {
-    "name": "ManyChat",
-    "method": "Set custom field by name",
-    "method_link": "https://api.manychat.com/fb/subscriber/setCustomFieldByName"
+    "name": "Integrilla",
+    "method": "Send text message to SMS",
+    "method_link": "https://cascade.touch-api.com/message/send"
   },
   {
-    "name": "ManyChat",
-    "method": "Find subscriber by id",
-    "method_link": "https://api.manychat.com/fb/subscriber/getInfo"
+    "name": "Integrilla",
+    "method": "Send image to WhatsApp",
+    "method_link": "https://cascade.touch-api.com/message/send"
   },
   {
-    "name": "ManyChat",
-    "method": "Get page tags",
-    "method_link": "https://api.manychat.com/fb/page/getTags"
+    "name": "Integrilla",
+    "method": "Send text message with cascade system",
+    "method_link": "https://cascade.touch-api.com/message/send"
   },
   {
-    "name": "ManyChat",
-    "method": "Remove tag from page by tag id",
-    "method_link": "https://api.manychat.com/fb/page/removeTag"
-  },
-  {
-    "name": "ManyChat",
-    "method": "Remove tag from page by tag name",
-    "method_link": "https://api.manychat.com/fb/page/removeTagByName"
-  },
-  {
-    "name": "ManyChat",
-    "method": "Search Subscriber by Phone or Email",
-    "method_link": "https://api.manychat.com/fb/subscriber/findBySystemField"
-  }
-]
+    "name": "Integrilla",
+    "method": "Send text message to Whatsapp",
+    "method_link": "https://cascade.touch-api.com/message/send"
+  }]

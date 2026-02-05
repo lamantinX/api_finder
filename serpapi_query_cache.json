@@ -1,0 +1,549 @@
+{
+  "site:developers.hubspot.com \"/docs/api/crm/contacts\"": {
+    "ts": 1770313991.418667,
+    "value": {
+      "service": "HubSpot",
+      "method": "Create Contact",
+      "query": "site:developers.hubspot.com \"/docs/api/crm/contacts\"",
+      "links": [],
+      "total_results": 0,
+      "source": "serpapi"
+    }
+  },
+  "site:api.slack.com \"/methods/chat.postMessage\"": {
+    "ts": 1770313994.0826397,
+    "value": {
+      "service": "Slack",
+      "method": "Post Message",
+      "query": "site:api.slack.com \"/methods/chat.postMessage\"",
+      "links": [
+        {
+          "title": "chat.postMessage method | Slack Developer Docs",
+          "link": "https://api.slack.com/methods/chat.postMessage",
+          "snippet": "This method posts a message to a public channel, private channel, or direct message (DM, or IM) conversation.",
+          "position": 1
+        }
+      ],
+      "total_results": 1,
+      "source": "serpapi"
+    }
+  },
+  "site:developer.todoist.com \"/rest/v2\"": {
+    "ts": 1770313997.9195824,
+    "value": {
+      "service": "Todoist",
+      "method": "Get Tasks",
+      "query": "site:developer.todoist.com \"/rest/v2\"",
+      "links": [
+        {
+          "title": "Overview – REST API Reference | Todoist Developer",
+          "link": "https://developer.todoist.com/rest/v2/",
+          "snippet": "Next, let's add a new task to our project. Again, we are sending a POST request, this time to the tasks endpoint at https://api.todoist.com/rest/v2/tasks . As ...",
+          "position": 1
+        }
+      ],
+      "total_results": 1,
+      "source": "serpapi"
+    }
+  },
+  "site:api2.autopilothq.com \"/v1/contact\"": {
+    "ts": 1770314997.680394,
+    "value": {
+      "service": "Ortto",
+      "method": "Add/Update Contact",
+      "query": "site:api2.autopilothq.com \"/v1/contact\"",
+      "links": [],
+      "total_results": 0,
+      "source": "serpapi"
+    }
+  },
+  "site:api2.autopilothq.com \"contact\" API": {
+    "ts": 1770315002.0804284,
+    "value": {
+      "service": "Ortto",
+      "method": "Add/Update Contact",
+      "query": "site:api2.autopilothq.com \"contact\" API",
+      "links": [],
+      "total_results": 0,
+      "source": "serpapi"
+    }
+  },
+  "site:api.chatarchitect.com \"/whatsappmessage\"": {
+    "ts": 1770315006.8443103,
+    "value": {
+      "service": "ChatArchitect.com for WhatsApp",
+      "method": "Send a Text",
+      "query": "site:api.chatarchitect.com \"/whatsappmessage\"",
+      "links": [],
+      "total_results": 0,
+      "source": "serpapi"
+    }
+  },
+  "site:api.chatarchitect.com \"whatsappmessage\" API": {
+    "ts": 1770315010.4035354,
+    "value": {
+      "service": "ChatArchitect.com for WhatsApp",
+      "method": "Send a Text",
+      "query": "site:api.chatarchitect.com \"whatsappmessage\" API",
+      "links": [],
+      "total_results": 0,
+      "source": "serpapi"
+    }
+  },
+  "site:eyenewton.ru \"/api/v1/json\"": {
+    "ts": 1770315012.899607,
+    "value": {
+      "service": "Eyenewton",
+      "method": "Create Application Request",
+      "query": "site:eyenewton.ru \"/api/v1/json\"",
+      "links": [
+        {
+          "title": "REST API - Ньютон",
+          "link": "https://eyenewton.ru/docs/rest_api.pdf",
+          "snippet": "... api/v1/json Параметры передаются в теле запроса. Формат входных и выходных данных - JSON. Пример запроса: POST /api/v1/json HTTP/1.1. User ...",
+          "position": 1
+        },
+        {
+          "title": "API | Справочный центр Ньютон",
+          "link": "https://eyenewton.ru/help/article/api",
+          "snippet": "Запрос отправляется на url https://eyenewton.ru/api/v1/json. Параметры передаются в теле запроса. Формат входных и выходных данных - JSON.",
+          "position": 2
+        }
+      ],
+      "total_results": 2,
+      "source": "serpapi"
+    }
+  },
+  "site:alphasms.ua \"/api/json.php\"": {
+    "ts": 1770315020.7483099,
+    "value": {
+      "service": "AlphaSMS",
+      "method": "SMS",
+      "query": "site:alphasms.ua \"/api/json.php\"",
+      "links": [
+        {
+          "title": "Статус сообщения",
+          "link": "https://docs.alphasms.ua/ru/api/json/message_status/",
+          "snippet": "Статус сообщения. Пример запроса для получение статуса сообщения. URI: /api/json.php. Все запросы к API отправляются в формате JSON с помощью метода POST.",
+          "position": 1
+        },
+        {
+          "title": "Отправка RCS",
+          "link": "https://docs.alphasms.ua/ru/api/json/rcs/send/",
+          "snippet": "URI: /api/json.php. Все запросы к API отправляются в формате JSON с помощью метода POST. Параметры заголовков​. В запросах обязательно должен быть заголовок ...",
+          "position": 2
+        },
+        {
+          "title": "Отправка SMS",
+          "link": "https://docs.alphasms.ua/ru/api/json/send_sms/",
+          "snippet": "Пример запроса для отправки SMS-сообщения на указанный номер. URI: /api/json.php. Все запросы к API отправляются в формате JSON с помощью метода POST ...",
+          "position": 3
+        },
+        {
+          "title": "Отправка OTP кода",
+          "link": "https://docs.alphasms.ua/ru/api/json/whatsapp/otp/",
+          "snippet": "Пример запроса для отправки одноразового пароля (OTP) через WhatsApp. URI: /api/json.php. Все запросы к API отправляются в формате JSON с помощью метода POST ...",
+          "position": 4
+        },
+        {
+          "title": "Список отправителей",
+          "link": "https://docs.alphasms.ua/ru/api/json/sender/",
+          "snippet": "Пример запроса для получения списка отправителей для отправки сообщений пользователя. URI: /api/json.php. Все запросы к API отправляются в формате JSON с ...",
+          "position": 5
+        }
+      ],
+      "total_results": 5,
+      "source": "serpapi"
+    }
+  },
+  "site:api.manychat.com \"/fb/subscriber/findByName\"": {
+    "ts": 1770315027.7965856,
+    "value": {
+      "service": "ManyChat",
+      "method": "Find subscriber by name",
+      "query": "site:api.manychat.com \"/fb/subscriber/findByName\"",
+      "links": [
+        {
+          "title": "Manychat API",
+          "link": "https://api.manychat.com/",
+          "snippet": "Subscriber · /fb/subscriber/getInfo · /fb/subscriber/findByName · /fb/subscriber/getInfoByUserRef · /fb/subscriber/findByCustomField · /fb/subscriber/ ...",
+          "position": 1
+        }
+      ],
+      "total_results": 1,
+      "source": "serpapi"
+    }
+  },
+  "site:api.manychat.com \"/fb/subscriber/createSubscriber\"": {
+    "ts": 1770315030.5770767,
+    "value": {
+      "service": "ManyChat",
+      "method": "Create subscriber",
+      "query": "site:api.manychat.com \"/fb/subscriber/createSubscriber\"",
+      "links": [
+        {
+          "title": "Manychat API",
+          "link": "https://api.manychat.com/",
+          "snippet": "POST/fb/subscriber/verifyBySignedRequest. POST/fb/subscriber/createSubscriber. Create a Unified subscriber. POST/fb/subscriber/updateSubscriber. Schemas.",
+          "position": 1
+        }
+      ],
+      "total_results": 1,
+      "source": "serpapi"
+    }
+  },
+  "site:api.manychat.com \"/fb/page/getInfo\"": {
+    "ts": 1770315033.4777062,
+    "value": {
+      "service": "ManyChat",
+      "method": "Get page info",
+      "query": "site:api.manychat.com \"/fb/page/getInfo\"",
+      "links": [
+        {
+          "title": "Manychat API",
+          "link": "https://api.manychat.com/",
+          "snippet": "Servers, Authorize Page, GET/fb/page/getInfo, POST/fb/page/createTag, GET/fb/page/getTags, POST/fb/page/removeTag, POST/fb/page/removeTagByName.",
+          "position": 1
+        }
+      ],
+      "total_results": 1,
+      "source": "serpapi"
+    }
+  },
+  "site:api.manychat.com \"/fb/subscriber/addTag\"": {
+    "ts": 1770315035.6953313,
+    "value": {
+      "service": "ManyChat",
+      "method": "Add tag to subscriber by tag id",
+      "query": "site:api.manychat.com \"/fb/subscriber/addTag\"",
+      "links": [
+        {
+          "title": "Manychat API",
+          "link": "https://api.manychat.com/",
+          "snippet": "... findBySystemField. POST/fb/subscriber/addTag. Add tag to subscriber. POST/fb/subscriber/addTagByName. Add tag to subscriber. POST/fb/subscriber/removeTag.",
+          "position": 1
+        }
+      ],
+      "total_results": 1,
+      "source": "serpapi"
+    }
+  },
+  "site:help.ortto.com \"/v1/contact\"": {
+    "ts": 1770317215.1057026,
+    "value": {
+      "service": "Ortto",
+      "method": "Add/Update Contact",
+      "query": "site:help.ortto.com \"/v1/contact\"",
+      "links": [
+        {
+          "title": "Autopilot: Capture a form via API",
+          "link": "https://help.ortto.com/a-449-autopilot-capture-a-form-via-api",
+          "snippet": "Endpoint: https://api2.autopilothq.com/v1/contact. Headers: autopilotapikey = <Your API Key>. Content-Type = application/json. Body: json. Copied. { \"contact ...",
+          "position": 1
+        }
+      ],
+      "total_results": 1,
+      "source": "serpapi"
+    }
+  },
+  "site:hollipedia.t8s.ru \"/Api/V2/EditUserExtraFields\"": {
+    "ts": 1770317217.4603293,
+    "value": {
+      "service": "Hollihop",
+      "method": "Editing custom Lead/Student fields",
+      "query": "site:hollipedia.t8s.ru \"/Api/V2/EditUserExtraFields\"",
+      "links": [
+        {
+          "title": "Hollihop API 2.0",
+          "link": "https://hollipedia.t8s.ru/books/api/page/api-20",
+          "snippet": "... xxxxxxxxxx. 1. $.ajax({. 2. url: \"http://schooldomain.t8s.ru/Api/V2/EditUserExtraFields\",. 3. data: {. 4. authkey: ...,. 5. studentClientId: 34,. 6. fields: [{.",
+          "position": 1
+        }
+      ],
+      "total_results": 1,
+      "source": "serpapi"
+    }
+  },
+  "site:help.mts-link.ru \"/v3/stats/events\"": {
+    "ts": 1770317219.1375945,
+    "value": {
+      "service": "MTS Link",
+      "method": "Upload statistics on webinars",
+      "query": "site:help.mts-link.ru \"/v3/stats/events\"",
+      "links": [
+        {
+          "title": "Выгрузить статистику по мероприятиям",
+          "link": "https://help.mts-link.ru/article/19661",
+          "snippet": "createUser — информация о владельце мероприятия (id, имя/фамилия, email);. ПРИМЕР ЗАПРОСА. url: https://userapi.mts-link.ru/v3/stats/events?from=2019-01-01+00 ...",
+          "position": 1
+        }
+      ],
+      "total_results": 1,
+      "source": "serpapi"
+    }
+  },
+  "site:help.mts-link.ru \"/v3/organization/events/schedule\"": {
+    "ts": 1770317220.6987653,
+    "value": {
+      "service": "MTS Link",
+      "method": "The webinar is completed",
+      "query": "site:help.mts-link.ru \"/v3/organization/events/schedule\"",
+      "links": [
+        {
+          "title": "Получить информацию о мероприятиях",
+          "link": "https://help.mts-link.ru/article/19680",
+          "snippet": "... v3/organization/events/schedule?from=2018-01-01&to=2018-12-31&perPage=10&page=1&status[0]=STOP&name=новый&accessSettings[0][isModerationRequired ...",
+          "position": 1
+        },
+        {
+          "title": "Обновления 10.12.2021",
+          "link": "https://help.mts-link.ru/article/19462",
+          "snippet": "Пользовательский API · https://userapi.webinar.ru/v3/organization/events/schedule · https://userapi.webinar.ru/v3/users/{userID}/events/schedule · https://userapi.",
+          "position": 2
+        }
+      ],
+      "total_results": 2,
+      "source": "serpapi"
+    }
+  },
+  "site:help.mts-link.ru \"/v3/organization/events/schedulehttps\"": {
+    "ts": 1770317222.8320637,
+    "value": {
+      "service": "MTS Link",
+      "method": "The webinar is over. Get participants",
+      "query": "site:help.mts-link.ru \"/v3/organization/events/schedulehttps\"",
+      "links": [],
+      "total_results": 0,
+      "source": "serpapi"
+    }
+  },
+  "site:help.mts-link.ru \"participations\" API": {
+    "ts": 1770317225.3109498,
+    "value": {
+      "service": "MTS Link",
+      "method": "The webinar is over. Get participants",
+      "query": "site:help.mts-link.ru \"participations\" API",
+      "links": [
+        {
+          "title": "API и Webhooks - База знаний - МТС Линк",
+          "link": "https://help.mts-link.ru/category/4157",
+          "snippet": "PUT /participations/update · Выгнать участников с мероприятия. PUT /participations/kick · Удалить участника. POST /participations/delete · Выгрузить статистику ...",
+          "position": 1
+        },
+        {
+          "title": "OAuth интеграции. Документация для разработчиков",
+          "link": "https://help.mts-link.ru/article/21125",
+          "snippet": "Сгенерировать secret с помощью API /v3/partner-applications/{applicationId}/reset-secret ... POST /userapi/eventsessions/{eventSessionId}/participations/remove- ...",
+          "position": 2
+        },
+        {
+          "title": "Сменить роль участникам",
+          "link": "https://help.mts-link.ru/article/19664",
+          "snippet": "Запросом можно поменять роль одному или нескольким пользователям. МЕТОД HTTP. PUT. URL. https://userapi.mts-link.ru/v3/participations/update ...",
+          "position": 3
+        },
+        {
+          "title": "Модерировать участников",
+          "link": "https://help.mts-link.ru/article/19667",
+          "snippet": "Обязательно выполнение запроса для регистрации участников через API на вебинары с премодерацией. ... GET /eventsessions/eventsessionsID/participations; - POST ...",
+          "position": 4
+        },
+        {
+          "title": "Выгрузить список участников мероприятия",
+          "link": "https://help.mts-link.ru/article/19666",
+          "snippet": "Выгрузить список участников мероприятия. GET /eventsessions/{eventsessionID}/participations. Запрос позволяет получить информацию об участниках, ...",
+          "position": 5
+        }
+      ],
+      "total_results": 5,
+      "source": "serpapi"
+    }
+  },
+  "site:help.mts-link.ru \"/v3/events/register\"": {
+    "ts": 1770317231.6181197,
+    "value": {
+      "service": "MTS Link",
+      "method": "Register a participant for a series of events",
+      "query": "site:help.mts-link.ru \"/v3/events/register\"",
+      "links": [],
+      "total_results": 0,
+      "source": "serpapi"
+    }
+  },
+  "site:help.mts-link.ru \"register\" API": {
+    "ts": 1770317237.7719562,
+    "value": {
+      "service": "MTS Link",
+      "method": "Register a participant for a series of events",
+      "query": "site:help.mts-link.ru \"register\" API",
+      "links": [
+        {
+          "title": "API. Зарегистрировать на мероприятие",
+          "link": "https://help.mts-link.ru/article/19671",
+          "snippet": "API. Зарегистрировать на мероприятие. POST /eventsessions/{eventsessionID}/register. Запросом можно регистрировать участника так, словно он регистрируются ...",
+          "position": 1
+        },
+        {
+          "title": "OAuth интеграции. Документация для разработчиков",
+          "link": "https://help.mts-link.ru/article/21125",
+          "snippet": "Сгенерировать secret с помощью API /v3/partner-applications/{applicationId}/reset-secret ... POST /userapi/eventsessions/{eventSessionId}/register, userapi_events ...",
+          "position": 2
+        },
+        {
+          "title": "API и Webhooks - База знаний - МТС Линк",
+          "link": "https://help.mts-link.ru/category/4157",
+          "snippet": "API. Удаление Команды в Чатах. POST /chats/teams/{teamId}/delete · API. Зарегистрировать на мероприятие. POST /eventsessions/{eventsessionID}/register · API.",
+          "position": 3
+        },
+        {
+          "title": "Быстрый старт. Регистрация участника",
+          "link": "https://help.mts-link.ru/article/19617",
+          "snippet": "API и Webhooks ... Один email можно зарегистрировать только один раз. Запрос. url: https://userapi.mts-link.ru/v3/eventsessions/{eventsessionID}/register ...",
+          "position": 4
+        },
+        {
+          "title": "Зарегистрировать нескольких участников",
+          "link": "https://help.mts-link.ru/article/19670",
+          "snippet": "Будет доступно в разделе Люди. isRegistered = true/false. Если true, то делает тоже самое что метод register. ПОЛЯ ОТВЕТА. Массив зарегистрированных ...",
+          "position": 5
+        }
+      ],
+      "total_results": 5,
+      "source": "serpapi"
+    }
+  },
+  "site:chatarchitect.readme.io \"/whatsappmessage\"": {
+    "ts": 1770317240.0594432,
+    "value": {
+      "service": "ChatArchitect.com for WhatsApp",
+      "method": "Send a Text",
+      "query": "site:chatarchitect.readme.io \"/whatsappmessage\"",
+      "links": [],
+      "total_results": 0,
+      "source": "serpapi"
+    }
+  },
+  "site:chatarchitect.readme.io \"whatsappmessage\" API": {
+    "ts": 1770317243.27529,
+    "value": {
+      "service": "ChatArchitect.com for WhatsApp",
+      "method": "Send a Text",
+      "query": "site:chatarchitect.readme.io \"whatsappmessage\" API",
+      "links": [],
+      "total_results": 0,
+      "source": "serpapi"
+    }
+  },
+  "site:developers.activecampaign.com \"/nan\"": {
+    "ts": 1770317245.779812,
+    "value": {
+      "service": "Activecampaign",
+      "method": "New contact (data migration)",
+      "query": "site:developers.activecampaign.com \"/nan\"",
+      "links": [],
+      "total_results": 0,
+      "source": "serpapi"
+    }
+  },
+  "site:developers.activecampaign.com \"nan\" API": {
+    "ts": 1770317248.2328665,
+    "value": {
+      "service": "Activecampaign",
+      "method": "New contact (data migration)",
+      "query": "site:developers.activecampaign.com \"nan\" API",
+      "links": [],
+      "total_results": 0,
+      "source": "serpapi"
+    }
+  },
+  "site:developers.activecampaign.com \"/api/3/contacts\"": {
+    "ts": 1770317251.5721135,
+    "value": {
+      "service": "Activecampaign",
+      "method": "Find contact",
+      "query": "site:developers.activecampaign.com \"/api/3/contacts\"",
+      "links": [
+        {
+          "title": "List, search, and filter contacts",
+          "link": "https://developers.activecampaign.com/reference/list-all-contacts",
+          "snippet": "https://youraccountname.api-us1.com/api/3/contacts. cURL Request ... api/3/contacts?search=null&segmentid=null&status=-1&orders[id]=ASC&orders ...",
+          "position": 1
+        },
+        {
+          "title": "List a contact's activities",
+          "link": "https://developers.activecampaign.com/reference/list-contact-activities",
+          "snippet": "View your contact's recent activity. The activity is generated when a contact is retrieved via /api/3/contacts/[contactID]. This endpoint should be used ...",
+          "position": 2
+        },
+        {
+          "title": "Retrieve a contacts list of geo-ips",
+          "link": "https://developers.activecampaign.com/reference/retrieve-contact-geo-ips",
+          "snippet": "1. curl --request GET \\ ; 2. --url https://youraccountname.api-us1.com/api/3/contacts/id/geoIps \\ ; 3. --header 'accept: application/json'.",
+          "position": 3
+        }
+      ],
+      "total_results": 3,
+      "source": "serpapi"
+    }
+  },
+  "site:developers.activecampaign.com \"/api/3/deals\"": {
+    "ts": 1770317254.600822,
+    "value": {
+      "service": "Activecampaign",
+      "method": "Create a deal",
+      "query": "site:developers.activecampaign.com \"/api/3/deals\"",
+      "links": [
+        {
+          "title": "Create a deal",
+          "link": "https://developers.activecampaign.com/reference/create-a-deal-new",
+          "snippet": "1. curl --request POST \\ ; 2. --url https://youraccountname.api-us1.com/api/3/deals \\ ; 3. --header 'accept: application/json' \\ ; 4. --header 'content-type: ...",
+          "position": 1
+        },
+        {
+          "title": "Retrieve a deal",
+          "link": "https://developers.activecampaign.com/reference/retrieve-a-deal",
+          "snippet": "... api/3/deals/46/dealActivities\", \"contact\":/api/3/deals/46/contact\", \"contactDeals\": \"/api/3/deals/46/contactDeals\", \"group\": \"/api/3/deals/46/group ...",
+          "position": 2
+        },
+        {
+          "title": "Move tasks to another task type",
+          "link": "https://developers.activecampaign.com/reference/move-deal-tasks-to-another-deal-task-type",
+          "snippet": "... api/3/deals/1/activities\", \"contact\": \"/api/3/deals/1/contact\", \"contactDeals\": \"/api/3/deals/1/contactDeals\", \"group\": \"/api/3/deals/1/group\", \"nextTask ...",
+          "position": 3
+        }
+      ],
+      "total_results": 3,
+      "source": "serpapi"
+    }
+  },
+  "site:alphasms.net \"/api/json.php\"": {
+    "ts": 1770317261.671925,
+    "value": {
+      "service": "AlphaSMS",
+      "method": "SMS",
+      "query": "site:alphasms.net \"/api/json.php\"",
+      "links": [
+        {
+          "title": "Send SMS",
+          "link": "https://docs.alphasms.net/api/json/send_sms",
+          "snippet": "Example of request to send SMS message to the specified number. URI: /api/json.php. All requests to API are sent in JSON format using the POST method. Header ...",
+          "position": 1
+        },
+        {
+          "title": "Send Viber message with text",
+          "link": "https://docs.alphasms.net/api/json/viber/text",
+          "snippet": "Example of request to send Viber message with text to the specified number. URI: /api/json.php. All requests to API are sent in JSON format using the POST ...",
+          "position": 2
+        },
+        {
+          "title": "Send Viber with resending by SMS",
+          "link": "https://docs.alphasms.net/api/json/viber/resending_sms/",
+          "snippet": "Example of request to send Viber message with text, image, button and resend the message by SMS in case of failure to deliver. URI: /api/json.php. All ...",
+          "position": 3
+        }
+      ],
+      "total_results": 3,
+      "source": "serpapi"
+    }
+  }
+}

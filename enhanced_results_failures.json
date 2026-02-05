@@ -1,1 +1,254 @@
-[]
+[
+  {
+    "service": "Planfact",
+    "method": "Find operation",
+    "method_link": "https://api.planfact.io/api/v1/operations",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Planfact",
+    "method": "Edit invoice",
+    "method_link": "https://api.planfact.io/api/v1/invoices/income/{{data.invoiceId}}",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Planfact",
+    "method": "Bind an operation to invoice",
+    "method_link": "https://api.planfact.io/api/v1/invoices/bind",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Planfact",
+    "method": "Create Project",
+    "method_link": "https://api.planfact.io/api/v1/projects",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Planfact",
+    "method": "Update Project",
+    "method_link": "https://api.planfact.io/api/v1/projects/{{data.projectId}}",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Planfact",
+    "method": "Find project",
+    "method_link": "https://api.planfact.io/api/v1/projects",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Planfact",
+    "method": "Creating a deal (Sale)",
+    "method_link": "https://api.planfact.io/api/v1/deals/selling",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Planfact",
+    "method": "Update the deal (Sales)",
+    "method_link": "https://api.planfact.io/api/v1/deals/selling/{{data.dealId}}",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Planfact",
+    "method": "Search for a deal by ID ",
+    "method_link": "https://api.planfact.io/api/v1/deals/{{data.dealId}}",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Planfact",
+    "method": "Search for a deal",
+    "method_link": "https://api.planfact.io/api/v1/deals",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Planfact",
+    "method": "Creating a new company",
+    "method_link": "https://api.planfact.io/api/v1/companies",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Planfact",
+    "method": "Company Search",
+    "method_link": "https://api.planfact.io/api/v1/companies",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Planfact",
+    "method": "New company account",
+    "method_link": "https://api.planfact.io/api/v1/accounts",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Planfact",
+    "method": "Update company account",
+    "method_link": "https://api.planfact.io/api/v1/accounts/{{data.accountId}}",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Planfact",
+    "method": "Company Account Search",
+    "method_link": "https://api.planfact.io/api/v1/accounts",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Zoom",
+    "method": "Create meeting",
+    "method_link": "https://api.zoom.us/v2/users/me/meetings",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Zoom",
+    "method": "Add meeting registrant",
+    "method_link": "https://api.zoom.us/v2/meetings/{{data.meetingId}}/registrants",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Zoom",
+    "method": "Add webinar registrant",
+    "method_link": "https://api.zoom.us/v2/webinars/{{data.webinarId}}/registrants",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Zoom",
+    "method": "Create webinar",
+    "method_link": "https://api.zoom.us/v2/users/me/webinars",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "New invoice",
+    "method_link": "https://restapi.moedelo.org/accounting/api/v1/sales/bill",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "New counterparty",
+    "method_link": "https://restapi.moedelo.org/kontragents/api/v1/kontragent",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Find counterparty",
+    "method_link": "https://restapi.moedelo.org/kontragents/api/v1/kontragent",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "New counterparty for TIN",
+    "method_link": "https://restapi.moedelo.org/kontragents/api/v1/kontragent/inn",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "New invoice",
+    "method_link": "https://restapi.moedelo.org/accounting/api/v1/sales/bill",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Find a product",
+    "method_link": "https://restapi.moedelo.org/stock/api/v1/good",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Create supplier order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/SupplierOrders",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Find supplier order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/SupplierOrders/{{data.orderId}}",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Edit supplier order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/SupplierOrders/{{data.orderId}}",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Create order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/CustomerOrders",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Update order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/CustomerOrders/{{data.orderId}}",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Find order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/CustomerOrders/{{data.orderId}}",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Create UPD",
+    "method_link": "https://restapi.moedelo.org/docs/api/v1/Sales/Upd",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Search UPD",
+    "method_link": "https://restapi.moedelo.org/upds/api/v1/Sales/GetByCriteria",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "New invoice",
+    "method_link": "https://restapi.moedelo.org/accounting/api/v1/sales/bill",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "New counterparty",
+    "method_link": "https://restapi.moedelo.org/kontragents/api/v1/kontragent",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Find counterparty",
+    "method_link": "https://restapi.moedelo.org/kontragents/api/v1/kontragent",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "New counterparty for TIN",
+    "method_link": "https://restapi.moedelo.org/kontragents/api/v1/kontragent/inn",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "New invoice",
+    "method_link": "https://restapi.moedelo.org/accounting/api/v1/sales/bill",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Find a product",
+    "method_link": "https://restapi.moedelo.org/stock/api/v1/good",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Create supplier order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/SupplierOrders",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Find supplier order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/SupplierOrders/{{data.orderId}}",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  },
+  {
+    "service": "Moe delo",
+    "method": "Edit supplier order",
+    "method_link": "https://restapi.moedelo.org/stockorders/api/v1/SupplierOrders/{{data.orderId}}",
+    "reason": "Документация не найдена ни через OpenAPI, ни через SerpAPI (все стратегии)"
+  }
+]

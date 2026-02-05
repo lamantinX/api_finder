@@ -1,0 +1,97 @@
+2026-01-19 14:40:34,766 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-19 14:40:34,766 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini...
+2026-01-19 14:40:34,766 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:40:34,996 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 403 Forbidden"
+2026-01-19 14:40:34,997 - ERROR - ❌ [HubSpot] Ошибка при поиске через Gemini: 403 Forbidden. {'message': '<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">\n  <title>Error 403 (Forbidden)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>403.</b> <ins>That’s an error.</ins>\n  <p>Your client does not have permission to get URL <code>/v1beta/models/gemini-1.5-flash:generateContent</code> from this server.  <ins>That’s all we know.</ins>\n', 'status': 'Forbidden'}
+2026-01-19 14:40:35,000 - ERROR - ❌ [HubSpot] НЕУДАЧА: Корень документации не найден
+2026-01-19 14:40:35,032 - INFO - 🚀 Начинаем поиск корней документации для 3 сервисов через Gemini Simple
+2026-01-19 14:40:35,033 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-19 14:40:35,033 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini...
+2026-01-19 14:40:35,036 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:40:35,264 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 403 Forbidden"
+2026-01-19 14:40:35,264 - ERROR - ❌ [HubSpot] Ошибка при поиске через Gemini: 403 Forbidden. {'message': '<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">\n  <title>Error 403 (Forbidden)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>403.</b> <ins>That’s an error.</ins>\n  <p>Your client does not have permission to get URL <code>/v1beta/models/gemini-1.5-flash:generateContent</code> from this server.  <ins>That’s all we know.</ins>\n', 'status': 'Forbidden'}
+2026-01-19 14:40:35,266 - ERROR - ❌ [HubSpot] НЕУДАЧА: Корень документации не найден
+2026-01-19 14:40:35,266 - ERROR - ❌ [HubSpot] Корень документации не найден
+2026-01-19 14:40:35,266 - INFO - 🚀 [Slack] Начинаем поиск корня документации
+2026-01-19 14:40:35,267 - INFO - 🔍 [Slack] Поиск корня документации через Gemini...
+2026-01-19 14:40:35,267 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:40:35,502 - ERROR - ❌ [Slack] Ошибка при поиске через Gemini: Server disconnected without sending a response.
+2026-01-19 14:40:35,502 - ERROR - ❌ [Slack] НЕУДАЧА: Корень документации не найден
+2026-01-19 14:40:35,503 - ERROR - ❌ [Slack] Корень документации не найден
+2026-01-19 14:40:35,503 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-19 14:40:35,503 - INFO - 🔍 [Stripe] Поиск корня документации через Gemini...
+2026-01-19 14:40:35,503 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:40:35,737 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 403 Forbidden"
+2026-01-19 14:40:35,739 - ERROR - ❌ [Stripe] Ошибка при поиске через Gemini: 403 Forbidden. {'message': '<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">\n  <title>Error 403 (Forbidden)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>403.</b> <ins>That’s an error.</ins>\n  <p>Your client does not have permission to get URL <code>/v1beta/models/gemini-1.5-flash:generateContent</code> from this server.  <ins>That’s all we know.</ins>\n', 'status': 'Forbidden'}
+2026-01-19 14:40:35,740 - ERROR - ❌ [Stripe] НЕУДАЧА: Корень документации не найден
+2026-01-19 14:40:35,740 - ERROR - ❌ [Stripe] Корень документации не найден
+2026-01-19 14:40:35,740 - INFO - 
+============================================================
+2026-01-19 14:40:35,740 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (GEMINI SIMPLE)
+2026-01-19 14:40:35,741 - INFO - ============================================================
+2026-01-19 14:40:35,741 - INFO - ✅ Найдено корней документации: 0 из 3
+2026-01-19 14:40:35,741 - INFO - ❌ Не найдено: 3 из 3
+2026-01-19 14:40:35,741 - INFO - 📈 Процент успеха: 0.0%
+2026-01-19 14:40:35,741 - INFO - 
+❌ Сервисы без найденной документации:
+2026-01-19 14:40:35,741 - INFO -    - HubSpot
+2026-01-19 14:40:35,741 - INFO -    - Slack
+2026-01-19 14:40:35,741 - INFO -    - Stripe
+2026-01-19 14:40:35,742 - INFO - 💾 Результаты сохранены в test_gemini_simple_results.json
+2026-01-19 14:40:35,771 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-19 14:40:35,772 - INFO - 🔍 [Stripe] Поиск корня документации через Gemini...
+2026-01-19 14:40:35,772 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:40:36,012 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 403 Forbidden"
+2026-01-19 14:40:36,013 - ERROR - ❌ [Stripe] Ошибка при поиске через Gemini: 403 Forbidden. {'message': '<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">\n  <title>Error 403 (Forbidden)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>403.</b> <ins>That’s an error.</ins>\n  <p>Your client does not have permission to get URL <code>/v1beta/models/gemini-1.5-flash:generateContent</code> from this server.  <ins>That’s all we know.</ins>\n', 'status': 'Forbidden'}
+2026-01-19 14:40:36,014 - ERROR - ❌ [Stripe] НЕУДАЧА: Корень документации не найден
+2026-01-19 14:40:36,014 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-19 14:40:36,014 - INFO - 🔍 [Stripe] Поиск корня документации через Gemini...
+2026-01-19 14:40:36,015 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-19 14:40:36,238 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 403 Forbidden"
+2026-01-19 14:40:36,239 - ERROR - ❌ [Stripe] Ошибка при поиске через Gemini: 403 Forbidden. {'message': '<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content="initial-scale=1, minimum-scale=1, width=device-width">\n  <title>Error 403 (Forbidden)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>403.</b> <ins>That’s an error.</ins>\n  <p>Your client does not have permission to get URL <code>/v1beta/models/gemini-1.5-flash:generateContent</code> from this server.  <ins>That’s all we know.</ins>\n', 'status': 'Forbidden'}
+2026-01-19 14:40:36,239 - ERROR - ❌ [Stripe] НЕУДАЧА: Корень документации не найден
+2026-01-20 14:01:49,170 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-20 14:01:49,172 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini...
+2026-01-20 14:01:49,173 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:01:51,987 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:01:51,988 - INFO - ✅ [HubSpot] Найден корень документации: https://developers.hubspot.com/docs/api/overview
+2026-01-20 14:01:51,989 - INFO - ✅ [HubSpot] УСПЕХ: {'service': 'HubSpot', 'doc_root_url': 'https://developers.hubspot.com/docs/api/overview', 'type': 'documentation_root', 'source': 'gemini_simple', 'description': 'Корень документации для HubSpot API'}
+2026-01-20 14:01:52,022 - INFO - 🚀 Начинаем поиск корней документации для 3 сервисов через Gemini Simple
+2026-01-20 14:01:52,022 - INFO - 🚀 [HubSpot] Начинаем поиск корня документации
+2026-01-20 14:01:52,022 - INFO - 🔍 [HubSpot] Поиск корня документации через Gemini...
+2026-01-20 14:01:52,023 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:01:55,687 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:01:55,688 - INFO - ✅ [HubSpot] Найден корень документации: https://developers.hubspot.com
+2026-01-20 14:01:55,688 - INFO - ✅ [HubSpot] УСПЕХ: {'service': 'HubSpot', 'doc_root_url': 'https://developers.hubspot.com', 'type': 'documentation_root', 'source': 'gemini_simple', 'description': 'Корень документации для HubSpot API'}
+2026-01-20 14:01:55,689 - INFO - ✅ [HubSpot] Корень документации найден
+2026-01-20 14:01:55,689 - INFO - 🚀 [Slack] Начинаем поиск корня документации
+2026-01-20 14:01:55,689 - INFO - 🔍 [Slack] Поиск корня документации через Gemini...
+2026-01-20 14:01:55,689 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:01:57,427 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:01:57,428 - INFO - ✅ [Slack] Найден корень документации: https://api.slack.com
+2026-01-20 14:01:57,429 - INFO - ✅ [Slack] УСПЕХ: {'service': 'Slack', 'doc_root_url': 'https://api.slack.com', 'type': 'documentation_root', 'source': 'gemini_simple', 'description': 'Корень документации для Slack API'}
+2026-01-20 14:01:57,429 - INFO - ✅ [Slack] Корень документации найден
+2026-01-20 14:01:57,429 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-20 14:01:57,429 - INFO - 🔍 [Stripe] Поиск корня документации через Gemini...
+2026-01-20 14:01:57,430 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:01:59,778 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:01:59,779 - INFO - ✅ [Stripe] Найден корень документации: https://docs.stripe.com/api
+2026-01-20 14:01:59,779 - INFO - ✅ [Stripe] УСПЕХ: {'service': 'Stripe', 'doc_root_url': 'https://docs.stripe.com/api', 'type': 'documentation_root', 'source': 'gemini_simple', 'description': 'Корень документации для Stripe API'}
+2026-01-20 14:01:59,780 - INFO - ✅ [Stripe] Корень документации найден
+2026-01-20 14:01:59,780 - INFO - 
+============================================================
+2026-01-20 14:01:59,780 - INFO - 📊 ИТОГОВЫЙ ОТЧЕТ (GEMINI SIMPLE)
+2026-01-20 14:01:59,780 - INFO - ============================================================
+2026-01-20 14:01:59,780 - INFO - ✅ Найдено корней документации: 3 из 3
+2026-01-20 14:01:59,780 - INFO - ❌ Не найдено: 0 из 3
+2026-01-20 14:01:59,780 - INFO - 📈 Процент успеха: 100.0%
+2026-01-20 14:01:59,781 - INFO - 💾 Результаты сохранены в test_gemini_simple_results.json
+2026-01-20 14:01:59,813 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-20 14:01:59,813 - INFO - 🔍 [Stripe] Поиск корня документации через Gemini...
+2026-01-20 14:01:59,813 - INFO - AFC is enabled with max remote calls: 10.
+2026-01-20 14:02:02,213 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-01-20 14:02:02,214 - INFO - ✅ [Stripe] Найден корень документации: https://docs.stripe.com/api
+2026-01-20 14:02:02,214 - INFO - ✅ [Stripe] УСПЕХ: {'service': 'Stripe', 'doc_root_url': 'https://docs.stripe.com/api', 'type': 'documentation_root', 'source': 'gemini_simple', 'description': 'Корень документации для Stripe API'}
+2026-01-20 14:02:02,215 - INFO - 🚀 [Stripe] Начинаем поиск корня документации
+2026-01-20 14:02:02,215 - INFO - 🔍 [Stripe] Найдено в кэше: https://docs.stripe.com/api
+2026-01-20 14:02:02,215 - INFO - ✅ [Stripe] УСПЕХ: {'service': 'Stripe', 'doc_root_url': 'https://docs.stripe.com/api', 'type': 'documentation_root', 'source': 'gemini_simple', 'description': 'Корень документации для Stripe API'}

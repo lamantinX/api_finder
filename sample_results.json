@@ -1,0 +1,565 @@
+{
+  "summary": {
+    "total_methods": 33,
+    "processed_methods": 33,
+    "found_methods": 17,
+    "failed_methods": 16,
+    "success_rate": 51.515151515151516
+  },
+  "results": [
+    {
+      "service": "Zoom",
+      "method": "Create webinar",
+      "best_link": {
+        "title": "Zoom Meeting API",
+        "link": "https://developers.zoom.us/docs/api/rest/reference/zoom-api/methods/",
+        "snippet": "Create webinar's invite links. delete. /live_webinars/{webinarId}/chat/messages/{messageId}. Delete a live webinar message. delete. /webinars/{webinarId}.",
+        "position": 1
+      },
+      "score": 29,
+      "all_links": [
+        {
+          "title": "Zoom Meeting API",
+          "link": "https://developers.zoom.us/docs/api/rest/reference/zoom-api/methods/",
+          "snippet": "Create webinar's invite links. delete. /live_webinars/{webinarId}/chat/messages/{messageId}. Delete a live webinar message. delete. /webinars/{webinarId}.",
+          "position": 1
+        },
+        {
+          "title": "Granular scopes - Integrations",
+          "link": "https://developers.zoom.us/docs/integrations/oauth-scopes-granular/",
+          "snippet": "API endpoint, granular scope. Get a meeting or webinar recording's analytics ... Create webinar's invite links, webinar:write:invite_links webinar:write ...",
+          "position": 2
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "Integrilla",
+      "method": "Send text message with cascade system",
+      "best_link": {
+        "title": "Touch Api Integration",
+        "link": "https://touch-api.com/en",
+        "snippet": "Touch API - modern and reliable solution designed to simplify sending and receiving messages from WhatsApp or Telegram.",
+        "position": 1
+      },
+      "score": 9,
+      "all_links": [
+        {
+          "title": "Touch Api Integration",
+          "link": "https://touch-api.com/en",
+          "snippet": "Touch API - modern and reliable solution designed to simplify sending and receiving messages from WhatsApp or Telegram.",
+          "position": 1
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "Smsdigital",
+      "method": "Send SMS",
+      "best_link": {
+        "title": "Direct API: General Info",
+        "link": "https://api-eng.docs.direct.i-dgtl.ru/",
+        "snippet": "The Direct API service is designed to send messages via various communication channels under the HTTP protocol. The following channels are ...",
+        "position": 1
+      },
+      "score": 9,
+      "all_links": [
+        {
+          "title": "Direct API: General Info",
+          "link": "https://api-eng.docs.direct.i-dgtl.ru/",
+          "snippet": "The Direct API service is designed to send messages via various communication channels under the HTTP protocol. The following channels are ...",
+          "position": 1
+        },
+        {
+          "title": "Как запустить Telegram-рассылки в сервисе i-digital direct",
+          "link": "https://i-dgtl.ru/kompaniya/blog/kak-zapustit-telegram-rassylki-v-servise-i-digital-direct/",
+          "snippet": "В статье вы узнаете, как отправить телеграм-рассылку через бота, как подготовить тексты для рассылок и как поздать бота и подключить его в ...",
+          "position": 2
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "Livesklad",
+      "method": "New order",
+      "best_link": {
+        "title": "Заказы - Документация REST API",
+        "link": "https://developer.livesklad.com/api/order",
+        "snippet": "GET https://api.livesklad.com/shops/{id}/orders. Возвращает массив заказов для мастерской. Для получения списка заказов у API должен быть ...",
+        "position": 1
+      },
+      "score": 34,
+      "all_links": [
+        {
+          "title": "Заказы - Документация REST API",
+          "link": "https://developer.livesklad.com/api/order",
+          "snippet": "GET https://api.livesklad.com/shops/{id}/orders. Возвращает массив заказов для мастерской. Для получения списка заказов у API должен быть ...",
+          "position": 1
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "Livesklad",
+      "method": "New order",
+      "best_link": {
+        "title": "Заказы - Документация REST API",
+        "link": "https://developer.livesklad.com/api/order",
+        "snippet": "GET https://api.livesklad.com/shops/{id}/orders. Возвращает массив заказов для мастерской. Для получения списка заказов у API должен быть ...",
+        "position": 1
+      },
+      "score": 34,
+      "all_links": [
+        {
+          "title": "Заказы - Документация REST API",
+          "link": "https://developer.livesklad.com/api/order",
+          "snippet": "GET https://api.livesklad.com/shops/{id}/orders. Возвращает массив заказов для мастерской. Для получения списка заказов у API должен быть ...",
+          "position": 1
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "Zoom",
+      "method": "Add meeting registrant",
+      "best_link": {
+        "title": "Meeting SDK - web - client view",
+        "link": "https://developers.zoom.us/docs/meeting-sdk/web/client-view/meetings/",
+        "snippet": "To get a registrant's token and join the meeting. Call Add meeting registrant, List meeting registrants, or Update registrant's status. Get the ...",
+        "position": 1
+      },
+      "score": 44,
+      "all_links": [
+        {
+          "title": "Meeting SDK - web - client view",
+          "link": "https://developers.zoom.us/docs/meeting-sdk/web/client-view/meetings/",
+          "snippet": "To get a registrant's token and join the meeting. Call Add meeting registrant, List meeting registrants, or Update registrant's status. Get the ...",
+          "position": 1
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "Todoist",
+      "method": "Create a new comment to project",
+      "best_link": {
+        "title": "Todoist API",
+        "link": "https://developer.todoist.com/api/v1/",
+        "snippet": "Comments. Create Comment. Creates a new comment on a project or task and returns it. Exactly one of task_id or project_id arguments is required. Providing ...",
+        "position": 2
+      },
+      "score": 33,
+      "all_links": [
+        {
+          "title": "Overview – REST API Reference | Todoist Developer",
+          "link": "https://developer.todoist.com/rest/v2/",
+          "snippet": "Creates a new comment on a project or task and returns it as a JSON object. Note that one of task_id or project_id arguments is required. A successful response ...",
+          "position": 1
+        },
+        {
+          "title": "Todoist API",
+          "link": "https://developer.todoist.com/api/v1/",
+          "snippet": "Comments. Create Comment. Creates a new comment on a project or task and returns it. Exactly one of task_id or project_id arguments is required. Providing ...",
+          "position": 2
+        },
+        {
+          "title": "Overview – Sync API Reference | Todoist Developer",
+          "link": "https://developer.todoist.com/sync/v9/",
+          "snippet": "In this tutorial, we'll show you how to leverage the Sync API for common tasks you'll likely encounter when developing on top of Todoist.",
+          "position": 3
+        },
+        {
+          "title": "Introduction – UI Extensions",
+          "link": "https://developer.todoist.com/ui-extensions",
+          "snippet": "Select \"Context menu\" as the \"Extension type\" (and \"Project\" as the \"Context type\"); Point \"Data exchange endpoint URL\" to your service URL followed by /process ...",
+          "position": 4
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "Integrilla",
+      "method": "Send text message to SMS",
+      "best_link": {
+        "title": "Touch Api Integration",
+        "link": "https://touch-api.com/en",
+        "snippet": "Touch API - modern and reliable solution designed to simplify sending and receiving messages from WhatsApp or Telegram.",
+        "position": 1
+      },
+      "score": 24,
+      "all_links": [
+        {
+          "title": "Touch Api Integration",
+          "link": "https://touch-api.com/en",
+          "snippet": "Touch API - modern and reliable solution designed to simplify sending and receiving messages from WhatsApp or Telegram.",
+          "position": 1
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "Todoist",
+      "method": "Create a new comment to task",
+      "best_link": {
+        "title": "Todoist API",
+        "link": "https://developer.todoist.com/api/v1/",
+        "snippet": "Comments. Create Comment. Creates a new comment on a project or task and returns it. Exactly one of task_id or project_id arguments is required. Providing ...",
+        "position": 4
+      },
+      "score": 31,
+      "all_links": [
+        {
+          "title": "Overview – REST API Reference | Todoist Developer",
+          "link": "https://developer.todoist.com/rest/v2/",
+          "snippet": "Creates a new comment on a project or task and returns it as a JSON object. Note that one of task_id or project_id arguments is required. A successful response ...",
+          "position": 1
+        },
+        {
+          "title": "Overview – REST API Reference | Todoist Developer",
+          "link": "https://developer.todoist.com/rest/v1/",
+          "snippet": "Creates a new comment on a project or task and returns it as a JSON object. Note that one of task_id or project_id arguments is required. A successful response ...",
+          "position": 2
+        },
+        {
+          "title": "Overview – Sync API Reference | Todoist Developer",
+          "link": "https://developer.todoist.com/sync/v9/",
+          "snippet": "Let's create a new task, add a new comment, and set a reminder based on its due date. We use the sync call, and then specify the following arguments: The ...",
+          "position": 3
+        },
+        {
+          "title": "Todoist API",
+          "link": "https://developer.todoist.com/api/v1/",
+          "snippet": "Comments. Create Comment. Creates a new comment on a project or task and returns it. Exactly one of task_id or project_id arguments is required. Providing ...",
+          "position": 4
+        },
+        {
+          "title": "Introduction – UI Extensions",
+          "link": "https://developer.todoist.com/ui-extensions",
+          "snippet": "Developers can specify if their composer extension should appear in the composer extension menu of either a task or comment when creating a new Adding a UI ...",
+          "position": 5
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "Integrilla",
+      "method": "Send text message to Whatsapp",
+      "best_link": {
+        "title": "Touch Api Integration",
+        "link": "https://touch-api.com/en",
+        "snippet": "Touch API - modern and reliable solution designed to simplify sending and receiving messages from WhatsApp or Telegram.",
+        "position": 1
+      },
+      "score": 24,
+      "all_links": [
+        {
+          "title": "Touch Api Integration",
+          "link": "https://touch-api.com/en",
+          "snippet": "Touch API - modern and reliable solution designed to simplify sending and receiving messages from WhatsApp or Telegram.",
+          "position": 1
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "SIGNL4",
+      "method": "Resolve alert",
+      "best_link": {
+        "title": "SIGNL4 Inbound Webhook API Documenation",
+        "link": "https://connect.signl4.com/webhook/docs/index.html",
+        "snippet": "The SIGNL4 webhook allows you to send events to your SIGNL4 team from external systems or applications. The base URL of the webhook is https://connect.signl4. ...",
+        "position": 1
+      },
+      "score": 19,
+      "all_links": [
+        {
+          "title": "SIGNL4 Inbound Webhook API Documenation",
+          "link": "https://connect.signl4.com/webhook/docs/index.html",
+          "snippet": "The SIGNL4 webhook allows you to send events to your SIGNL4 team from external systems or applications. The base URL of the webhook is https://connect.signl4. ...",
+          "position": 1
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "SIGNL4",
+      "method": "Send alert",
+      "best_link": {
+        "title": "SIGNL4 API Documenation",
+        "link": "https://connect.signl4.com/api/docs/index.html?urls.primaryName=SIGNL4%20API%20V2",
+        "snippet": "Create and execute templates for sending manual alerts to users. Users. Provides management for team members in a SIGNL4 team. Webhooks. Provides management ...",
+        "position": 1
+      },
+      "score": 19,
+      "all_links": [
+        {
+          "title": "SIGNL4 API Documenation",
+          "link": "https://connect.signl4.com/api/docs/index.html?urls.primaryName=SIGNL4%20API%20V2",
+          "snippet": "Create and execute templates for sending manual alerts to users. Users. Provides management for team members in a SIGNL4 team. Webhooks. Provides management ...",
+          "position": 1
+        },
+        {
+          "title": "SIGNL4 Inbound Webhook API Documenation",
+          "link": "https://connect.signl4.com/webhook/docs/index.html",
+          "snippet": "The SIGNL4 webhook allows you to send events to your SIGNL4 team from external systems or applications. The base URL of the webhook is https://connect.signl4. ...",
+          "position": 2
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "Todoist",
+      "method": "Reopen a task",
+      "best_link": {
+        "title": "Overview – REST API Reference | Todoist Developer",
+        "link": "https://developer.todoist.com/rest/v2/",
+        "snippet": "This time we add the id of the task to the url of the tasks endpoint ... Reopen a task. Reopen a task: $ curl -X POST \"https://api.todoist.com/rest/v2 ...",
+        "position": 1
+      },
+      "score": 14,
+      "all_links": [
+        {
+          "title": "Overview – REST API Reference | Todoist Developer",
+          "link": "https://developer.todoist.com/rest/v2/",
+          "snippet": "This time we add the id of the task to the url of the tasks endpoint ... Reopen a task. Reopen a task: $ curl -X POST \"https://api.todoist.com/rest/v2 ...",
+          "position": 1
+        },
+        {
+          "title": "Overview – REST API Reference | Todoist Developer",
+          "link": "https://developer.todoist.com/rest/v1/",
+          "snippet": "Reopen a task. Reopen a task: $ curl -X POST \"https://api.todoist.com/rest/v1/tasks/2995104339/reopen\" \\ -H \"Authorization: Bearer $token\". from ...",
+          "position": 2
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "Zoom",
+      "method": "Add webinar registrant",
+      "best_link": {
+        "title": "Zoom Meeting API",
+        "link": "https://developers.zoom.us/docs/api/rest/reference/zoom-api/methods/",
+        "snippet": "The Zoom Meeting APIs allow developers to interface with Zoom Meetings and Webinars programmatically.",
+        "position": 1
+      },
+      "score": 19,
+      "all_links": [
+        {
+          "title": "Zoom Meeting API",
+          "link": "https://developers.zoom.us/docs/api/rest/reference/zoom-api/methods/",
+          "snippet": "The Zoom Meeting APIs allow developers to interface with Zoom Meetings and Webinars programmatically.",
+          "position": 1
+        },
+        {
+          "title": "Zoom Webinars Plus & Events API",
+          "link": "https://developers.zoom.us/docs/api/rest/zoom-events-api/",
+          "snippet": "Endpoints: GET/v2/zoom_events/events/{eventId}/registrants endpoint, which allows you to access registrant information, like names and email addresses. This ...",
+          "position": 2
+        },
+        {
+          "title": "How to register users for Zoom Events: understanding API ...",
+          "link": "https://developers.zoom.us/blog/zoom-events-registering-users/",
+          "snippet": "Create a Ticket for the User: Use the POST /zoom_events/events/{eventId}/tickets endpoint, passing the user's email address and the ticket type ...",
+          "position": 3
+        },
+        {
+          "title": "Meetings APIs",
+          "link": "https://developers.zoom.us/docs/api/meetings/",
+          "snippet": "The Zoom Meeting APIs allow developers to interface with Zoom Meetings and Webinars programmatically.",
+          "position": 4
+        },
+        {
+          "title": "Getting started with Webinars Plus & Events API",
+          "link": "https://developers.zoom.us/docs/events/api-guides/getting-started/?ampDeviceId=55d75618-383a-47cc-b1fe-646ce9fdb36e&ampSessionId=1768348800530",
+          "snippet": "Set up OAuth authentication for the Webinars Plus & Events API. · Choose the right event type for your use case single-session, multi-session, or recurring.",
+          "position": 5
+        },
+        {
+          "title": "API Reference",
+          "link": "https://developers.zoom.us/docs/api/",
+          "snippet": "To make API requests to Zoom, start by obtaining an access token through OAuth or server-to-server authentication. Send HTTP requests to the base URL ...",
+          "position": 6
+        },
+        {
+          "title": "Zoom User API",
+          "link": "https://developers.zoom.us/docs/api/rest/reference/user/methods/",
+          "snippet": "The User APIs allow developers to programatically access data related to users, groups, and contact groups.",
+          "position": 7
+        },
+        {
+          "title": "Using Zoom APIs",
+          "link": "https://developers.zoom.us/docs/api/using-zoom-apis/",
+          "snippet": "This process is provisioned by Zoom via the Authorization URL. When a user tries to add your app, the user is directed to the Zoom API authorization endpoint.",
+          "position": 8
+        },
+        {
+          "title": "Granular scopes - Integrations",
+          "link": "https://developers.zoom.us/docs/integrations/oauth-scopes-granular/",
+          "snippet": "Add a webinar registrant, webinar:write:registrant webinar:write:registrant:admin. Add a webinar registrant, webinar:write:registrant:master. Get webinar ...",
+          "position": 9
+        },
+        {
+          "title": "Announcements",
+          "link": "https://developers.zoom.us/docs/platform/announcements/",
+          "snippet": "On the Feature page for the Marketplace app, enable Event Subscription and add the Event notification endpoint URL to send the webhooks. Click Add events and ...",
+          "position": 10
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "Todoist",
+      "method": "Deleting a project",
+      "best_link": {
+        "title": "Overview – REST API Reference | Todoist Developer",
+        "link": "https://developer.todoist.com/rest/v2/",
+        "snippet": "Deleting a project. Sending the request: $ curl -X DELETE \"https://api.todoist.com/rest/v2/projects/2203306141\" \\ -H \"X-Request-Id: $(uuidgen)\" \\ -H ...",
+        "position": 1
+      },
+      "score": 14,
+      "all_links": [
+        {
+          "title": "Overview – REST API Reference | Todoist Developer",
+          "link": "https://developer.todoist.com/rest/v2/",
+          "snippet": "Deleting a project. Sending the request: $ curl -X DELETE \"https://api.todoist.com/rest/v2/projects/2203306141\" \\ -H \"X-Request-Id: $(uuidgen)\" \\ -H ...",
+          "position": 1
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "Todoist",
+      "method": "Edit comment",
+      "best_link": {
+        "title": "Todoist API",
+        "link": "https://developer.todoist.com/api/v1/",
+        "snippet": "In this section we will provide an overview of the API we offer and cover some common topics for application development using them.",
+        "position": 2
+      },
+      "score": 18,
+      "all_links": [
+        {
+          "title": "Overview – REST API Reference | Todoist Developer",
+          "link": "https://developer.todoist.com/rest/v2/",
+          "snippet": "The comment update endpoint returns the updated object instead of an empty response. Labels. The id attribute is now a string (was previously a number). The ...",
+          "position": 1
+        },
+        {
+          "title": "Todoist API",
+          "link": "https://developer.todoist.com/api/v1/",
+          "snippet": "In this section we will provide an overview of the API we offer and cover some common topics for application development using them.",
+          "position": 2
+        }
+      ],
+      "source": "serpapi_filtered"
+    },
+    {
+      "service": "Zoom",
+      "method": "Create meeting",
+      "best_link": {
+        "title": "Using Zoom APIs",
+        "link": "https://developers.zoom.us/docs/api/using-zoom-apis/",
+        "snippet": "When Zoom creates a meeting using your PMI, it creates a unique meeting ID that you can see in the create meeting response. However, Webhooks events will still ...",
+        "position": 1
+      },
+      "score": 29,
+      "all_links": [
+        {
+          "title": "Using Zoom APIs",
+          "link": "https://developers.zoom.us/docs/api/using-zoom-apis/",
+          "snippet": "When Zoom creates a meeting using your PMI, it creates a unique meeting ID that you can see in the create meeting response. However, Webhooks events will still ...",
+          "position": 1
+        },
+        {
+          "title": "How to register users for Zoom Events: understanding API ...",
+          "link": "https://developers.zoom.us/blog/zoom-events-registering-users/",
+          "snippet": "... create meeting and webinar specific details. If you create a single session, you can set it as a meeting or webinar, but it will reside ...",
+          "position": 2
+        }
+      ],
+      "source": "serpapi_filtered"
+    }
+  ],
+  "failed_methods": [
+    {
+      "service": "Moe delo",
+      "method": "New invoice",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "Livesklad",
+      "method": "New counterparty",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "Moe delo",
+      "method": "New invoice",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "Planfact",
+      "method": "Creating a new company",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "Moe delo",
+      "method": "Edit supplier order",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "Planfact",
+      "method": "Counterparty changed",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "Moe delo",
+      "method": "Find order",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "LocaSMS",
+      "method": "Send SMS(Beta)",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "Planfact",
+      "method": "Update company account",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "Planfact",
+      "method": "Edit outcome operation by ID",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "Livesklad",
+      "method": "Change the order",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "Moe delo",
+      "method": "Search UPD",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "Zenvia",
+      "method": "Send SMS",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "Integrilla",
+      "method": "Send image to WhatsApp",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "Zenvia",
+      "method": "Send WhatsApp",
+      "reason": "no_search_results"
+    },
+    {
+      "service": "Planfact",
+      "method": "New outcome operation",
+      "reason": "no_search_results"
+    }
+  ]
+}
