@@ -1,0 +1,41 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and local runtime data
+*.log
+*.sqlite
+*.sqlite3
+serpapi_query_cache.json
+
+# Generated outputs (safe to regenerate)
+temp_*.json
+combined_doc_roots.json
+combined_method_results.json
+serpapi_method_results.json
+validated_results.json
+ultimate_doc_roots.json
+ultimate_search_results*.json
+ultimate_validated_results.json
+ultimate_final_report.json
